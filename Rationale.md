@@ -1,3 +1,18 @@
 * download before first command parsed (need for proper `find_package` command work or external cmake libs)
 * internal projects must see each other (forward `<LIB>_ROOT` variable)
 * respect environment and cmake `<LIB>_ROOT` variables for customization
+
+expected example:
+```cmake
+include(${HUNTER_ROOT}/cmake/Hunter) # load master file
+
+hunter_clear_variables() # clear environment and cmake variables to load all from hunter
+
+hunter_add_project(boo)
+hunter_add_project(foo COMPONENTS x y z)
+
+# all libraries must already be build and downloaded
+
+include(${SUGAR_ROOT}/cmake/Sugar) # use downloaded
+find_package(foo REQUIRED) # find downloaded libraries
+```
