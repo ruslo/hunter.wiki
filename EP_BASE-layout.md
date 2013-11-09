@@ -9,13 +9,14 @@ INSTALL_DIR  = <base>/Install/<name>
 http://www.cmake.org/cmake/help/v2.8.12/cmake.html#module:ExternalProject
 
 ### Tagged layout
+See `hunter_download.cmake.in`.
 ```bash
-TMP_DIR      = <base>/tmp/<name-tagged[-debug]>
-STAMP_DIR    = <base>/Stamp/<name-tagged[-debug]>
-DOWNLOAD_DIR = <base>/Download/<name> # use same source for all projects
-SOURCE_DIR   = <base>/Source/<name> # use same source for all projects
-BINARY_DIR   = <base>/Build/<name-tagged[-debug]>
-INSTALL_DIR  = <base>/Install/<tag>
+TMP_DIR      = ${HUNTER_BASE}/tmp/<name-tagged[-debug]> # unchanged
+STAMP_DIR    = ${HUNTER_BASE}/Stamp/<name-tagged[-debug]> # unchanged
+DOWNLOAD_DIR = ${HUNTER_BASE}/Download/<name> # use same source for all projects
+SOURCE_DIR   = ${HUNTER_BASE}/Source/<name> # use same source for all projects
+BINARY_DIR   = ${HUNTER_BASE}/Build/<name-tagged[-debug]> # unchanged
+INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # set in CMAKE_INSTALL_PREFIX
 ```
 Default `tag` value is [default][1]
 
