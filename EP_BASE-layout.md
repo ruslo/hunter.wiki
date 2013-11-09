@@ -57,9 +57,10 @@ Result will be:
 
 When using toolchain libcxx:
 * `foo_ROOT` will be setted to `${HUNTER_BASE}/Install/libcxx`
-* `find_package` will return `foo_LIBRARIES` as `debug;${HUNTER_BASE}/Install/libcxx/foo.a;optimized;${HUNTER_BASE}/Install/libcxx/food.a`
+* `find_package` will return `foo_LIBRARIES` as `debug;${HUNTER_BASE}/Install/libcxx/food.a;optimized;${HUNTER_BASE}/Install/libcxx/foo.a`
 
 ... using toolchain libstdcxx:
 * `foo_ROOT` will be setted to `${HUNTER_BASE}/Install/libstdcxx`
-* `find_package` will return `foo_LIBRARIES` as `debug;${HUNTER_BASE}/Install/libstdcxx/foo.a;optimized;${HUNTER_BASE}/Install/libstdcxx/food.a`
+* `find_package` will return `foo_LIBRARIES` as `debug;${HUNTER_BASE}/Install/libstdcxx/food.a;optimized;${HUNTER_BASE}/Install/libstdcxx/foo.a`
+
 [1]: https://github.com/ruslo/polly#defaultcmake
