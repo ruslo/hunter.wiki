@@ -27,7 +27,7 @@ Default `tag` value is [default][1]
 * toolchains: `libcxx` and `libstdcxx`
 
 Result will be:
-* create two external projects: `foo`, `food` (`...d` is just debug postfix)
+* create external projects: `foo-libcxx`, `food-libcxx`, `foo-libstdcxx`, `food-libstdcxx` (`...d` is just debug postfix)
 * `TMP_DIR`: `<base>/tmp/foo-libcxx`, `<base>/tmp/foo-libstdcxx`, `<base>/tmp/food-libcxx`, `<base>/tmp/food-libstdcxx`
 * `STAMP_DIR`: `<base>/tmp/foo-libcxx`, `<base>/tmp/foo-libstdcxx`, `<base>/tmp/food-libcxx`, `<base>/tmp/food-libstdcxx`
 * `DOWNLOAD_DIR`: `<base>/Download/foo`
