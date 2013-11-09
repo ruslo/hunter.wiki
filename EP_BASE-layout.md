@@ -27,19 +27,39 @@ Default `tag` value is [default][1]
 * toolchains: `libcxx` and `libstdcxx`
 
 Result will be:
-* create external projects: `foo-libcxx`, `food-libcxx`, `foo-libstdcxx`, `food-libstdcxx` (`...d` is just debug postfix)
-* `TMP_DIR`: `<base>/tmp/foo-libcxx`, `<base>/tmp/foo-libstdcxx`, `<base>/tmp/food-libcxx`, `<base>/tmp/food-libstdcxx`
-* `STAMP_DIR`: `<base>/Stamp/foo-libcxx`, `<base>/Stamp/foo-libstdcxx`, `<base>/Stamp/food-libcxx`, `<base>/Stamp/food-libstdcxx`
-* `DOWNLOAD_DIR`: `<base>/Download/foo`
-* `SOURCE_DIR`: `<base>/Source/foo`
-* `BINARY_DIR`: `<base>/Build/foo-libcxx`, `<base>/Build/foo-libstdcxx`, `<base>/Build/food-libcxx`, `<base>/Build/food-libstdcxx`
-* `INSTALL_DIR`: `<base>/Install/libcxx`, `<base>/Install/libstdcxx`
+* create external projects:
+ * `foo-libcxx`
+ * `food-libcxx`
+ * `foo-libstdcxx`
+ * `food-libstdcxx`
+* `TMP_DIR`:
+ * `${HUNTER_BASE}/tmp/foo-libcxx`
+ * `${HUNTER_BASE}/tmp/foo-libstdcxx`
+ * `${HUNTER_BASE}/tmp/food-libcxx`
+ * `${HUNTER_BASE}/tmp/food-libstdcxx`
+* `STAMP_DIR`:
+ * `${HUNTER_BASE}/Stamp/foo-libcxx`
+ * `${HUNTER_BASE}/Stamp/foo-libstdcxx`
+ * `${HUNTER_BASE}/Stamp/food-libcxx`
+ * `${HUNTER_BASE}/Stamp/food-libstdcxx`
+* `DOWNLOAD_DIR`:
+ * `${HUNTER_BASE}/Download/foo`
+* `SOURCE_DIR`:
+ * `${HUNTER_BASE}/Source/foo`
+* `BINARY_DIR`:
+ * `${HUNTER_BASE}/Build/foo-libcxx`
+ * `${HUNTER_BASE}/Build/foo-libstdcxx`
+ * `${HUNTER_BASE}/Build/food-libcxx`
+ * `${HUNTER_BASE}/Build/food-libstdcxx`
+* `INSTALL_DIR`:
+ * `${HUNTER_BASE}/Install/libcxx`
+ * `${HUNTER_BASE}/Install/libstdcxx`
 
 When using toolchain libcxx:
-* `foo_ROOT` will be setted to `<base>/Install/libcxx`
-* `find_package` will return `foo_LIBRARIES` as `debug;<base>/Install/libcxx/foo.a;optimized;<base>/Install/libcxx/food.a`
+* `foo_ROOT` will be setted to `${HUNTER_BASE}/Install/libcxx`
+* `find_package` will return `foo_LIBRARIES` as `debug;${HUNTER_BASE}/Install/libcxx/foo.a;optimized;${HUNTER_BASE}/Install/libcxx/food.a`
 
 ... using toolchain libstdcxx:
-* `foo_ROOT` will be setted to `<base>/Install/libstdcxx`
-* `find_package` will return `foo_LIBRARIES` as `debug;<base>/Install/libstdcxx/foo.a;optimized;<base>/Install/libstdcxx/food.a`
+* `foo_ROOT` will be setted to `${HUNTER_BASE}/Install/libstdcxx`
+* `find_package` will return `foo_LIBRARIES` as `debug;${HUNTER_BASE}/Install/libstdcxx/foo.a;optimized;${HUNTER_BASE}/Install/libstdcxx/food.a`
 [1]: https://github.com/ruslo/polly#defaultcmake
