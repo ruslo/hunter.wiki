@@ -29,10 +29,10 @@ Default `tag` value is [default][1]
 Result will be:
 * create external projects: `foo-libcxx`, `food-libcxx`, `foo-libstdcxx`, `food-libstdcxx` (`...d` is just debug postfix)
 * `TMP_DIR`: `<base>/tmp/foo-libcxx`, `<base>/tmp/foo-libstdcxx`, `<base>/tmp/food-libcxx`, `<base>/tmp/food-libstdcxx`
-* `STAMP_DIR`: `<base>/tmp/foo-libcxx`, `<base>/tmp/foo-libstdcxx`, `<base>/tmp/food-libcxx`, `<base>/tmp/food-libstdcxx`
+* `STAMP_DIR`: `<base>/Stamp/foo-libcxx`, `<base>/Stamp/foo-libstdcxx`, `<base>/Stamp/food-libcxx`, `<base>/Stamp/food-libstdcxx`
 * `DOWNLOAD_DIR`: `<base>/Download/foo`
 * `SOURCE_DIR`: `<base>/Source/foo`
-* `BINARY_DIR`: `<base>/tmp/foo-libcxx`, `<base>/tmp/foo-libstdcxx`, `<base>/tmp/food-libcxx`, `<base>/tmp/food-libstdcxx`
+* `BINARY_DIR`: `<base>/Build/foo-libcxx`, `<base>/Build/foo-libstdcxx`, `<base>/Build/food-libcxx`, `<base>/Build/food-libstdcxx`
 * `INSTALL_DIR`: `<base>/Install/libcxx`, `<base>/Install/libstdcxx`
 
 When using toolchain libcxx:
