@@ -1,5 +1,5 @@
-### version file
-* `versions.cmake` in `HUNTER_ROOT` directory
+### config file
+* `config.cmake` in `HUNTER_ROOT` directory
 ```cmake
 include(hunter_config)
 
