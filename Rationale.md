@@ -16,3 +16,11 @@ hunter_add_project(foo COMPONENTS x y z)
 include(${SUGAR_ROOT}/cmake/Sugar) # use downloaded
 find_package(foo REQUIRED) # find downloaded libraries
 ```
+
+### about super-project file location
+* custom for each user, because each user can have different configurations. If super-project is global, unnecessary rebuilds may occur
+
+### change version
+* remove `Stamp`, `Build`, `Install`, `tmp` directories of project (like `Stamp/project-default`)
+* change `version.cmake`, regenerate cmake project
+* Add target `HUNTER_CLEAN_foo` ?
