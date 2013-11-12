@@ -10,3 +10,8 @@
 * `CMAKE_BUILD_TYPE` will don't have any effect
 * No need to add extra project `<LIB>_debug`
 * run top-project `xcodebuild -configuration Release` and `xcodebuild -configuration Debug`
+
+### sha1 calc
+```bash
+> openssl sha1 *.tar.gz
+```
