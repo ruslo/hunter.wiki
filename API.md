@@ -12,10 +12,10 @@ hunter_config(gmock CUSTOM /path/to/gmock/install)
 * `CMakeLists.txt`
 ```cmake
 include($ENV{HUNTER_ROOT}/cmake/Hunter)
-include(hunter_add_project)
+include(hunter_add_package)
 
-hunter_add_project(gtest)
-hunter_add_project(boost COMPONENTS system filesystem)
+hunter_add_package(gtest)
+hunter_add_package(boost COMPONENTS system filesystem)
 
 find_package(GTest REQUIRED) # use downloaded
 ```
