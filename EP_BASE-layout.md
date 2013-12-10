@@ -19,7 +19,8 @@ SOURCE_DIR   = ${HUNTER_BASE}/Source/<name> # use same source for all projects
 BINARY_DIR   = ${HUNTER_BASE}/Build/<name[-component]-tag[-debug|-release]> # unchanged
 INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # set in CMAKE_INSTALL_PREFIX
 ```
-Default `tag` value is [default][1]
+Default `tag` value is [default][1].
+* `tag = HUNTER_INSTALL_TAG`
 
 ### Example
 * library `foo`
