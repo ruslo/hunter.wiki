@@ -21,6 +21,7 @@ INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # set in CMAKE_INSTALL_PREFIX
 ```
 Default `tag` value is [default][1].
 * `tag = HUNTER_INSTALL_TAG`
+* `name = HUNTER_PACKAGE_NAME`
 
 ### Example
 * library `foo`
