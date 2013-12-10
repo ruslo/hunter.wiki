@@ -14,8 +14,8 @@ See `hunter_download.cmake.in`. Project with name `<name[-component]-tag[-debug|
 ```bash
 TMP_DIR      = ${HUNTER_BASE}/tmp/<name[-component]-tag[-debug|-release]> # unchanged
 STAMP_DIR    = ${HUNTER_BASE}/Stamp/<name[-component]-tag[-debug|-release]> # unchanged
-DOWNLOAD_DIR = ${HUNTER_BASE}/Download/<name> # use same source for all projects
-SOURCE_DIR   = ${HUNTER_BASE}/Source/<name> # use same source for all projects
+DOWNLOAD_DIR = ${HUNTER_BASE}/Download/<name> # use same source for all projects, HUNTER_PACKAGE_DOWNLOAD_DIR
+SOURCE_DIR   = ${HUNTER_BASE}/Source/<name> # use same source for all projects, HUNTER_PACKAGE_SOURCE_DIR
 BINARY_DIR   = ${HUNTER_BASE}/Build/<name[-component]-tag[-debug|-release]> # unchanged
 INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # set in CMAKE_INSTALL_PREFIX
 ```
