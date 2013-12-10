@@ -29,29 +29,29 @@ Default `tag` value is [default][1]
 
 Result will be:
 * create external projects:
- * `foo-libcxx`
- * `food-libcxx`
- * `foo-libstdcxx`
- * `food-libstdcxx`
+ * `foo-libcxx-release`
+ * `foo-libcxx-debug`
+ * `foo-libstdcxx-release`
+ * `foo-libstdcxx-debug`
 * `TMP_DIR`:
- * `${HUNTER_BASE}/tmp/foo-libcxx`
- * `${HUNTER_BASE}/tmp/foo-libstdcxx`
- * `${HUNTER_BASE}/tmp/food-libcxx`
- * `${HUNTER_BASE}/tmp/food-libstdcxx`
+ * `${HUNTER_BASE}/tmp/foo-libcxx-release`
+ * `${HUNTER_BASE}/tmp/foo-libstdcxx-release`
+ * `${HUNTER_BASE}/tmp/foo-libcxx-debug`
+ * `${HUNTER_BASE}/tmp/foo-libstdcxx-debug`
 * `STAMP_DIR`:
- * `${HUNTER_BASE}/Stamp/foo-libcxx`
- * `${HUNTER_BASE}/Stamp/foo-libstdcxx`
- * `${HUNTER_BASE}/Stamp/food-libcxx`
- * `${HUNTER_BASE}/Stamp/food-libstdcxx`
+ * `${HUNTER_BASE}/Stamp/foo-libcxx-release`
+ * `${HUNTER_BASE}/Stamp/foo-libstdcxx-release`
+ * `${HUNTER_BASE}/Stamp/foo-libcxx-debug`
+ * `${HUNTER_BASE}/Stamp/foo-libstdcxx-debug`
 * `DOWNLOAD_DIR`:
  * `${HUNTER_BASE}/Download/foo`
 * `SOURCE_DIR`:
  * `${HUNTER_BASE}/Source/foo`
 * `BINARY_DIR`:
- * `${HUNTER_BASE}/Build/foo-libcxx`
- * `${HUNTER_BASE}/Build/foo-libstdcxx`
- * `${HUNTER_BASE}/Build/food-libcxx`
- * `${HUNTER_BASE}/Build/food-libstdcxx`
+ * `${HUNTER_BASE}/Build/foo-libcxx-release`
+ * `${HUNTER_BASE}/Build/foo-libstdcxx-release`
+ * `${HUNTER_BASE}/Build/foo-libcxx-debug`
+ * `${HUNTER_BASE}/Build/foo-libstdcxx-debug`
 * `INSTALL_DIR`:
  * `${HUNTER_BASE}/Install/libcxx`
  * `${HUNTER_BASE}/Install/libstdcxx`
