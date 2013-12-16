@@ -23,7 +23,7 @@ Default `tag` value is [default][1].
 * `tag = HUNTER_INSTALL_TAG`
 * `name = HUNTER_PACKAGE_NAME`
 
-`component` need to control install components separately. Otherwise if project build one component next will not be build because corresponding `stamps` already touched.
+`component` need to control install components separately. Otherwise if project build one component next component will **not** be build because corresponding `stamps` already touched.
 
 ### Example
 * library `foo`
