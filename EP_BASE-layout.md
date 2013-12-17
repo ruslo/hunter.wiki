@@ -22,6 +22,7 @@ INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # see CMAKE_INSTALL_PREFIX, HUNTER_P
 Default `tag` value is [default][1].
 * `tag = HUNTER_INSTALL_TAG`
 * `name = HUNTER_PACKAGE_NAME`
+* `[debug|release|...] = HUNTER_PACKAGE_VARIANTS` (for optimization, do not generate/run project if `Stamp/<name>-install` already touched
 
 `component` need to control install components separately. Otherwise if project build one component next component will **not** be build because corresponding `stamps` already touched.
 
