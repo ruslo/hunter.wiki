@@ -1,6 +1,6 @@
 * download before first command parsed (need for proper `find_package` command work or external cmake libs)
 * internal projects must see each other (forward `<LIB>_ROOT` variable)
-* ~respect environment and cmake `<LIB>_ROOT` variables for customization~ use `CUSTOM` all `<LIB>_ROOT` variables will be unset
+* ~~respect environment and cmake `<LIB>_ROOT` variables for customization~~ use `CUSTOM`, all `<LIB>_ROOT` variables will be unset
 
 expected example:
 ```cmake
