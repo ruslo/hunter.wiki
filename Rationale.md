@@ -7,5 +7,5 @@
 
 ### changing version in cmake/config.cmake
 * remove `Stamp`, `Build`, `Install`, `tmp` directories of project (like `Stamp/project-default`)
-* change `version.cmake`, regenerate cmake project
+* change `config.cmake`, regenerate cmake project
 * Add target `HUNTER_CLEAN_foo` ?
