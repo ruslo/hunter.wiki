@@ -11,7 +11,7 @@ hunter_config(gmock CUSTOM /path/to/gmock/install)
 ### use
 * `CMakeLists.txt`
 ```cmake
-include($ENV{HUNTER_ROOT}/cmake/Hunter)
+include("${CMAKE_CURRENT_LIST_DIR}/cmake/HunterGate.cmake")
 include(hunter_add_package)
 
 hunter_add_package(gtest)
