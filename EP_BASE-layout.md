@@ -19,12 +19,10 @@ SOURCE_DIR   = ${HUNTER_BASE}/Source/<name> # use same source for all projects, 
 BINARY_DIR   = ${HUNTER_BASE}/Build/<name[-component]-tag[-debug|-release]> # unchanged
 INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # see CMAKE_INSTALL_PREFIX, HUNTER_PACKAGE_INSTALL_DIR
 ```
-Default `tag` value is [default][1].
-* `tag = HUNTER_INSTALL_TAG`
-* `name = HUNTER_PACKAGE_NAME`
-* `debug|release|... = HUNTER_PACKAGE_VARIANTS` (for optimization, do not generate/run project if `Stamp/<name>-install` already touched
-
-`component` need to control install components separately. Otherwise if project build one component next component will **not** be build because corresponding `stamps` already touched.
+* **tag** `HUNTER_INSTALL_TAG`. Default `tag` value is [default][1].
+* **name** `HUNTER_PACKAGE_NAME`
+* **component** `HUNTER_PACKAGE_COMPONENT` need to control install components separately. Otherwise if project have build one component next component will **not** be build because corresponding `Stamp/<name>-install` already touched.
+* **debug release ...** `HUNTER_PACKAGE_VARIANTS`. For optimization, do not generate/run project if `Stamp/<name>-install` already touched
 
 ### Example
 * library `foo`
