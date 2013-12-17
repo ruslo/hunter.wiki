@@ -23,6 +23,7 @@ INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # see CMAKE_INSTALL_PREFIX, HUNTER_P
 * **name** `HUNTER_PACKAGE_NAME`
 * **component** `HUNTER_PACKAGE_COMPONENT` need to control install components separately. Otherwise if project have build one component next component will **not** be build because corresponding `Stamp/<name>-install` already touched.
 * **debug release ...** `HUNTER_PACKAGE_VARIANTS`. For optimization, do not generate/run project if `Stamp/<name>-install` already touched
+* `HUNTER_PACKAGE_BASENAME: <name[-component]-tag>`
 
 ### Example
 * library `foo`
