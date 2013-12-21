@@ -1,5 +1,5 @@
 If package is CMake project which installed using `cmake --build <dir> --target install` then
-adding is **very** easy. Otherwise new download scheme need to be [add]
+adding is pretty easy. Otherwise new download scheme need to be [add]
 (https://github.com/ruslo/hunter/wiki/Adding-new-package-%28custom-download-scheme%29).
 
 ### Test it manually
