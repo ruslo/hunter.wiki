@@ -86,7 +86,7 @@ hunter_add_version(
 # Probably more versions for real packages...
 
 # Download package using 'url_sha1_release_debug' scheme.
-# Two version of libraries will be builded:
+# Two versions of library will be build:
 #     * libexample_A.a
 #     * libexample_Ad.a
 hunter_download(
