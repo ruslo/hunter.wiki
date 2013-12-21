@@ -39,3 +39,66 @@ ExternalProject_Add(
 > ls _install/
 ios-sim
 ```
+### Add new package
+First, custom download scheme need to be added to `cmake/schemes` directory
+```bash
+> cd ${HUNTER_ROOT}
+> cat cmake/schemes/url_sha1_ios_sim.cmake.in
+# This is configuration file, variable @SOME_VARIABLE_NAME@ will be substituted during configure_file command
+cmake_minimum_required(VERSION 2.8)
+
+include(ExternalProject) # ExternalProject_Add
+
+# some Hunter modules will be used
+list(APPEND CMAKE_MODULE_PATH "@HUNTER_ROOT@/cmake/modules")
+
+include(hunter_assert_lists_equal)
+include(hunter_status_debug)
+include(hunter_test_string_not_empty)
+
+# print this message if HUNTER_STATUS_DEBUG option is ON
+hunter_status_debug("Scheme: url_sha1_ios_sim")
+
+# Check variables is not empty
+hunter_test_string_not_empty("@HUNTER_BASE@")
+hunter_test_string_not_empty("@HUNTER_PACKAGE_BASENAME@")
+hunter_test_string_not_empty("@HUNTER_PACKAGE_URL@")
+hunter_test_string_not_empty("@HUNTER_PACKAGE_SHA1@")
+hunter_test_string_not_empty("@HUNTER_PACKAGE_DOWNLOAD_DIR@")
+hunter_test_string_not_empty("@HUNTER_PACKAGE_SOURCE_DIR@")
+hunter_test_string_not_empty("@HUNTER_PACKAGE_INSTALL_DIR@")
+
+# Some schemes add variants of build (like release/debug),
+# for optimization HUNTER_PACKAGE_VARIANTS used to skip project creation if
+# package already installed. This command effectively checks that list is empty.
+hunter_assert_lists_equal(@HUNTER_PACKAGE_VARIANTS@)
+
+set_directory_properties(
+    PROPERTIES
+    EP_BASE
+    @HUNTER_BASE@
+)
+
+ExternalProject_Add(
+    @HUNTER_PACKAGE_BASENAME@
+    URL
+    @HUNTER_PACKAGE_URL@
+    URL_HASH
+    SHA1=@HUNTER_PACKAGE_SHA1@
+    DOWNLOAD_DIR
+    @HUNTER_PACKAGE_DOWNLOAD_DIR@
+    SOURCE_DIR
+    @HUNTER_PACKAGE_SOURCE_DIR@
+    INSTALL_DIR
+    @HUNTER_PACKAGE_INSTALL_DIR@
+        # not used, just avoid creating Install/<name> empty directory
+    CONFIGURE_COMMAND
+    ""
+    BUILD_COMMAND
+    xcodebuild -target ios-sim -configuration Release
+    BUILD_IN_SOURCE
+    1
+    INSTALL_COMMAND
+    ${CMAKE_COMMAND} -E copy build/Release/ios-sim @HUNTER_PACKAGE_INSTALL_DIR@
+)
+```
