@@ -70,7 +70,7 @@ hunter_test_string_not_empty("@HUNTER_PACKAGE_INSTALL_DIR@")
 
 # Some schemes add variants of build (like release/debug),
 # for optimization HUNTER_PACKAGE_VARIANTS used to skip project creation if
-# package already installed. This command effectively checks that list is empty.
+# package already installed. This command effectively checks that list of variants of this scheme is empty.
 hunter_assert_lists_equal(@HUNTER_PACKAGE_VARIANTS@)
 
 set_directory_properties(
