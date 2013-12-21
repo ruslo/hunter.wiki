@@ -102,3 +102,41 @@ ExternalProject_Add(
     ${CMAKE_COMMAND} -E copy build/Release/ios-sim @HUNTER_PACKAGE_INSTALL_DIR@
 )
 ```
+Other steps is similar to [simple cmake-based](https://github.com/ruslo/hunter/wiki/Adding-new-package)
+project add:
+```
+> cat cmake/projects/ios_sim/hunter.cmake 
+if(DEFINED HUNTER_CMAKE_PROJECTS_IOS_SIM_HUNTER_CMAKE)
+  return()
+else()
+  set(HUNTER_CMAKE_PROJECTS_IOS_SIM_HUNTER_CMAKE 1)
+endif()
+
+include(hunter_add_version)
+include(hunter_add_version_start)
+include(hunter_download)
+
+hunter_add_version_start(ios_sim)
+
+hunter_add_version(
+    PACKAGE_NAME
+    ios_sim
+    VERSION
+    "1.8.2"
+    URL
+    "https://github.com/phonegap/ios-sim/archive/1.8.2.tar.gz"
+    SHA1
+    4328b3c8e6b455631d52b7ce5968170c9769eb1e
+)
+
+hunter_download(
+    PACKAGE_NAME
+    ios_sim
+    DOWNLOAD_SCHEME
+    url_sha1_ios_sim
+)
+```
+```
+> grep ios_sim cmake/config.cmake 
+hunter_config(ios_sim VERSION 1.8.2)
+```
