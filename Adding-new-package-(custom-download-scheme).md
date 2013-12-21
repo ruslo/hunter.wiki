@@ -140,3 +140,27 @@ hunter_download(
 > grep ios_sim cmake/config.cmake 
 hunter_config(ios_sim VERSION 1.8.2)
 ```
+
+### Using
+Now package ready to be used:
+```bash
+> cat CMakeLists.txt 
+cmake_minimum_required(VERSION 2.8)
+
+include($ENV{HUNTER_ROOT}/cmake/Hunter)
+include(hunter_add_package)
+
+hunter_add_package(ios_sim)
+
+find_program(IOS_SIM_EXECUTABLE ios-sim ${IOS_SIM_ROOT})
+message("ios_sim: ${IOS_SIM_EXECUTABLE}")
+> cmake -H. -B_builds
+-- [hunter] HUNTER_ROOT: /.../hunter
+-- [hunter] IOS_SIM_ROOT: /.../hunter/_base/Install/default (ver.: 1.8.2)
+...
+-- downloading...
+     src='https://github.com/phonegap/ios-sim/archive/1.8.2.tar.gz'
+-- [download 100% complete]
+[100%] Built target ios_sim-default
+ios_sim: /.../hunter/_base/Install/default/ios-sim
+```
