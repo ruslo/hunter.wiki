@@ -40,7 +40,8 @@ ExternalProject_Add(
 ios-sim
 ```
 ### Add new package
-First, custom download scheme need to be added to `cmake/schemes` directory:
+First, custom download scheme need to be added to `cmake/schemes` directory
+(*Note*: about directories [layout](https://github.com/ruslo/hunter/wiki/EP_BASE-layout)):
 ```bash
 > cd ${HUNTER_ROOT}
 > cat cmake/schemes/url_sha1_ios_sim.cmake.in
