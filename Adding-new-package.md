@@ -80,7 +80,7 @@ hunter_add_version(
     URL
     "https://github.com/forexample/example-A/archive/v1.0.0.tar.gz"
     SHA1
-    48179067d11828dc347f98fc148654f88766529d # Fake!
+    d9b25aeadde5a5b1b60ba2dd39ed1a7a4846589a
 )
 
 # Probably more versions for real packages...
@@ -95,4 +95,9 @@ hunter_download(
     DOWNLOAD_SCHEME
     url_sha1_release_debug
 )
+```
+Second, specify version in `config.cmake`:
+```bash
+> grep Example cmake/config.cmake 
+hunter_config(Example VERSION 1.0.1)
 ```
