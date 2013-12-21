@@ -25,7 +25,7 @@ cmake_minimum_required(VERSION 2.8)
 include(ExternalProject) # ExternalProject_Add
 
 ExternalProject_Add(
-    example
+    Example
     URL
     https://github.com/forexample/example-A/archive/v1.0.1.tar.gz
     URL_HASH SHA1=48179067d11828dc347f98fc148654f88766529d
@@ -45,8 +45,8 @@ foo.hpp
 First, new `hunter.cmake` file need to be added to `projects` directory
 ```bash
 > cd ${HUNTER_ROOT}
-> mkdir cmake/projects/example
-> cat cmake/projects/example/hunter.cmake
+> mkdir cmake/projects/Example
+> cat cmake/projects/Example/hunter.cmake
 if(DEFINED HUNTER_CMAKE_PROJECTS_EXAMPLE_HUNTER_CMAKE)
   return()
 else()
@@ -101,3 +101,33 @@ Second, specify version in `config.cmake`:
 > grep Example cmake/config.cmake 
 hunter_config(Example VERSION 1.0.1)
 ```
+### Using
+That's all! Now package can be used:
+```bash
+> cat CMakeLists.txt
+cmake_minimum_required(VERSION 2.8)
+
+include($ENV{HUNTER_ROOT}/cmake/Hunter)
+include(hunter_add_package)
+
+hunter_add_package(Example)
+
+find_library(
+    example_release
+    example_A
+    ${EXAMPLE_ROOT}
+)
+
+find_library(
+    example_debug
+    example_A${CMAKE_DEBUG_POSTFIX}
+    ${EXAMPLE_ROOT}
+)
+
+message("Release: ${example_release}")
+message("Debug: ${example_debug}")
+```
+Note that new cmake variable `EXAMPLE_ROOT` added:
+```bash
+-- [hunter] EXAMPLE_ROOT: /.../hunter/_base/Install/default (ver.: 1.0.1)
+``` 
