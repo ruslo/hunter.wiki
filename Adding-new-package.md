@@ -42,7 +42,7 @@ foo.hpp
 ```
 
 ### Add new package
-First new `hunter.cmake` file need to be added to `projects` directory
+First, new `hunter.cmake` file need to be added to `projects` directory
 ```bash
 > cd ${HUNTER_ROOT}
 > mkdir cmake/projects/example
