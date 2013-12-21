@@ -41,3 +41,58 @@ _install/example_A:
 foo.hpp
 ```
 
+### Add new package
+First new `hunter.cmake` file need to be added to `projects` directory
+```bash
+> cd ${HUNTER_ROOT}
+> mkdir cmake/projects/example
+> cat cmake/projects/example/hunter.cmake
+if(DEFINED HUNTER_CMAKE_PROJECTS_EXAMPLE_HUNTER_CMAKE)
+  return()
+else()
+  set(HUNTER_CMAKE_PROJECTS_EXAMPLE_HUNTER_CMAKE 1)
+endif()
+
+include(hunter_add_version)
+include(hunter_add_version_start)
+include(hunter_download)
+
+# Print version from 'config.cmake' trying to download
+hunter_add_version_start(Example)
+
+# List of versions here...
+hunter_add_version(
+    PACKAGE_NAME
+    Example
+    VERSION
+    "1.0.1"
+    URL
+    "https://github.com/forexample/example-A/archive/v1.0.1.tar.gz"
+    SHA1
+    48179067d11828dc347f98fc148654f88766529d
+)
+
+hunter_add_version(
+    PACKAGE_NAME
+    Example
+    VERSION
+    "1.0.0"
+    URL
+    "https://github.com/forexample/example-A/archive/v1.0.0.tar.gz"
+    SHA1
+    48179067d11828dc347f98fc148654f88766529d # Fake!
+)
+
+# Probably more versions for real packages...
+
+# Download package using 'url_sha1_release_debug' scheme.
+# Two version of libraries will be builded:
+#     * libexample_A.a
+#     * libexample_Ad.a
+hunter_download(
+    PACKAGE_NAME
+    Example
+    DOWNLOAD_SCHEME
+    url_sha1_release_debug
+)
+```
