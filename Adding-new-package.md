@@ -126,6 +126,23 @@ find_library(
 
 message("Release: ${example_release}")
 message("Debug: ${example_debug}")
+> cmake -H. -B_builds
+-- [hunter] HUNTER_ROOT: /.../hunter
+-- [hunter] EXAMPLE_ROOT: /.../hunter/_base/Install/default (ver.: 1.0.1)
+...
+[  6%] Creating directories for 'Example-default-release'
+[ 12%] Performing download step (download, verify and extract) for 'Example-default-release'
+-- downloading...
+...
+     src='https://github.com/forexample/example-A/archive/v1.0.1.tar.gz'
+-- [download 100% complete]
+Install the project...
+-- Install configuration: "Release"
+...
+-- Install configuration: "Debug"
+...
+Release: /.../hunter/_base/Install/default/libexample_A.a
+Debug: /.../hunter/_base/Install/default/libexample_Ad.a
 ```
 Note that new cmake variable `EXAMPLE_ROOT` added:
 ```bash
