@@ -56,7 +56,7 @@ Result will be:
  * `${HUNTER_BASE}/Stamp/foo-libcxx-debug`
  * `${HUNTER_BASE}/Stamp/foo-libstdcxx-debug`
 * `DOWNLOAD_DIR`:
- * `${HUNTER_BASE}/Download/foo`
+ * `${HUNTER_ROOT}/Download/foo`
 * `SOURCE_DIR`:
  * `${HUNTER_BASE}/Source/foo`
 * `BINARY_DIR`:
