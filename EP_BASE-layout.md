@@ -10,14 +10,22 @@ INSTALL_DIR  = <base>/Install/<name>
 http://www.cmake.org/cmake/help/v2.8.12/cmake.html#module:ExternalProject
 
 ### Tagged layout
-See `hunter_download.cmake.in`. Project with name `<name[-component]-tag[-debug|-release]>`
+See `hunter_download.cmake.in`. Layout of project with name `<name[-component]-tag[-debug|-release]>`:
 ```bash
 TMP_DIR      = ${HUNTER_BASE}/tmp/<name[-component]-tag[-debug|-release]> # unchanged
 STAMP_DIR    = ${HUNTER_BASE}/Stamp/<name[-component]-tag[-debug|-release]> # unchanged
-DOWNLOAD_DIR = ${HUNTER_BASE}/Download/<name> # use same source for all projects, HUNTER_PACKAGE_DOWNLOAD_DIR
+DOWNLOAD_DIR = ${HUNTER_ROOT}/Download/<name> # use same source for all projects, HUNTER_PACKAGE_DOWNLOAD_DIR (see below)
 SOURCE_DIR   = ${HUNTER_BASE}/Source/<name> # use same source for all projects, HUNTER_PACKAGE_SOURCE_DIR
 BINARY_DIR   = ${HUNTER_BASE}/Build/<name[-component]-tag[-debug|-release]> # unchanged
-INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # see CMAKE_INSTALL_PREFIX, HUNTER_PACKAGE_INSTALL_DIR
+INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # value of CMAKE_INSTALL_PREFIX, HUNTER_PACKAGE_INSTALL_DIR
+```
+`HUNTER_BASE` is a directory inside `HUNTER_ROOT`:
+```bash
+${HUNTER_ROOT}/Base # EP_BASE for all projects, HUNTER_BASE
+${HUNTER_ROOT}/Download # see above, HUNTER_PACKAGE_DOWNLOAD_DIR
+${HUNTER_ROOT}/Source # Hunter project itself source
+${HUNTER_ROOT}/Source/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
+${HUNTER_ROOT}/Source/cmake/version.cmake # https://github.com/ruslo/hunter/blob/master/cmake/version.cmake
 ```
 * **tag** `HUNTER_INSTALL_TAG`. Default `tag` value is [default][1].
 * **name** `HUNTER_PACKAGE_NAME`
