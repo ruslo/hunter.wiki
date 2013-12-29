@@ -24,6 +24,8 @@ INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # value of CMAKE_INSTALL_PREFIX, HUN
 ${HUNTER_ROOT}/Base # EP_BASE for all projects, HUNTER_BASE
 ${HUNTER_ROOT}/Download # see above, HUNTER_PACKAGE_DOWNLOAD_DIR
 ${HUNTER_ROOT}/Source # Hunter project itself source
+${HUNTER_ROOT}/Source/.git # if cloned by git
+${HUNTER_ROOT}/Source/cmake/Hunter # master file
 ${HUNTER_ROOT}/Source/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
 ${HUNTER_ROOT}/Source/cmake/version.cmake # https://github.com/ruslo/hunter/blob/master/cmake/version.cmake
 ```
