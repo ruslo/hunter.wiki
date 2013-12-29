@@ -11,8 +11,7 @@ hunter_config(gmock CUSTOM /path/to/gmock/install)
 ### use
 * `CMakeLists.txt`
 ```cmake
-include("${CMAKE_CURRENT_LIST_DIR}/cmake/HunterGate.cmake")
-include(hunter_add_package)
+include("HunterGate.cmake")
 
 hunter_add_package(gtest)
 hunter_add_package(boost COMPONENTS system filesystem)
