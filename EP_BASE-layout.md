@@ -35,6 +35,11 @@ ${HUNTER_ROOT}/Source/cmake/version.cmake # https://github.com/ruslo/hunter/blob
 * **debug release ...** `HUNTER_PACKAGE_VARIANTS`. For optimization, do not generate/run project if `Stamp/<name>-install` already touched
 * `HUNTER_PACKAGE_BASENAME: <name[-component]-tag>`
 
+Additionally directory `Toolchains` hold some cached info about used toolchain,
+like default CMake [generator](http://www.cmake.org/cmake/help/v2.8.12/cmake.html#variable:CMAKE_GENERATOR):
+```bash
+${HUNTER_BASE}/Toolchains/<tag>/default_generator.info
+```
 ### Example
 * library `foo`
 * `CMAKE_DEBUG_POSTFIX` equal `d`
