@@ -7,6 +7,6 @@
 * custom for each user, because each user can have different configurations. If super-project is global, unnecessary rebuilds may occur
 
 ### changing version in cmake/config.cmake
-* remove `Stamp`, `Build`, `Install`, `tmp` directories of project (like `Stamp/project-default`)
+* ~~remove `Stamp`, `Build`, `Install`, `tmp` directories of project (like `Stamp/project-default`)~~ remove `Base` directory
 * change `config.cmake`, regenerate cmake project
 * Add target `HUNTER_CLEAN_foo` ?
