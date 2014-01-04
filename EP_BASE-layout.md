@@ -29,7 +29,8 @@ ${HUNTER_ROOT}/Source/cmake/Hunter # master file
 ${HUNTER_ROOT}/Source/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
 ${HUNTER_ROOT}/Source/cmake/version.cmake # https://github.com/ruslo/hunter/blob/master/cmake/version.cmake
 ```
-* **tag** `HUNTER_INSTALL_TAG`. Default `tag` value is [default][1].
+* **tag** `HUNTER_INSTALL_TAG`. Default `tag` value is [default][1]. Setted in [master]
+(https://github.com/ruslo/hunter/blob/master/cmake/Hunter) file
 * **name** `HUNTER_PACKAGE_NAME`
 * **component** `HUNTER_PACKAGE_COMPONENT` need to control install components separately. Otherwise if project have build one component next component will **not** be build because corresponding `Stamp/<name>-install` already touched.
 * **debug release ...** `HUNTER_PACKAGE_VARIANTS`. For optimization, do not generate/run project if `Stamp/<name>-install` already touched
