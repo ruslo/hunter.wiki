@@ -86,16 +86,19 @@ hunter_add_version(
 
 # Probably more versions for real packages...
 
-# Download package using 'url_sha1_release_debug' scheme.
+# Pick a download scheme
+hunter_pick_scheme(
+    DEFAULT
+    url_sha1_release_debug # For separate release/debug generators, like Makefile
+    COMBINED
+    url_sha1_combined_release_debug # For Xcode and Visual Studio
+)
+
+# Download package.
 # Two versions of library will be build:
 #     * libexample_A.a
 #     * libexample_Ad.a
-hunter_download(
-    PACKAGE_NAME
-    Example
-    DOWNLOAD_SCHEME
-    url_sha1_release_debug
-)
+hunter_download(PACKAGE_NAME Example)
 ```
 Second, specify version in `config.cmake`:
 ```bash
