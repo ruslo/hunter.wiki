@@ -57,6 +57,7 @@ endif()
 include(hunter_add_version)
 include(hunter_add_version_start)
 include(hunter_download)
+include(hunter_pick_scheme)
 
 # Print version from 'config.cmake' trying to download
 hunter_add_version_start(Example)
