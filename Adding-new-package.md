@@ -58,6 +58,13 @@ include(hunter_add_version)
 include(hunter_add_version_start)
 include(hunter_download)
 include(hunter_pick_scheme)
+include(hunter_add_package)
+
+# Add dependencies.
+# If project "Foo" depends on other external project "Boo", dependent project "Boo" need to be add not only
+# because "Foo" use installed "Boo"'s libraries (they will be installed when "Foo" build anyway), but
+# mainly because other projects need to see `BOO_ROOT` variable to use in `find_package` commands.
+hunter_add_package(Boo)
 
 # Print version from 'config.cmake' trying to download
 hunter_add_version_start(Example)
