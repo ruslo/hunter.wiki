@@ -15,3 +15,27 @@
 ```bash
 > openssl sha1 *.tar.gz
 ```
+
+### download error
+```bash
+[ 25%] Performing download step (download, verify and extract) for '...'
+-- downloading...
+     src='https://github.com/somearchive.tar.gz'
+     dst='/.../Download/somearchive.tar.gz'
+     timeout='none'
+-- [download 100% complete]
+-- [download 0% complete]
+CMake Error at /.../Stamp/dotest/download-dotest.cmake:9 (file):
+  file DOWNLOAD HASH mismatch
+
+    for file: [/.../Download/somearchive.tar.gz]
+      expected hash: [48179067d11828dc347f98fc148654f88766529d]
+        actual hash: [da39a3ee5e6b4b0d3255bfef95601890afd80709]
+```
+CMake compiled without system curl library hence download engine not working.
+Hash `da39a3ee...` is hash of empty file:
+```bash
+> touch x
+> openssl sha1 x
+SHA1(x)= da39a3ee5e6b4b0d3255bfef95601890afd80709
+```
