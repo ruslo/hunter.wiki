@@ -22,4 +22,11 @@ target_link_libraries(foo network-uri)
 if(MSVC)
   add_definitions(-DBOOST_ALL_NO_LIB=1)
 endif()
+
+# Detect iOS build
+string(COMPARE EQUAL "${CMAKE_OSX_SYSROOT}" "iphoneos" is_ios)
+if(is_ios)
+  # Strange iOS alignment(?) bug (TODO)
+  target_compile_definitions(sober PUBLIC BOOST_SP_NO_SYNC)
+endif()
 ```
