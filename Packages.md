@@ -37,3 +37,12 @@ if(NOT MSVC AND has_int128)
   add_definitions(-DBOOST_HAS_INT128=1)
 endif()
 ```
+
+##### JsonSpirit
+```cmake
+hunter_add_package(JsonSpirit)
+
+find_package(JsonSpirit CONFIG REQUIRED)
+
+target_link_libraries(foo json)
+```
