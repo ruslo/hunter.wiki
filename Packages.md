@@ -29,13 +29,6 @@ if(is_ios)
   # Strange iOS alignment(?) bug (TODO)
   target_compile_definitions(sober PUBLIC BOOST_SP_NO_SYNC)
 endif()
-
-# Boost clang workaround
-include(CheckSymbolExists)
-check_symbol_exists(__SIZEOF_INT128__ "" has_int128)
-if(NOT MSVC AND has_int128)
-  add_definitions(-DBOOST_HAS_INT128=1)
-endif()
 ```
 
 ##### JsonSpirit
