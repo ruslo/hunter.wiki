@@ -50,5 +50,37 @@ target_link_libraries(... PUBLIC ${Boost_LIBRARIES})
 
 ### Toolchains example (polly)
 
+* Download archive, unpack it and set `POLLY_ROOT` environment variable. Unix-style:
+```
+> POLLY_VERSION="0.4.4"
+> wget "https://github.com/ruslo/polly/archive/v${POLLY_VERSION}.tar.gz"
+> tar xf "v${POLLY_VERSION}.tar.gz"
+> export POLLY_ROOT="`pwd`/polly-${POLLY_VERSION}"
+> export PATH="${POLLY_ROOT}/bin:${PATH}" # If you want to use build.py script
+```
+
+Now toolchains can be used:
+
+```
+> cmake -H. -B_builds -DCMAKE_TOOLCHAIN_FILE=${POLLY_ROOT}/sanitize_address.cmake
+...
+-- [polly] Used toolchain: Clang address sanitizer / c++11 support
+...
+> cmake --build _builds
+...
+clang++ -std=c++11 -fsanitize=address ...
+...
+```
+
+Or using `build.py` script (generate and build, see `build.py --help` for all options):
+```
+> build.py --toolchain sanitize_address --verbose
+...
+-- [polly] Used toolchain: Clang address sanitizer / c++11 support
+...
+clang++ -std=c++11 -fsanitize=address ...
+...
+```
+
 * https://github.com/ruslo/polly
 
