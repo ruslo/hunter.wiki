@@ -32,6 +32,7 @@ endif()
 ```
 
 ##### JsonSpirit
+* https://github.com/cierelabs/json_spirit
 * https://github.com/hunter-packages/json_spirit/tree/hunter
 ```cmake
 hunter_add_package(JsonSpirit)
