@@ -1,4 +1,6 @@
-Layout for project `<name>`
+### Standard
+
+By default command `ExternalProject_Add` will create next directories for project `<name>`:
 ```bash
 TMP_DIR      = <base>/tmp/<name>
 STAMP_DIR    = <base>/Stamp/<name>
@@ -14,22 +16,29 @@ See `hunter_download.cmake.in`. Layout of project with name `<name[-component]-t
 ```bash
 TMP_DIR      = ${HUNTER_BASE}/tmp/<name[-component]-tag[-debug|-release]> # unchanged
 STAMP_DIR    = ${HUNTER_BASE}/Stamp/<name[-component]-tag[-debug|-release]> # unchanged
-DOWNLOAD_DIR = ${HUNTER_ROOT}/Download/<name> # use same source for all projects, HUNTER_PACKAGE_DOWNLOAD_DIR (see below)
+DOWNLOAD_DIR = ${HUNTER_BASE}/Download/<name> # use same source for all projects, HUNTER_PACKAGE_DOWNLOAD_DIR (see below)
 SOURCE_DIR   = ${HUNTER_BASE}/Source/<name> # use same source for all projects, HUNTER_PACKAGE_SOURCE_DIR
 BINARY_DIR   = ${HUNTER_BASE}/Build/<name[-component]-tag[-debug|-release]> # unchanged
 INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # value of CMAKE_INSTALL_PREFIX, HUNTER_PACKAGE_INSTALL_DIR
 ```
-`HUNTER_BASE` is a directory inside `HUNTER_ROOT`:
+`HUNTER_BASE` is a directory inside `HUNTER_ROOT`.
+
+If installed manually:
 ```bash
-${HUNTER_ROOT}/Base # EP_BASE for all projects, HUNTER_BASE
-${HUNTER_ROOT}/Download # see above, HUNTER_PACKAGE_DOWNLOAD_DIR
-${HUNTER_ROOT}/Source # Hunter project itself source
-${HUNTER_ROOT}/Source/.git # if cloned by git
-${HUNTER_ROOT}/Source/cmake/Hunter # master file
-${HUNTER_ROOT}/Source/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
-${HUNTER_ROOT}/Source/cmake/version.cmake # https://github.com/ruslo/hunter/blob/master/cmake/version.cmake
+${HUNTER_ROOT}/_Base # EP_BASE for all projects, HUNTER_BASE
+${HUNTER_ROOT}/ # Hunter project itself sources, HUNTER_SELF
+${HUNTER_ROOT}/.git # if cloned by git
+${HUNTER_ROOT}/cmake/Hunter # master file
+${HUNTER_ROOT}/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
 ```
-* **tag** `HUNTER_INSTALL_TAG`. Default `tag` value is [default][1]. Setted in [master]
+Or by [gate](https://github.com/hunter-packages/gate) module:
+```bash
+${HUNTER_ROOT}/_Base/SHA1/ # EP_BASE for all projects, HUNTER_BASE
+${HUNTER_ROOT}/_Base/SHA1/Self # Hunter project itself sources, HUNTER_SELF
+${HUNTER_ROOT}/_Base/SHA1/Self/cmake/Hunter # master file
+${HUNTER_ROOT}/_Base/SHA1/Self/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
+```
+* **tag** `HUNTER_INSTALL_TAG`. Default `tag` value is [default][1]. Set in [master]
 (https://github.com/ruslo/hunter/blob/master/cmake/Hunter) file
 * **name** `HUNTER_PACKAGE_NAME`
 * **component** `HUNTER_PACKAGE_COMPONENT` need to control install components separately. Otherwise if project have build one component next component will **not** be build because corresponding `Stamp/<name>-install` already touched.
@@ -64,7 +73,7 @@ Result will be:
  * `${HUNTER_BASE}/Stamp/foo-libcxx-debug`
  * `${HUNTER_BASE}/Stamp/foo-libstdcxx-debug`
 * `DOWNLOAD_DIR`:
- * `${HUNTER_ROOT}/Download/foo`
+ * `${HUNTER_BASE}/Download/foo`
 * `SOURCE_DIR`:
  * `${HUNTER_BASE}/Source/foo`
 * `BINARY_DIR`:
@@ -77,11 +86,11 @@ Result will be:
  * `${HUNTER_BASE}/Install/libstdcxx`
 
 When using toolchain libcxx:
-* `FOO_ROOT` will be setted to `${HUNTER_BASE}/Install/libcxx`
+* `FOO_ROOT` will be set to `${HUNTER_BASE}/Install/libcxx`
 * `find_package` will return `foo_LIBRARIES` as `debug;${HUNTER_BASE}/Install/libcxx/food.a;optimized;${HUNTER_BASE}/Install/libcxx/foo.a`
 
 ... using toolchain libstdcxx:
-* `FOO_ROOT` will be setted to `${HUNTER_BASE}/Install/libstdcxx`
+* `FOO_ROOT` will be set to `${HUNTER_BASE}/Install/libstdcxx`
 * `find_package` will return `foo_LIBRARIES` as `debug;${HUNTER_BASE}/Install/libstdcxx/food.a;optimized;${HUNTER_BASE}/Install/libstdcxx/foo.a`
 
 [1]: https://github.com/ruslo/polly#defaultcmake
