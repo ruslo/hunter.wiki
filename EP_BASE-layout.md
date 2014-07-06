@@ -1,4 +1,4 @@
-Project with name `<name>`
+Layout for project `<name>`
 ```bash
 TMP_DIR      = <base>/tmp/<name>
 STAMP_DIR    = <base>/Stamp/<name>
@@ -7,7 +7,7 @@ SOURCE_DIR   = <base>/Source/<name>
 BINARY_DIR   = <base>/Build/<name>
 INSTALL_DIR  = <base>/Install/<name>
 ```
-http://www.cmake.org/cmake/help/v2.8.12/cmake.html#module:ExternalProject
+* [ExternalProject](http://www.cmake.org/cmake/help/v3.0/module/ExternalProject.html)
 
 ### Tagged layout
 See `hunter_download.cmake.in`. Layout of project with name `<name[-component]-tag[-debug|-release]>`:
