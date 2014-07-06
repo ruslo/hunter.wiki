@@ -33,10 +33,10 @@ ${HUNTER_ROOT}/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/
 ```
 Or by [gate](https://github.com/hunter-packages/gate) module:
 ```bash
-${HUNTER_ROOT}/_Base/SHA1/ # EP_BASE for all projects, HUNTER_BASE
-${HUNTER_ROOT}/_Base/SHA1/Self # Hunter project itself sources, HUNTER_SELF
-${HUNTER_ROOT}/_Base/SHA1/Self/cmake/Hunter # master file
-${HUNTER_ROOT}/_Base/SHA1/Self/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
+${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/ # EP_BASE for all projects, HUNTER_BASE
+${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/Self # Hunter project itself sources, HUNTER_SELF
+${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/Self/cmake/Hunter # master file
+${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/Self/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
 ```
 * **tag** `HUNTER_INSTALL_TAG`. Default `tag` value is [default][1]. Set in [master]
 (https://github.com/ruslo/hunter/blob/master/cmake/Hunter) file
