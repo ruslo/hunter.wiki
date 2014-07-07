@@ -1,5 +1,5 @@
 Non-cmake projects can be added too. But sometimes it's not a trivial task (for example
-there are a 3 custom schemes for [OpenSSL](https://github.com/ruslo/hunter/blob/master/cmake/projects/OpenSSL/hunter.cmake)). Anyway here is a guide to add a project with custom build:
+there are a 3 custom schemes for [OpenSSL](https://github.com/ruslo/hunter/blob/master/cmake/projects/OpenSSL/hunter.cmake)). Anyway here is a guide how to add a project with custom build:
 
 ### 01. Test it manually
 ```bash
