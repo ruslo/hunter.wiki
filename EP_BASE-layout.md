@@ -23,7 +23,7 @@ INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # value of CMAKE_INSTALL_PREFIX, HUN
 ```
 `HUNTER_BASE` is a directory inside `HUNTER_ROOT`.
 
-If installed manually:
+If hunter installed manually (e.g. by `git clone https://github.com/ruslo/hunter`):
 ```bash
 ${HUNTER_ROOT}/_Base # EP_BASE for all projects, HUNTER_BASE
 ${HUNTER_ROOT}/ # Hunter project itself sources, HUNTER_SELF
