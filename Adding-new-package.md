@@ -1,8 +1,11 @@
 If package is CMake project which installed using `cmake --build <dir> --target install` then
-adding is pretty easy. Otherwise new download scheme need to be [add]
-(https://github.com/ruslo/hunter/wiki/Adding-new-package-%28custom-download-scheme%29).
+integrating is pretty easy. Otherwise new download scheme need to be [add]
+(https://github.com/ruslo/hunter/wiki/Adding-new-package-%28custom-download-scheme%29). Here is a step-by-step tutorial for a tiny package [example-A](https://github.com/forexample/example-A).
 
-### Test it manually
+### 01. Test it manually
+
+Install/verify project using wget, openssl and cmake:
+
 ```bash
 > wget https://github.com/forexample/example-A/archive/v1.0.1.tar.gz
 > openssl sha1 v1.0.1.tar.gz 
@@ -18,7 +21,7 @@ _install/example_A:
 foo.hpp
 ```
 
-### Test it using ExternalProject_Add
+### 02. Test it using ExternalProject_Add
 ```bash
 > cat CMakeLists.txt
 cmake_minimum_required(VERSION 2.8)
@@ -42,18 +45,20 @@ _install/example_A:
 foo.hpp
 ```
 
-### Add new package
-First, new `hunter.cmake` file need to be added to `projects` directory
+### 03. Add new package
+First, new `hunter.cmake` file need to be add to `projects` directory
 ```bash
 > cd ${HUNTER_ROOT}
 > mkdir cmake/projects/Example
 > cat cmake/projects/Example/hunter.cmake
-if(DEFINED HUNTER_CMAKE_PROJECTS_EXAMPLE_HUNTER_CMAKE)
+# This is a header-like file, so include guards needed
+if(DEFINED HUNTER_CMAKE_PROJECTS_EXAMPLE_HUNTER_CMAKE_)
   return()
 else()
-  set(HUNTER_CMAKE_PROJECTS_EXAMPLE_HUNTER_CMAKE 1)
+  set(HUNTER_CMAKE_PROJECTS_EXAMPLE_HUNTER_CMAKE_ 1)
 endif()
 
+# Load used modules
 include(hunter_add_version)
 include(hunter_add_version_start)
 include(hunter_download)
@@ -66,7 +71,7 @@ include(hunter_add_package)
 # mainly because other projects need to see `BOO_ROOT` variable to use in `find_package` commands.
 hunter_add_package(Boo)
 
-# Print version from 'config.cmake' trying to download
+# Print version that we are trying to download (i.e. from 'config.cmake')
 hunter_add_version_start(Example)
 
 # List of versions here...
@@ -113,17 +118,23 @@ Second, specify version in `config.cmake`:
 > grep Example cmake/config.cmake 
 hunter_config(Example VERSION 1.0.1)
 ```
-### Using
+### 04. Using
 That's all! Now package can be used:
 ```bash
 > cat CMakeLists.txt
 cmake_minimum_required(VERSION 2.8)
 
-include($ENV{HUNTER_ROOT}/cmake/Hunter)
-include(hunter_add_package)
+include("cmake/HunterGate.cmake")
+
+HunterGate(
+    URL "https://url/to/your/hunter-archive.tar.gz"
+    SHA1 "put-archive-sha1-here"
+)
 
 hunter_add_package(Example)
-
+```
+Library can be found by `EXAMPLE_ROOT` cmake variable:
+```
 find_library(
     example_release
     example_A
@@ -138,9 +149,20 @@ find_library(
 
 message("Release: ${example_release}")
 message("Debug: ${example_debug}")
+```
+Or if you library is really [cool](https://github.com/forexample/package-example), by `find_package`:
+```cmake
+find_package(Example CONFIG REQUIRED)
+```
+Note: see [CMAKE_PREFIX_PATH](http://www.cmake.org/cmake/help/v3.0/command/find_package.html?highlight=CMAKE_PREFIX_PATH)
+
+### 05. Test
+
+Let's test it:
+```
 > cmake -H. -B_builds
 -- [hunter] HUNTER_ROOT: /.../hunter
--- [hunter] EXAMPLE_ROOT: /.../hunter/_base/Install/default (ver.: 1.0.1)
+-- [hunter] EXAMPLE_ROOT: /.../hunter/_Base/Install/default (ver.: 1.0.1)
 ...
 [  6%] Creating directories for 'Example-default-release'
 [ 12%] Performing download step (download, verify and extract) for 'Example-default-release'
@@ -153,10 +175,10 @@ Install the project...
 ...
 -- Install configuration: "Debug"
 ...
-Release: /.../hunter/_base/Install/default/libexample_A.a
-Debug: /.../hunter/_base/Install/default/libexample_Ad.a
+Release: /.../hunter/_Base/Install/default/libexample_A.a
+Debug: /.../hunter/_Base/Install/default/libexample_Ad.a
 ```
 Note that new cmake variable `EXAMPLE_ROOT` added:
 ```bash
--- [hunter] EXAMPLE_ROOT: /.../hunter/_base/Install/default (ver.: 1.0.1)
+-- [hunter] EXAMPLE_ROOT: /.../hunter/_Base/Install/default (ver.: 1.0.1)
 ``` 
