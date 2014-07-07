@@ -111,10 +111,10 @@ Next steps are similar to [simple cmake-based](https://github.com/ruslo/hunter/w
 project add:
 ```
 > cat cmake/projects/ios_sim/hunter.cmake 
-if(DEFINED HUNTER_CMAKE_PROJECTS_IOS_SIM_HUNTER_CMAKE)
+if(DEFINED HUNTER_CMAKE_PROJECTS_IOS_SIM_HUNTER_CMAKE_)
   return()
 else()
-  set(HUNTER_CMAKE_PROJECTS_IOS_SIM_HUNTER_CMAKE 1)
+  set(HUNTER_CMAKE_PROJECTS_IOS_SIM_HUNTER_CMAKE_ 1)
 endif()
 
 include(hunter_add_version)
