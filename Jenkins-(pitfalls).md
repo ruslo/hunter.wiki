@@ -1,4 +1,5 @@
-### Fetch failed (windows)
+### Fetch failed (windows) #1 
+
 
 * Error message
 
@@ -22,3 +23,6 @@ if os.name == 'nt':
   # Fix windows error: `path too long`
   os.system('rmdir _builds /s /q')
 ```
+
+### Fetch failed (windows) #2
+* Same reason but another solution. Tune git: [windows path too long for git](http://stackoverflow.com/a/22831095/2288008)
