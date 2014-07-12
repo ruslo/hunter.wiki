@@ -20,3 +20,9 @@ If error is stable you can try to rebuild cmake with system curl:
 ```
 
 If error is sporadic, well, C’est la vie, hit rebuild again (TODO retry parameter?)
+
+### *_ROOT modification
+
+`HunterGate` function clears all `*_ROOT` variables of internal packages
+(master file `<HUNTER_SELF>/cmake/Hunter` to be precise). So if you set `<LIB>_ROOT` variable
+between `HunterGate` and `hunter_add_package` calls hunter will not work correctly.
