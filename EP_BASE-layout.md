@@ -23,6 +23,8 @@ INSTALL_DIR  = ${HUNTER_BASE}/Install/<tag> # value of CMAKE_INSTALL_PREFIX, HUN
 ```
 `HUNTER_BASE` is a directory inside `HUNTER_ROOT`.
 
+### Manual installation layout
+
 If hunter installed manually (e.g. by `git clone https://github.com/ruslo/hunter`):
 ```bash
 ${HUNTER_ROOT}/_Base # EP_BASE for all projects, HUNTER_BASE
@@ -31,13 +33,38 @@ ${HUNTER_ROOT}/.git # if cloned by git
 ${HUNTER_ROOT}/cmake/Hunter # master file
 ${HUNTER_ROOT}/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
 ```
-Or by [gate](https://github.com/hunter-packages/gate) module:
+
+### Gate installation layout
+
+If installed by [gate](https://github.com/hunter-packages/gate) module:
 ```bash
 ${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/ # EP_BASE for all projects, HUNTER_BASE
 ${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/Self # Hunter project itself sources, HUNTER_SELF
 ${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/Self/cmake/Hunter # master file
 ${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/Self/cmake/config.cmake # https://github.com/ruslo/hunter/blob/master/cmake/config.cmake
 ```
+
+### Toolchain utils
+
+Additionally directory `Toolchains` hold some cached info about used toolchain:
+```bash
+${HUNTER_BASE}/Toolchains/<tag>/default_generator.info
+${HUNTER_BASE}/Toolchains/<tag>/toolchain.info
+```
+
+### Directory lock
+
+Both gate installation and per package installation can be started asynchronously at the same time.
+Used `HUNTER_BASE` directory will be locked to avoid conflicts. Next paths used:
+```bash
+${HUNTER_BASE}/directory-lock # when somebody adding package to hunter root 
+${HUNTER_BASE}/directory-lock/info # PROJECT_BINARY_DIR of that project
+${HUNTER_BASE}/directory-lock/fullinfo # more info, like tag and build time
+${HUNTER_BASE}/install-gate-done # This file created by process that have installed hunter by gate module
+```
+
+### Overview
+
 * **tag** `HUNTER_INSTALL_TAG`. Default `tag` value is [default][1]. Set in [master]
 (https://github.com/ruslo/hunter/blob/master/cmake/Hunter) file
 * **name** `HUNTER_PACKAGE_NAME`
@@ -45,11 +72,6 @@ ${HUNTER_ROOT}/_Base/${HUNTER_SHA1}/Self/cmake/config.cmake # https://github.com
 * **debug release ...** `HUNTER_PACKAGE_VARIANTS`. For optimization, do not generate/run project if `Stamp/<name>-install` already touched
 * `HUNTER_PACKAGE_BASENAME: <name[-component]-tag>`
 
-Additionally directory `Toolchains` hold some cached info about used toolchain:
-```bash
-${HUNTER_BASE}/Toolchains/<tag>/default_generator.info
-${HUNTER_BASE}/Toolchains/<tag>/toolchain.info
-```
 ### Example
 * library `foo`
 * `CMAKE_DEBUG_POSTFIX` equal `d`
