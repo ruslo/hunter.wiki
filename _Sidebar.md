@@ -2,3 +2,4 @@
  * [GTest](https://github.com/ruslo/hunter/wiki/gtest)
  * [CppNetlib.URI](https://github.com/ruslo/hunter/wiki/CppNetlib.URI)
  * [Boost](https://github.com/ruslo/hunter/wiki/Boost)
+ * [JsonSpirit](https://github.com/ruslo/hunter/wiki/JsonSpirit)
