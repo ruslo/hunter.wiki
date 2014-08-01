@@ -1,0 +1,1 @@
+Cross-platform package manager for CMake.
