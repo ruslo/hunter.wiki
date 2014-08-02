@@ -2,6 +2,9 @@
 * TODO
 * Default: `ON`
 
+### HUNTER_ROOT
+* TODO
+
 ### HUNTER_STATUS_PRINT
 * TODO
 * Default: `ON`
