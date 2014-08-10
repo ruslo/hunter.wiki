@@ -51,4 +51,4 @@ cmake -H./examples/Sugar/ -B./_builds -DHUNTER_ROOT="`pwd`" -DHUNTER_BASE="`pwd`
 
 #### HUNTER_PACKAGE_DOWNLOAD_DIR
 
-* Directory with downloaded archives. Usually `${HUNTER_BASE}/Download/<package-name>`. Can be defined for testing purpose.
+* Directory with downloaded archives. Usually `${HUNTER_BASE}/Download/<package-name>`. Can be customized by user for testing purpose.
