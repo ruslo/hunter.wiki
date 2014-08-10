@@ -22,6 +22,10 @@ See [example]
 
 * Set by `HunterGate` (usually `${HUNTER_ROOT}/_Base/${HUNTER_SHA1}`). This is the directory where all packages that belongs to given SHA1 resides. See [layout]
 (https://github.com/ruslo/hunter/wiki/EP_BASE-layout).
+* This variable is customizable if used without gate, e.g. for testing hunter itself:
+```
+cmake -H./examples/Sugar/ -B./_builds -DHUNTER_ROOT="`pwd`" -DHUNTER_BASE="`pwd`/_builds/_Base"
+```
 
 #### HUNTER_SELF
 
