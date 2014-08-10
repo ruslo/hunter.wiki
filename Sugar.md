@@ -1,6 +1,7 @@
 ##### Sugar
 
 * [Project](https://github.com/ruslo/sugar)
+* [Dev branch](https://github.com/ruslo/hunter/tree/sugar)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/Sugar/CMakeLists.txt)
 
 ```cmake
