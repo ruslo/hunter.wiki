@@ -46,3 +46,9 @@ cmake -H./examples/Sugar/ -B./_builds -DHUNTER_ROOT="`pwd`" -DHUNTER_BASE="`pwd`
 #### HUNTER_GATE_INSTALL_DONE
 
 * Synchronization file. If multiple processes simultaniously try to init `HUNTER_BASE` directory (by `HunterGate` command) only one of them will do it, other will wait until `HUNTER_GATE_INSTALL_DONE` file created. Usually `${HUNTER_BASE}/install-gate-done`.
+
+### cmake/Hunter
+
+#### HUNTER_PACKAGE_DOWNLOAD_DIR
+
+* Directory with downloaded archives. Usually `${HUNTER_BASE}/Download/<package-name>`. Can be defined for testing purpose.
