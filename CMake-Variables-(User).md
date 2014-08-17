@@ -6,11 +6,11 @@
 * TODO
 
 ### HUNTER_STATUS_PRINT
-* TODO
+* Print current build status
 * Default: `ON`
 
 ### HUNTER_STATUS_DEBUG
-* TODO
+* Print a lot of info
 * Default: `OFF`
 
 ### HUNTER_RUN_INSTALL
