@@ -1,4 +1,4 @@
-### HunterGate.cmake
+# HunterGate.cmake
 
 #### HUNTER_ROOT
 
@@ -47,8 +47,14 @@ cmake -H./examples/Sugar/ -B./_builds -DHUNTER_ROOT="`pwd`" -DHUNTER_BASE="`pwd`
 
 * Synchronization file. If multiple processes simultaniously try to init `HUNTER_BASE` directory (by `HunterGate` command) only one of them will do it, other will wait until `HUNTER_GATE_INSTALL_DONE` file created. Usually `${HUNTER_BASE}/install-gate-done`.
 
-### cmake/Hunter
+# cmake/Hunter
 
 #### HUNTER_PACKAGE_DOWNLOAD_DIR
 
 * Directory with downloaded archives. Usually `${HUNTER_BASE}/Download/<package-name>`. Can be customized by user for testing purpose.
+
+# *External*
+
+#### HUNTER_CMAKE_GENERATOR
+
+* Set by [toolchain](https://github.com/ruslo/polly/blob/master/utilities/polly_init.cmake). This generator used for all the projects in superbuild (optimization possible, like `NMake` -> `Visual Studio`)
