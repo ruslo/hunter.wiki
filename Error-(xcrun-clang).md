@@ -1,6 +1,6 @@
 ##### *What happens*
 
-* CMake fatal error with message `[hunter] 'xcrun -f clang++' failed`
+* CMake fatal error with message `[hunter ** FATAL ERROR **] 'xcrun -f clang++' failed`
 
 ##### *What to do*
 
