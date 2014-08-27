@@ -1,6 +1,6 @@
 ##### *What happens*
 
-* CMake fatal error with message `[hunter] OpenSSL: MSVC 2013 minimum required ...`
+* CMake fatal error with message `[hunter ** FATAL ERROR **] OpenSSL: MSVC 2013 minimum required ...`
 
 ##### *What to do*
 
