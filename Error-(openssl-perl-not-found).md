@@ -1,6 +1,6 @@
 ##### *What happens*
 
-* CMake fatal error with message `[hunter] OpenSSL: perl not found`. Perl is [mandatory][1] for installation on windows.
+* CMake fatal error with message `[hunter ** FATAL ERROR **] OpenSSL: perl not found`. Perl is [mandatory][1] for installation on windows.
 
 ##### *What to do*
 
