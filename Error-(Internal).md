@@ -1,6 +1,6 @@
 ##### *What happens*
 
-* Any CMake fatal error with message `[hunter **INTERNAL**] ...`
+* Any CMake fatal error with message `[hunter ** INTERNAL **] ...`
 
 ##### *What to do*
 
