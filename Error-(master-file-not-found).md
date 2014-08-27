@@ -1,6 +1,6 @@
 ##### *What happens*
 
-* CMake fatal error with message `[hunter] Master file not found`
+* CMake fatal error with message `[hunter ** FATAL ERROR **] Master file not found`
 
 ##### *What to do*
 
