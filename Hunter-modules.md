@@ -1,3 +1,46 @@
 ### hunter_pick_scheme
 
-* https://github.com/ruslo/hunter/blob/master/cmake/modules/hunter_pick_scheme.cmake
+* [Source](https://github.com/ruslo/hunter/blob/master/cmake/modules/hunter_pick_scheme.cmake)
+
+This command used to pick a [download scheme](https://github.com/ruslo/hunter/wiki/Download-schemes) for current project and called before `hunter_download` in `project/<ProjectName>/hunter.cmake` module:
+
+```cmake
+hunter_pick_scheme(
+    DEFAULT default_scheme_name # this scheme will be used by default
+    COMBINED combined_scheme_name # this scheme will be used for multi-configuration generators
+    IPHONEOS ios_scheme_name # this scheme will be used to build for iOS platform
+    WINDOWS windows_scheme # this scheme will be used on windows
+)
+```
+
+Examples:
+
+```cmake
+# This is regular cmake project
+hunter_pick_scheme(
+    DEFAULT url_sha1_release_debug
+    COMBINED url_sha1_combined_release_debug
+)
+```
+
+```cmake
+# This is no-install (unpack only) project
+hunter_pick_scheme(DEFAULT url_sha1_no_install)
+```
+
+```cmake
+# Boost bjam 
+hunter_pick_scheme(
+    DEFAULT url_sha1_boost_library
+    IPHONEOS url_sha1_boost_ios_library
+)
+```
+
+```cmake
+# OpenSSL
+hunter_pick_scheme(
+    DEFAULT url_sha1_openssl
+    IPHONEOS url_sha1_openssl_ios
+    WINDOWS url_sha1_openssl_windows
+)
+```
