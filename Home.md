@@ -13,5 +13,9 @@ Cross-platform package manager for CMake.
 * [Adding new package (custom download scheme)]
 (https://github.com/ruslo/hunter/wiki/Adding-new-package-%28custom-download-scheme%29)
 
+### Develop
+* [Download schemes](https://github.com/ruslo/hunter/wiki/Download-schemes)
+* [Hunter modules](https://github.com/ruslo/hunter/wiki/Hunter-modules)
+
 ### Internals
 * [Layout](https://github.com/ruslo/hunter/wiki/EP_BASE-layout)
