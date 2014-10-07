@@ -44,3 +44,17 @@ hunter_pick_scheme(
     WINDOWS url_sha1_openssl_windows
 )
 ```
+
+### hunter_config
+
+* [Source](https://github.com/ruslo/hunter/blob/master/cmake/modules/hunter_config.cmake)
+
+This command will choose which version of package to build exactly:
+
+```cmake
+hunter_config(
+    <PackageName>
+    VERSION 1.2.8-hunter # Version from "project/<ProjectName>/hunter.cmake"
+    CMAKE_ARGS OPTION1=OFF OPTION2=ON # Arguments that will be forwarded to CMake build command (optional)
+)
+```
