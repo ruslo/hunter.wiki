@@ -1,4 +1,4 @@
-Since not every package use CMake as a build tool there are templates for [ExternalProject_Add][1] command. These templates called [download schemes][2]. For example see [tutorial][3] how to trigger `xcodebuild` instead of CMake. Command [hunter_pick_scheme][6] will help you to choose appropriate scheme if there are several of them.
+Since not every package use CMake as a build tool there are templates for [ExternalProject_Add][1] command. These templates called [download schemes][2] and allow usage of custom build tools. For example see [tutorial][3] how to trigger `xcodebuild` instead of CMake. Command [hunter_pick_scheme][6] will help you to choose appropriate scheme if there are several of them.
 
 ## General
 
