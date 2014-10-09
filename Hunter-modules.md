@@ -1,3 +1,6 @@
+* [hunter_pick_scheme](https://github.com/ruslo/hunter/wiki/Hunter-modules#hunter_pick_scheme)
+* [hunter_config](https://github.com/ruslo/hunter/wiki/Hunter-modules#hunter_config)
+
 ### hunter_pick_scheme
 
 * [Source](https://github.com/ruslo/hunter/blob/master/cmake/modules/hunter_pick_scheme.cmake)
