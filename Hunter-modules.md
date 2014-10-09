@@ -63,3 +63,11 @@ hunter_config(
     CMAKE_ARGS OPTION1=OFF OPTION2=ON # Arguments that will be forwarded to CMake build command (optional)
 )
 ```
+
+`OPTION1=OFF` and `OPTION2=ON` will be used to build your third-party package. This is similar to [ExternalProject_Add][1] command sub-option `CMAKE_ARGS`. In the case above Hunter-engine will build this package something like this:
+```bash
+> cmake -H. -B_builds -DOPTION1=OFF -DOPTION2=ON
+> cmake --build _builds --target install
+```
+
+[1]: http://www.cmake.org/cmake/help/v3.0/module/ExternalProject.html
