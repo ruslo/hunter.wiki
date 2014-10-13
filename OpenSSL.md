@@ -12,3 +12,8 @@ find_package(OpenSSL REQUIRED)
 include_directories("${OPENSSL_INCLUDE_DIR}")
 target_link_libraries(... ${OPENSSL_LIBRARIES})
 ```
+
+### Bugs
+* https://github.com/ruslo/hunter/issues/28
+* https://github.com/ruslo/hunter/issues/29
+* https://github.com/ruslo/hunter/issues/30
