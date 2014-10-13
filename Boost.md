@@ -14,3 +14,8 @@ if(is_ios)
 endif()
 ```
 * To build boost shared libs create [toolchain](https://github.com/ruslo/polly) with `HUNTER_ENABLE_BOOST_SHARED` option `ON`
+
+#### Bugs
+* https://github.com/ruslo/hunter/issues/26
+* https://github.com/ruslo/hunter/issues/25
+* https://github.com/ruslo/hunter/issues/27
