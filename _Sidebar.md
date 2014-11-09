@@ -7,3 +7,4 @@
  * [JsonSpirit](https://github.com/ruslo/hunter/wiki/JsonSpirit)
  * [LLVM (Clang)](https://github.com/ruslo/hunter/wiki/LLVM-%28Clang%29)
  * [Leathers](https://github.com/ruslo/hunter/wiki/Leathers)
+ * [Comet](https://github.com/ruslo/hunter/wiki/Comet)
