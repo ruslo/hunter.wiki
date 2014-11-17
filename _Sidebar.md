@@ -1,3 +1,4 @@
+* [HOME](https://github.com/ruslo/hunter/wiki)
 * Packages
  * [Sugar](https://github.com/ruslo/hunter/wiki/Sugar)
  * [GTest](https://github.com/ruslo/hunter/wiki/gtest)
