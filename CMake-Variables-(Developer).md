@@ -47,6 +47,10 @@ cmake -H./examples/Sugar/ -B./_builds -DHUNTER_ROOT="`pwd`" -DHUNTER_BASE="`pwd`
 
 * Synchronization file. If multiple processes simultaniously try to init `HUNTER_BASE` directory (by `HunterGate` command) only one of them will do it, other will wait until `HUNTER_GATE_INSTALL_DONE` file created. Usually `${HUNTER_BASE}/install-gate-done`.
 
+#### HUNTER_IGNORE_BROKEN_PACKAGE_ERROR
+
+* Ignore error [broken package](https://github.com/ruslo/hunter/wiki/Error-%28broken-package%29). Used to test fixes of broken packages.
+
 # cmake/Hunter
 
 #### HUNTER_PACKAGE_DOWNLOAD_DIR
