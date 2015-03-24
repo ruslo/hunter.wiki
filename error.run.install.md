@@ -12,7 +12,7 @@
 
 ##### *What to do*
 
-* Check that Hunter root directory and archive version in error message is correct and set `HUNTER_RUN_INSTALL=ON`
+* Check that Hunter root directory and archive version in error message is correct and set [HUNTER_RUN_INSTALL=ON](https://github.com/ruslo/hunter/wiki/CMake-Variables-%28User%29#hunter_run_install)
 * Also if you're sure about the project you can set default value by `option` command:
 ```
 option(HUNTER_RUN_INSTALL "Run Hunter autoinstall" ON)
