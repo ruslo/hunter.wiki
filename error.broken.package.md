@@ -6,5 +6,6 @@
 
 * Seems that the package is broken for current configuration (version, toolchain, option, ...)
 * Set [HUNTER_IGNORE_BROKEN_PACKAGE_ERROR][1] to ignore message and try to build package anyway
+* If you know how to fix this build error please submit a patch
 
 [1]: https://github.com/ruslo/hunter/wiki/CMake-Variables-%28Developer%29#hunter_ignore_broken_package_error
