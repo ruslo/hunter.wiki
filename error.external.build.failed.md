@@ -21,7 +21,7 @@ The specified path, file name, or both are too long.  The fully qualified
 file name must be less than 260 characters, and the directory name must be
 less than 248 characters.
 ```
-can be fixed by setting `HUNTER_ROOT` environment variable to some short path, like `C:\_hunter`. Alternatively you can set `HUNTER_BINARY_DIR` environment variable. In this case all installed packages will be kept in `HUNTER_ROOT` but all builds will be triggered in `HUNTER_BINARY_DIR`. Note that if several Hunter-ID will be send to `HUNTER_BINARY_DIR` they will block each other and will be build sequentially (builds in `HUNTER_ROOT` lock different directories so different Hunter-ID instances work in parallel).
+can be fixed by setting `HUNTER_ROOT` environment variable to some short path, like `C:\_hunter`. Alternatively you can set [HUNTER_BINARY_DIR](https://github.com/ruslo/hunter/wiki/CMake-Variables-%28User%29#hunter_binary_dir-environment-variable) environment variable. In this case all installed packages will be kept in `HUNTER_ROOT` but all builds will be triggered in `HUNTER_BINARY_DIR`. Note that if several Hunter-ID will be send to `HUNTER_BINARY_DIR` they will block each other and will be build sequentially (builds in `HUNTER_ROOT` lock different directories so different Hunter-ID instances work in parallel).
 
 ##### *Unfixable errors*
 
