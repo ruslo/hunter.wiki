@@ -3,7 +3,7 @@
 * CMake fatal error with message:
 `[hunter ** FATAL ERROR **] Can't lock, upgrade to CMake 3.2 or use HUNTER_SKIP_LOCK`
 
-##### Explanation
+##### *Explanation*
 
 * Since Hunter can be shared between several instances of CMake builds there must be some synchronization instrument to start downloads/builds correctly. This instrument is available since CMake 3.2: [file(LOCK ...)](http://www.cmake.org/cmake/help/v3.2/command/file.html)
 
