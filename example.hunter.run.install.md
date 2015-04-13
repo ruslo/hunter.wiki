@@ -1,4 +1,4 @@
-Example to show the usefulness of [HUNTER_RUN_INSTALL]() option.
+Example to show the usefulness of [HUNTER_RUN_INSTALL](https://github.com/ruslo/hunter/wiki/CMake-Variables-%28User%29#hunter_run_install) option.
 
 #### Example 1
 Assume you usually use `/home/username/tools/hunter` directory to install packages by specifying `HUNTER_ROOT` environment variable. Lets guess one time for any reason this variable is accidentially empty. Hunter will report this error while trying to find master file in default `/home/username/.hunter` location and when nothing found it will offer you to run auto-install explicitly:
