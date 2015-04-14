@@ -5,7 +5,10 @@
 
 ##### Explanation
 
-* Though CMake works fine with spaces (hence Hunter) some packages (Makefile-based custom build schemes like Qt or OpenSSL) doesn't work with paths which contain space symbols
+* Though CMake works fine with spaces (hence Hunter) some packages doesn't work with paths which contain space symbols. Examples:
+ * [OpenSSL](https://github.com/openssl/openssl/pull/185)
+ * [Qt (see: `The install path must not contain any spaces`)](http://doc.qt.io/qt-5/windows-building.html)
+ * [Boost MINGW](http://article.gmane.org/gmane.comp.lib.boost.devel/259156)
 
 ##### *What to do*
 
