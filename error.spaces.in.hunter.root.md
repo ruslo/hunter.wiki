@@ -12,4 +12,5 @@
 
 ##### *What to do*
 
-* Set another `HUNTER_ROOT` [location](https://github.com/ruslo/hunter/wiki/error.detect.hunter.root)
+* Set another `HUNTER_ROOT` [location](https://github.com/ruslo/hunter/wiki/error.detect.hunter.root) (**recommended**)
+* Set `HUNTER_ALLOW_SPACES_IN_PATH=ON` CMake variable to suppress this warning (**not** recommended)
