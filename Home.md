@@ -6,9 +6,9 @@ Cross-platform package manager for CMake.
 (https://github.com/ruslo/hunter/wiki/Multiple-HunterGate-commands-%28e.g.-projects-subprojects%29)
 
 ### Tutorials
-* [Adding new package](https://github.com/ruslo/hunter/wiki/Adding-new-package)
+* [Adding new package](https://github.com/ruslo/hunter/wiki/usr.adding.new.package)
 * [Adding new package (custom download scheme)]
-(https://github.com/ruslo/hunter/wiki/Adding-new-package-%28custom-download-scheme%29)
+(https://github.com/ruslo/hunter/wiki/usr.adding.new.package.custom.scheme)
 
 ### Develop
 * [CMake variables](https://github.com/ruslo/hunter/wiki/CMake-Variables-%28Developer%29)
