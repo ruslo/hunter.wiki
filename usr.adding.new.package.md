@@ -4,7 +4,7 @@ If package is CMake project without third party dependencies which installed usi
 
 ### 01. Test it manually
 
-Install/verify project using wget, openssl and cmake:
+Install/verify project using Wget, OpenSSL and CMake:
 
 ```bash
 > wget https://github.com/forexample/example-A/archive/v1.0.1.tar.gz
