@@ -16,4 +16,4 @@ Cross-platform package manager for CMake.
 * [Hunter modules](https://github.com/ruslo/hunter/wiki/Hunter-modules)
 
 ### Internals
-* [Layout](https://github.com/ruslo/hunter/wiki/EP_BASE-layout)
+* [Layout](https://github.com/ruslo/hunter/wiki/dev.layout)
