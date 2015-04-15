@@ -1,4 +1,4 @@
-Cross-platform package manager for CMake.
+Cross-platform package manager for C++ (based on CMake ExternalProject).
 
 ### Usage
 * [CMake variables](https://github.com/ruslo/hunter/wiki/usr.variables)
