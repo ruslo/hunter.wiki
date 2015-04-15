@@ -30,8 +30,7 @@ include(ExternalProject) # ExternalProject_Add
 
 ExternalProject_Add(
     Example
-    URL
-    https://github.com/forexample/example-A/archive/v1.0.1.tar.gz
+    URL https://github.com/forexample/example-A/archive/v1.0.1.tar.gz
     URL_HASH SHA1=48179067d11828dc347f98fc148654f88766529d
     CMAKE_ARGS
     "-DCMAKE_INSTALL_PREFIX=${CMAKE_CURRENT_LIST_DIR}/_install"
@@ -60,19 +59,9 @@ endif()
 
 # Load used modules
 include(hunter_add_version)
-include(hunter_add_version_start)
 include(hunter_download)
 include(hunter_pick_scheme)
 include(hunter_add_package)
-
-# Add dependencies.
-# If project "Foo" depends on other external project "Boo", dependent project "Boo" need to be add not only
-# because "Foo" use installed "Boo"'s libraries (they will be installed when "Foo" build anyway), but
-# mainly because other projects need to see `BOO_ROOT` variable to use in `find_package` commands.
-hunter_add_package(Boo)
-
-# Print version that we are trying to download (i.e. from 'config.cmake')
-hunter_add_version_start(Example)
 
 # List of versions here...
 hunter_add_version(
@@ -101,10 +90,8 @@ hunter_add_version(
 
 # Pick a download scheme
 hunter_pick_scheme(
-    DEFAULT
-    url_sha1_release_debug # For separate release/debug generators, like Makefile
-    COMBINED
-    url_sha1_combined_release_debug # For Xcode and Visual Studio
+    DEFAULT url_sha1_release_debug # For separate release/debug generators, like Makefile
+    COMBINED url_sha1_combined_release_debug # For Xcode and Visual Studio
 )
 
 # Download package.
@@ -113,16 +100,16 @@ hunter_pick_scheme(
 #     * libexample_Ad.a
 hunter_download(PACKAGE_NAME Example)
 ```
-Second, specify version in `config.cmake`:
+Second, specify version in default `config.cmake`:
 ```bash
-> grep Example cmake/config.cmake 
+> grep Example cmake/config/default.cmake 
 hunter_config(Example VERSION 1.0.1)
 ```
 ### 04. Using
 That's all! Now package can be used:
 ```bash
 > cat CMakeLists.txt
-cmake_minimum_required(VERSION 2.8)
+cmake_minimum_required(VERSION 3.0)
 
 include("cmake/HunterGate.cmake")
 
@@ -161,11 +148,12 @@ Note: see [CMAKE_PREFIX_PATH](http://www.cmake.org/cmake/help/v3.0/command/find_
 Let's test it:
 ```
 > cmake -H. -B_builds
--- [hunter] HUNTER_ROOT: /.../hunter
--- [hunter] EXAMPLE_ROOT: /.../hunter/_Base/Install/default (ver.: 1.0.1)
+-- [hunter] HUNTER_ROOT: /.../Hunter
+-- [hunter] [ Hunter-ID: 7912489 | Config-ID: f1ec619 | Toolchain-ID: f8714ae ]
 ...
-[  6%] Creating directories for 'Example-default-release'
-[ 12%] Performing download step (download, verify and extract) for 'Example-default-release'
+-- [hunter] EXAMPLE_ROOT: /.../Hunter/_Base/7912489/f1ec619/f8714ae/Install (ver.: 1.0.1)
+-- [hunter] Building Example
+...
 -- downloading...
 ...
      src='https://github.com/forexample/example-A/archive/v1.0.1.tar.gz'
@@ -175,10 +163,6 @@ Install the project...
 ...
 -- Install configuration: "Debug"
 ...
-Release: /.../hunter/_Base/Install/default/libexample_A.a
-Debug: /.../hunter/_Base/Install/default/libexample_Ad.a
+Release: /.../Hunter/_Base/7912489/f1ec619/f8714ae/Install/libexample_A.a
+Debug: /.../Hunter/_Base/7912489/f1ec619/f8714ae/Install/libexample_Ad.a
 ```
-Note that new cmake variable `EXAMPLE_ROOT` added:
-```bash
--- [hunter] EXAMPLE_ROOT: /.../hunter/_Base/Install/default (ver.: 1.0.1)
-``` 
