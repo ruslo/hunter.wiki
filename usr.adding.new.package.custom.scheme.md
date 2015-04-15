@@ -1,4 +1,4 @@
-Non-cmake projects can be added too. But sometimes it's not a trivial task (for example
+Non-CMake projects can be added too. But sometimes it's not a trivial task (for example
 there are a 3 custom schemes for [OpenSSL](https://github.com/ruslo/hunter/blob/master/cmake/projects/OpenSSL/hunter.cmake)). Anyway here is a guide how to add a project with custom build:
 
 ### 01. Test it manually
@@ -16,7 +16,7 @@ build/Release/ios-sim
 ### 02. Test it using ExternalProject_Add
 ```bash
 > cat CMakeLists.txt
-cmake_minimum_required(VERSION 2.8)
+cmake_minimum_required(VERSION 3.0)
 
 include(ExternalProject) # ExternalProject_Add
 
@@ -43,20 +43,24 @@ ExternalProject_Add(
 ios-sim
 ```
 ### 03. Add new package
-First, custom download scheme need to be added to `cmake/schemes` directory
-(*Note*: about directories [layout](https://github.com/ruslo/hunter/wiki/EP_BASE-layout)):
+First, custom build scheme need to be added to `cmake/schemes` directory
+(*Note*: about directories [layout](https://github.com/ruslo/hunter/wiki/dev.layout)):
 ```bash
 > cd ${HUNTER_ROOT}
 > cat cmake/schemes/url_sha1_ios_sim.cmake.in
 # This is configuration file, variable @SOME_VARIABLE_NAME@ will be substituted during configure_file command
-cmake_minimum_required(VERSION 2.8)
+cmake_minimum_required(VERSION 3.0)
+
+# If such variables like `CMAKE_CXX_FLAGS` or `CMAKE_CXX_COMPILER` not used by scheme
+# setting `LANGUAGES` to `NONE` will speed-up build a little bit. If you have any problems/glitches
+# use regular `project(Hunter)` command
+project(Hunter LANGUAGES NONE)
 
 include(ExternalProject) # ExternalProject_Add
 
 # some Hunter modules will be used
 list(APPEND CMAKE_MODULE_PATH "@HUNTER_SELF@/cmake/modules")
 
-include(hunter_assert_lists_equal)
 include(hunter_status_debug)
 include(hunter_test_string_not_empty)
 
@@ -65,38 +69,25 @@ hunter_status_debug("Scheme: url_sha1_ios_sim")
 
 # Check variables is not empty
 hunter_test_string_not_empty("@HUNTER_SELF@")
-hunter_test_string_not_empty("@HUNTER_BASE@")
-hunter_test_string_not_empty("@HUNTER_PACKAGE_BASENAME@")
+hunter_test_string_not_empty("@HUNTER_EP_NAME@")
 hunter_test_string_not_empty("@HUNTER_PACKAGE_URL@")
 hunter_test_string_not_empty("@HUNTER_PACKAGE_SHA1@")
 hunter_test_string_not_empty("@HUNTER_PACKAGE_DOWNLOAD_DIR@")
 hunter_test_string_not_empty("@HUNTER_PACKAGE_SOURCE_DIR@")
-hunter_test_string_not_empty("@HUNTER_PACKAGE_INSTALL_DIR@")
-
-# Some schemes add variants of build (like release/debug),
-# for optimization HUNTER_PACKAGE_VARIANTS used to skip project creation if
-# package already installed. This command effectively checks that list of variants of this scheme is empty.
-hunter_assert_lists_equal(@HUNTER_PACKAGE_VARIANTS@)
-
-set_directory_properties(
-    PROPERTIES
-    EP_BASE
-    @HUNTER_BASE@
-)
+hunter_test_string_not_empty("@HUNTER_INSTALL_PREFIX@")
 
 ExternalProject_Add(
-    @HUNTER_PACKAGE_BASENAME@
+    @HUNTER_EP_BASE@ # Name of the external project. Actually not used set for beautify logging messages
     URL
-    @HUNTER_PACKAGE_URL@
+    @HUNTER_PACKAGE_URL@ # URL of the package to download
     URL_HASH
-    SHA1=@HUNTER_PACKAGE_SHA1@
+    SHA1=@HUNTER_PACKAGE_SHA1@ # SHA1 hash
     DOWNLOAD_DIR
-    "@HUNTER_PACKAGE_DOWNLOAD_DIR@"
+    "@HUNTER_PACKAGE_DOWNLOAD_DIR@" # Archive destination location
     SOURCE_DIR
-    "@HUNTER_PACKAGE_SOURCE_DIR@"
+    "@HUNTER_PACKAGE_SOURCE_DIR@" # Unpack directory
     INSTALL_DIR
-    "@HUNTER_PACKAGE_INSTALL_DIR@"
-        # not used, just avoid creating Install/<name> empty directory
+    "@HUNTER_INSTALL_PREFIX@" # not used actually (see install command)
     CONFIGURE_COMMAND
     ""
     BUILD_COMMAND
@@ -104,10 +95,10 @@ ExternalProject_Add(
     BUILD_IN_SOURCE
     1
     INSTALL_COMMAND
-    "${CMAKE_COMMAND}" -E copy build/Release/ios-sim "@HUNTER_PACKAGE_INSTALL_DIR@"
+    "@CMAKE_COMMAND@" -E copy build/Release/ios-sim "@HUNTER_INSTALL_PREFIX@"
 )
 ```
-Next steps are similar to [simple cmake-based](https://github.com/ruslo/hunter/wiki/Adding-new-package)
+Next steps are similar to [simple CMake-based](https://github.com/ruslo/hunter/wiki/usr.adding.new.package)
 project add:
 ```
 > cat cmake/projects/ios_sim/hunter.cmake 
@@ -118,11 +109,8 @@ else()
 endif()
 
 include(hunter_add_version)
-include(hunter_add_version_start)
 include(hunter_download)
 include(hunter_pick_scheme)
-
-hunter_add_version_start(ios_sim)
 
 hunter_add_version(
     PACKAGE_NAME
@@ -135,7 +123,7 @@ hunter_add_version(
     4328b3c8e6b455631d52b7ce5968170c9769eb1e
 )
 
-hunter_pick_scheme(DEFAULT url_sha1_ios_sim)
+hunter_pick_scheme(DEFAULT url_sha1_ios_sim) # Use new custom scheme
 hunter_download(PACKAGE_NAME ios_sim)
 ```
 ```
@@ -161,12 +149,12 @@ hunter_add_package(ios_sim)
 find_program(IOS_SIM_EXECUTABLE ios-sim ${IOS_SIM_ROOT})
 message("ios_sim: ${IOS_SIM_EXECUTABLE}")
 > cmake -H. -B_builds
--- [hunter] HUNTER_ROOT: /.../hunter
--- [hunter] IOS_SIM_ROOT: /.../hunter/_Base/Install/default (ver.: 1.8.2)
+-- [hunter] HUNTER_ROOT: /.../Hunter
+-- [hunter] [ Hunter-ID: 7912489 | Config-ID: 9ec2ff8 | Toolchain-ID: c018e63 ]
+-- [hunter] IOS_SIM_ROOT: /.../Hunter/_Base/7912489/9ec2ff8/c018e63/Install (ver.: 3.1.1)
 ...
 -- downloading...
-     src='https://github.com/phonegap/ios-sim/archive/1.8.2.tar.gz'
+     src='https://github.com/phonegap/ios-sim/archive/3.1.1.tar.gz'
 -- [download 100% complete]
-[100%] Built target ios_sim-default
-ios_sim: /.../hunter/_Base/Install/default/ios-sim
+ios_sim: /.../Hunter/_Base/7912489/9ec2ff8/c018e63/Install/ios-sim
 ```
