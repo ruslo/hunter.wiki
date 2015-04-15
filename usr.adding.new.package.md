@@ -1,6 +1,6 @@
-If package is CMake project which installed using `cmake --build <dir> --target install` then
-integration is pretty easy. Otherwise new download scheme need to be [add]
-(https://github.com/ruslo/hunter/wiki/Adding-new-package-%28custom-download-scheme%29). Here is a step-by-step tutorial for a tiny package [example-A](https://github.com/forexample/example-A).
+If package is CMake project without third party dependencies which installed using `cmake --build <dir> --target install` then integration is pretty easy. Here is a step-by-step tutorial for a tiny package [example-A](https://github.com/forexample/example-A). Other tutorials:
+* [CMake project with dependencies](https://github.com/ruslo/hunter/wiki/usr.adding.new.package.with.dependencies)
+* [Non-CMake build, adding custom build scheme](https://github.com/ruslo/hunter/wiki/usr.adding.new.package.custom.scheme)
 
 ### 01. Test it manually
 
