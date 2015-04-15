@@ -3,7 +3,7 @@ Cross-platform package manager for C++ (based on CMake ExternalProject).
 ### Usage
 * [Variables (User)](https://github.com/ruslo/hunter/wiki/usr.variables)
 * [Multiple HunterGate commands (e.g. projects/subprojects)]
-(https://github.com/ruslo/hunter/wiki/Multiple-HunterGate-commands-%28e.g.-projects-subprojects%29)
+(https://github.com/ruslo/hunter/wiki/usr.multiple.huntergate)
 
 ### Tutorials
 * [Adding new package](https://github.com/ruslo/hunter/wiki/usr.adding.new.package)
