@@ -151,10 +151,10 @@ message("ios_sim: ${IOS_SIM_EXECUTABLE}")
 > cmake -H. -B_builds
 -- [hunter] HUNTER_ROOT: /.../Hunter
 -- [hunter] [ Hunter-ID: 7912489 | Config-ID: 9ec2ff8 | Toolchain-ID: c018e63 ]
--- [hunter] IOS_SIM_ROOT: /.../Hunter/_Base/7912489/9ec2ff8/c018e63/Install (ver.: 3.1.1)
+-- [hunter] IOS_SIM_ROOT: /.../Hunter/_Base/7912489/9ec2ff8/c018e63/Install (ver.: 1.8.2)
 ...
 -- downloading...
-     src='https://github.com/phonegap/ios-sim/archive/3.1.1.tar.gz'
+     src='https://github.com/phonegap/ios-sim/archive/1.8.2.tar.gz'
 -- [download 100% complete]
 ios_sim: /.../Hunter/_Base/7912489/9ec2ff8/c018e63/Install/ios-sim
 ```
