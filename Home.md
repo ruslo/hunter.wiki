@@ -1,7 +1,7 @@
 Cross-platform package manager for CMake.
 
 ### Usage
-* [CMake variables](https://github.com/ruslo/hunter/wiki/CMake-Variables-%28User%29)
+* [CMake variables](https://github.com/ruslo/hunter/wiki/usr.variables)
 * [Multiple HunterGate commands (e.g. projects/subprojects)]
 (https://github.com/ruslo/hunter/wiki/Multiple-HunterGate-commands-%28e.g.-projects-subprojects%29)
 
