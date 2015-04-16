@@ -166,4 +166,5 @@ Note that such CMake variables like:
 * [CMAKE_{C,CXX}_COMPILER](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_LANG_FLAGS.html)
 * [CMAKE_CONFIGURATION_TYPES](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_CONFIGURATION_TYPES.html)
 * [BUILD_SHARED_LIBS](http://www.cmake.org/cmake/help/v3.2/variable/BUILD_SHARED_LIBS.html)
-need to be check manually for each custom build scheme (see [CMake package default behaviour](https://github.com/ruslo/hunter/wiki/usr.adding.new.package#default-behaviour))
+
+must to be checked manually for each custom build scheme (see [CMake package default behaviour](https://github.com/ruslo/hunter/wiki/usr.adding.new.package#default-behaviour))
