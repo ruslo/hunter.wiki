@@ -158,3 +158,12 @@ message("ios_sim: ${IOS_SIM_EXECUTABLE}")
 -- [download 100% complete]
 ios_sim: /.../Hunter/_Base/7912489/9ec2ff8/c018e63/Install/ios-sim
 ```
+
+### Default behaviour
+
+Note that such variables like:
+* [CMAKE_{C,CXX}_FLAGS](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_LANG_FLAGS.html)
+* [CMAKE_{C,CXX}_COMPILER](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_LANG_FLAGS.html)
+* [CMAKE_CONFIGURATION_TYPES](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_CONFIGURATION_TYPES.html)
+* [BUILD_SHARED_LIBS](http://www.cmake.org/cmake/help/v3.2/variable/BUILD_SHARED_LIBS.html)
+need to be check manually for each custom build scheme (see [CMake package default behaviour](https://github.com/ruslo/hunter/wiki/usr.adding.new.package#default-behaviour))
