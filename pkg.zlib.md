@@ -8,7 +8,7 @@ find_package(ZLIB CONFIG REQUIRED)
 target_link_libraries(... ZLIB::zlib)
 ```
 
-Compabitility mode:
+Compatibility mode:
 ```cmake
 hunter_add_package(ZLIB)
 find_package(ZLIB REQUIRED)
