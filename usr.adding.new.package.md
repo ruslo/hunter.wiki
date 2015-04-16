@@ -165,3 +165,38 @@ Install the project...
 Release: /.../Hunter/_Base/7912489/f1ec619/f8714ae/Install/libexample_A.a
 Debug: /.../Hunter/_Base/7912489/f1ec619/f8714ae/Install/libexample_Ad.a
 ```
+
+## Extra
+
+### Default options
+
+Note that it doesn't make sense to include in build such stuff like examples, tests or documentation. Please check that your package has CMake option to disable it and apply extra variables to all versions  (if options is not disabled by default) using `hunter_cmake_args` function:
+```cmake
+# bottom of cmake/projects/Foo/hunter.cmake
+...
+
+hunter_cmake_args(
+    Foo
+    CMAKE_ARGS
+        FOO_BUILD_EXAMPLES=OFF
+        FOO_BUILD_TESTS=OFF
+        FOO_BUILD_DOCUMENTATION=OFF
+)
+
+hunter_pick_scheme(
+    DEFAULT url_sha1_release_debug
+    COMBINED url_sha1_combined_release_debug
+)
+
+hunter_download(PACKAGE_NAME Foo)
+```
+
+### Default behaviour
+
+Please check that your package respect (i.e. doesn't rewrite) such CMake variables like:
+* [CMAKE_INSTALL_PREFIX](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_INSTALL_PREFIX.html) (**critical**)
+* [CMAKE_{C,CXX}_FLAGS + variations](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_LANG_FLAGS.html) (**critical**)
+* [CMAKE_{C,CXX}_COMPILER + friends](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_LANG_FLAGS.html) (**critical**)
+* [CMAKE_BUILD_TYPE](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_BUILD_TYPE.html) (not critical, but recommended)
+* [CMAKE_CONFIGURATION_TYPES](http://www.cmake.org/cmake/help/v3.2/variable/CMAKE_CONFIGURATION_TYPES.html) (not critical, but recommended)
+* [BUILD_SHARED_LIBS](http://www.cmake.org/cmake/help/v3.2/variable/BUILD_SHARED_LIBS.html) (not critical, but may result some errors)
