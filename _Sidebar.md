@@ -4,6 +4,7 @@
  * [CLAPACK](https://github.com/ruslo/hunter/wiki/pkg.clapack)
  * [Comet](https://github.com/ruslo/hunter/wiki/pkg.comet)
  * [CppNetlib.URI](https://github.com/ruslo/hunter/wiki/pkg.cppnetlib.uri)
+ * [CsvParserCPlusPlus](https://github.com/ruslo/hunter/wiki/pkg.csvparsercplusplus)
  * [Eigen](https://github.com/ruslo/hunter/wiki/pkg.eigen)
  * [Expat](https://github.com/ruslo/hunter/wiki/pkg.expat)
  * [GPUImage](https://github.com/ruslo/hunter/wiki/pkg.gpuimage)
