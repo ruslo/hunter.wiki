@@ -11,3 +11,6 @@ find_package(OpenCV REQUIRED)
 
 target_link_libraries(... PRIVATE ${OpenCV_LIBS})
 ```
+
+### Bugs
+* Flag '-std=c++11' doesn't work on `iOS`. Use `-std=c++98`.
