@@ -4,7 +4,7 @@
 * Available since [v0.8.10](https://github.com/ruslo/hunter/releases/tag/v0.8.10)
 
 Usage:
-```
+```cmake
 hunter_add_package(OpenCV)
 find_package(ZLIB CONFIG REQUIRED) # if you have error: ZLIB::zlib not found
 find_package(OpenCV REQUIRED)
