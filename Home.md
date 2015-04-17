@@ -11,7 +11,7 @@ Cross-platform package manager for C++ (based on CMake ExternalProject).
 (https://github.com/ruslo/hunter/wiki/usr.adding.new.package.custom.scheme)
 
 ### Develop
-* [Variables (Dev)](https://github.com/ruslo/hunter/wiki/CMake-Variables-%28Developer%29)
+* [Variables (Dev)](https://github.com/ruslo/hunter/wiki/dev.variables)
 * [Download schemes](https://github.com/ruslo/hunter/wiki/Download-schemes)
 * [Hunter modules](https://github.com/ruslo/hunter/wiki/dev.modules)
 * [Layout](https://github.com/ruslo/hunter/wiki/dev.layout)
