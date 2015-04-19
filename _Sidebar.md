@@ -26,4 +26,4 @@
  * [**ZLIB**](https://github.com/ruslo/hunter/wiki/pkg.zlib)
  * [ios_sim](https://github.com/ruslo/hunter/wiki/pkg.ios_sim)
 
-###### Don't see packages you need? Feel free to leave a package [request](https://github.com/ruslo/hunter/issues?q=is%3Aopen+is%3Aissue+label%3A%22new+package%22).
+Don't see packages you need? Feel free to leave a package [request](https://github.com/ruslo/hunter/issues?q=is%3Aopen+is%3Aissue+label%3A%22new+package%22).
