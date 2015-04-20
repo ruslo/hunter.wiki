@@ -1,5 +1,5 @@
-* [hunter_pick_scheme](https://github.com/ruslo/hunter/wiki/Hunter-modules#hunter_pick_scheme)
-* [hunter_config](https://github.com/ruslo/hunter/wiki/Hunter-modules#hunter_config)
+* [hunter_pick_scheme](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_pick_scheme)
+* [hunter_config](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_config)
 
 ### hunter_pick_scheme
 
@@ -52,7 +52,7 @@ hunter_pick_scheme(
 ### hunter_config
 
 * [Source](https://github.com/ruslo/hunter/blob/master/cmake/modules/hunter_config.cmake)
-* [Example](https://github.com/ruslo/hunter/blob/master/cmake/config.cmake)
+* [Example](https://github.com/ruslo/hunter/blob/master/cmake/configs/default.cmake)
 
 This command will choose which version of package to build exactly:
 
