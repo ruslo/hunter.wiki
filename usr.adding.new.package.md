@@ -99,13 +99,14 @@ hunter_pick_scheme(
 #     * libexample_Ad.a
 hunter_download(PACKAGE_NAME Example)
 ```
-Second, specify version in default `config.cmake`:
+Second, specify version in default config:
 ```bash
 > grep Example cmake/config/default.cmake 
 hunter_config(Example VERSION 1.0.1)
 ```
 
-The `config.cmake` file is actually generated from defaults in ${HUNTER_ROOT}/cmake/configs/default.cmake.  Package configuration can be also be performed at a project level, where customization must be performed within ${CMAKE_SRC_DIR}/cmake/Hunter/config.cmake.  See [customizing packages](https://github.com/ruslo/hunter/wiki/example.custom.config.id) for more detailed information.
+#### Note
+Package configuration can be also be performed at a project level, e.g. customization can be performed within `${CMAKE_CURRENT_LIST_DIR}/cmake/Hunter/config.cmake`.  See [customizing external packages](https://github.com/ruslo/hunter/wiki/example.custom.config.id) for more detailed information.
 
 ### 04. Using
 That's all! Now package can be used:
