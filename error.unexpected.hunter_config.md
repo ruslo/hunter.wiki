@@ -1,0 +1,7 @@
+##### *What happens*
+
+* CMake fatal error with message `[hunter ** FATAL ERROR **] Unexpected 'hunter_config' usage ...`
+
+##### *What to do*
+
+* Please take a look at [example](https://github.com/ruslo/hunter/wiki/example.custom.config.id)
