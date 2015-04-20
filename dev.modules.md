@@ -5,7 +5,6 @@
 
 * [Source](https://github.com/ruslo/hunter/blob/master/cmake/modules/hunter_pick_scheme.cmake)
 * [Example](https://github.com/ruslo/hunter/blob/master/cmake/projects/OpenSSL/hunter.cmake)
-* [Usage example](https://github.com/ruslo/hunter/wiki/example.custom.config.id)
 
 This command used to pick a [download scheme](https://github.com/ruslo/hunter/wiki/Download-schemes) for current project and called before `hunter_download` in `project/<ProjectName>/hunter.cmake` module:
 
@@ -54,6 +53,7 @@ hunter_pick_scheme(
 
 * [Source](https://github.com/ruslo/hunter/blob/master/cmake/modules/hunter_config.cmake)
 * [Example](https://github.com/ruslo/hunter/blob/master/cmake/configs/default.cmake)
+* [Usage example](https://github.com/ruslo/hunter/wiki/example.custom.config.id)
 
 This command will choose which version of package to build exactly:
 
