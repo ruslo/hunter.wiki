@@ -7,3 +7,12 @@ find_package(GPUImage CONFIG)
 
 target_link_libraries(... PUBLIC GPUImage::gpuimage)
 ```
+
+A self contained test application can be run in the hunterized GPUImage fork using using the polly the following [polly](https://github.com/ruslo/polly) build command (CMake build script):
+
+```bash
+wget https://github.com/hunter-packages/GPUImage/archive/v0.1.6-p2.tar.gz
+tar zxvf v0.1.6-p2.tar.gz
+cd GPUImage/examples/iOS/CubeExample
+build.py --toolchain ios-8-2 --verbose --jobs 8 --open
+```
