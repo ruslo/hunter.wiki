@@ -3,7 +3,7 @@
 
 ```cmake
 hunter_add_package(GPUImage)
-find_package(GPUIMage CONFIG)
+find_package(GPUImage CONFIG)
 
 target_link_libraries(... PUBLIC GPUImage::gpuimage)
 ```
