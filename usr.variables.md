@@ -25,6 +25,12 @@ endif()
 * Set this variable to `ON` before submitting bugs
 * Default: `OFF`
 
+### HUNTER_JOBS_NUMBER
+* Number of parallel builds that will be used in such native tools like `make -jN` or `xcodebuild -jobs N`
+* For Visual Studio flag `/MP` will be used
+* Set variable to `0` to disable adding any flags: `HUNTER_JOBS_NUMBER=0` 
+* Default: [NUMBER_OF_LOGICAL_CORES](http://www.cmake.org/cmake/help/v3.2/command/cmake_host_system_information.html)
+
 ### HUNTER_RUN_INSTALL
 * Set this variable to `ON` to run auto-install procedure if it's disabled by `HUNTER_DISABLE_AUTOINSTALL` environment variable
 * See `HUNTER_DISABLE_AUTOINSTALL`
