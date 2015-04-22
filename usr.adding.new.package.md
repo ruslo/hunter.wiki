@@ -172,7 +172,9 @@ Debug: /.../Hunter/_Base/7912489/f1ec619/f8714ae/Install/libexample_Ad.a
 
 ## Extra
 
-### Default options
+### Defaults
+
+#### CMake options
 
 Note that it doesn't make sense to include in build such stuff like examples, tests or documentation. Please check that your package has CMake option to disable it and apply extra variables to all versions  (if options is not disabled by default) using `hunter_cmake_args` function:
 ```cmake
@@ -194,6 +196,17 @@ hunter_pick_scheme(
 
 hunter_download(PACKAGE_NAME Foo)
 ```
+
+#### Build types
+
+Default build type(s) can be set by `hunter_configuration_types`:
+
+```cmake
+hunter_configuration_types(Foo CONFIGURATION_TYPES Release)
+hunter_download(PACKAGE_NAME Foo)
+```
+
+User can overwrite this default by using [custom](https://github.com/ruslo/hunter/wiki/example.custom.config.id) `hunter_config` parameters.
 
 ### Default behaviour
 
