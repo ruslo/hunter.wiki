@@ -25,6 +25,11 @@ endif()
 * Set this variable to `ON` before submitting bugs
 * Default: `OFF`
 
+### HUNTER_CONFIGURATION_TYPES
+* Build type of the 3rd party packages
+* See [example](https://github.com/ruslo/hunter/wiki/example.hunter_configuration_types)
+* Default: `Release`, `Debug`
+
 ### HUNTER_JOBS_NUMBER
 * Number of parallel builds that will be used in such native tools like `make -jN` or `xcodebuild -jobs N`
 * For Visual Studio flag `/MP` will be used
