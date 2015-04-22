@@ -5,3 +5,7 @@
 ##### *What to do*
 
 * Please take a look at [example](https://github.com/ruslo/hunter/wiki/example.custom.config.id)
+
+##### *Developer notes*
+
+* Error can be suppressed by `set(HUNTER_ALLOW_CONFIG_LOADING YES)` while using in unit tests
