@@ -1,9 +1,5 @@
 Package version and extra CMake options can be set in user's `config.cmake` file.
 
-* [HunterGate](https://github.com/hunter-packages/gate#usage-custom-config)
-* [hunter_config](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_config)
-* [Custom build types](https://github.com/ruslo/hunter/wiki/example.hunter_configuration_types) (e.g. Release/Debug)
-
 ### Custom package version
 
 ```cmake
@@ -78,3 +74,9 @@ if(WIN32)
   hunter_config(GTest VERSION 1.7.0-hunter-9 CMAKE_ARGS GTEST_SUPER_MODE=ON)
 endif()
 ```
+
+### Links
+
+* [HunterGate](https://github.com/hunter-packages/gate#usage-custom-config)
+* [hunter_config](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_config)
+* [Custom build types](https://github.com/ruslo/hunter/wiki/example.hunter_configuration_types) (e.g. Release/Debug)
