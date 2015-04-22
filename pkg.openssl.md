@@ -17,3 +17,7 @@ target_link_libraries(... ${OPENSSL_LIBRARIES})
 * https://github.com/ruslo/hunter/issues/28
 * https://github.com/ruslo/hunter/issues/29
 * https://github.com/ruslo/hunter/issues/30
+
+### Fixed/workaround
+* [space in path](https://github.com/openssl/openssl/pull/185), [related](https://github.com/ruslo/hunter/wiki/error.spaces.in.hunter.root)
+* Can't be build with 'make -jN': https://github.com/ruslo/hunter/issues/87
