@@ -88,10 +88,7 @@ hunter_add_version(
 # Probably more versions for real packages...
 
 # Pick a download scheme
-hunter_pick_scheme(
-    DEFAULT url_sha1_release_debug # For separate release/debug generators, like Makefile
-    COMBINED url_sha1_combined_release_debug # For Xcode and Visual Studio
-)
+hunter_pick_scheme(DEFAULT url_sha1_cmake) # use scheme for cmake projects
 
 # Download package.
 # Two versions of library will be build:
