@@ -186,11 +186,7 @@ hunter_cmake_args(
         FOO_BUILD_DOCUMENTATION=OFF
 )
 
-hunter_pick_scheme(
-    DEFAULT url_sha1_release_debug
-    COMBINED url_sha1_combined_release_debug
-)
-
+hunter_pick_scheme(DEFAULT url_sha1_cmake)
 hunter_download(PACKAGE_NAME Foo)
 ```
 
