@@ -16,7 +16,7 @@ Set your option via command line:
 -- [hunter *** DEBUG *** 2015-04-22T12:08:56] HUNTER_CONFIGURATION_TYPES: SuperRelease
 ```
 
-Note that `HUNTER_CONFIGURATION_TYPES` is CMake cache variable, so if you run this configure again variable will be used from cache even if it's not set by user:
+Note that `HUNTER_CONFIGURATION_TYPES` now is in CMake cache, so if you run this configure again variable will be used from cache even if it's not set by user:
 ```bash
 > cmake -H. -B_builds -DHUNTER_STATUS_DEBUG=ON
 ...
@@ -53,16 +53,13 @@ Or using `-U` option:
 -- [hunter *** DEBUG *** 2015-04-22T12:17:32] HUNTER_CONFIGURATION_TYPES: Release;Debug
 ```
 
+*See CMake [documentation](http://www.cmake.org/cmake/help/v3.2/command/set.html) about variables' types.*
+
 Also you can set this option to your `CMakeLists.txt` (do it **before** command `HunterGate`):
 ```cmake
 # CMakeLists.txt
-set(
-    HUNTER_CONFIGURATION_TYPES
-    "MyRelease;SuperDebug"
-    CACHE
-    STRING
-    "Configuration types of packages in Hunter"
-)
+set(HUNTER_CONFIGURATION_TYPES MyRelease SuperDebug)
+HunterGate(...)
 ```
 
 ```bash
@@ -70,8 +67,6 @@ set(
 ...
 -- [hunter *** DEBUG *** 2015-04-22T12:25:22] HUNTER_CONFIGURATION_TYPES: MyRelease;SuperDebug
 ```
-
-Do not forget about cache, i.e. when you change HUNTER_CONFIGURATION_TYPES in CMakeLists.txt you need to remove old one from cache manually or using `FORCE` option. See CMake [documentation](http://www.cmake.org/cmake/help/v3.2/command/set.html) about variables' types.
 
 ### Per package
 
