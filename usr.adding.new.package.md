@@ -91,7 +91,7 @@ hunter_add_version(
 hunter_pick_scheme(DEFAULT url_sha1_cmake) # use scheme for cmake projects
 
 # Download package.
-# Two versions of library will be build:
+# Two versions of library will be build by default:
 #     * libexample_A.a
 #     * libexample_Ad.a
 hunter_download(PACKAGE_NAME Example)
@@ -137,11 +137,16 @@ find_library(
 message("Release: ${example_release}")
 message("Debug: ${example_debug}")
 ```
-Or if you library is really [cool](https://github.com/forexample/package-example), by `find_package`:
-```cmake
+
+Note that for real packages there will be more code like searching for `EXAMPLE_INCLUDE_DIR` or setting `EXAMPLE_COMPILE_DEFINITIONS`.
+
+#### Important!
+
+Note that CMake modern-style packages can automatically produce and install CMake configs for `find_package` commands. This helps to avoid manually writing/supporting and distributing endless list of `Find<Package>.cmake` modules. Also, what is very important for Hunter, it's the one of the painless ways to support relocation. I.e. only config-mode packages (native or emulated) with imported targets can be cached and downloaded as prebuilt binary archive from build servers. Plus only imported targets works nicely with non standard build types like MinSizeRel or RelWithDebInfo. It is highly recommended to have such feature. Read [this overview](https://github.com/ruslo/hunter/wiki/example.find_package.config) if you want to have code:
+```
 find_package(Example CONFIG REQUIRED)
 ```
-Note: see [CMAKE_PREFIX_PATH](http://www.cmake.org/cmake/help/v3.0/command/find_package.html?highlight=CMAKE_PREFIX_PATH)
+instead of bunch of `find_library` in snipped from previous paragraph
 
 ### 05. Test
 
