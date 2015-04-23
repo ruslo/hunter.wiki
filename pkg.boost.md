@@ -13,9 +13,9 @@ if(is_ios)
   target_compile_definitions(sober PUBLIC BOOST_SP_NO_SYNC)
 endif()
 ```
-* To build boost shared libs create [toolchain](https://github.com/ruslo/polly) with `HUNTER_ENABLE_BOOST_SHARED` option `ON`
 
 #### Bugs
 * https://github.com/ruslo/hunter/issues/26
 * https://github.com/ruslo/hunter/issues/25
 * https://github.com/ruslo/hunter/issues/27
+* https://svn.boost.org/trac/boost/ticket/10910 (workaround: set additional `armv7`, i.e. when `arm64` build alone - result will be universal library `armv7` + `arm64`)
