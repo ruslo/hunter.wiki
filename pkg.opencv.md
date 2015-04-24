@@ -6,7 +6,8 @@
 Usage:
 ```cmake
 hunter_add_package(OpenCV)
-find_package(ZLIB CONFIG REQUIRED) # if you have error: ZLIB::zlib not found
+find_package(ZLIB CONFIG QUIET) # workaround for optional ZLIB requirement
+find_package(TIFF CONFIG QUIET) # workaround for optional ZLIB requirement
 find_package(OpenCV REQUIRED)
 
 target_link_libraries(... PRIVATE ${OpenCV_LIBS})
