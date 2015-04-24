@@ -105,4 +105,4 @@ Next see real examples to run and documenation:
 
 * [CMake documentation](http://www.cmake.org/cmake/help/v3.2/manual/cmake-packages.7.html#creating-packages)
 * [Example](https://github.com/forexample/package-example)
-* [Header-only library example](https://github.com/ruslo/leathers/blob/master/CMakeLists.txt)
+* [Header-only library example](https://github.com/ruslo/leathers/blob/master/CMakeLists.txt) (see `install` section)
