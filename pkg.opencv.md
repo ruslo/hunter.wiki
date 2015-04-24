@@ -13,3 +13,7 @@ find_package(OpenCV REQUIRED)
 target_link_libraries(... PRIVATE ${OpenCV_LIBS})
 ```
 
+### Bugs
+
+* [optional requirements](https://github.com/ruslo/hunter/issues/81)
+
