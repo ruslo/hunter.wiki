@@ -53,7 +53,7 @@ cmake -H./examples/Sugar/ -B./_builds -DHUNTER_ROOT="`pwd`" -DHUNTER_BASE="`pwd`
 
 #### HUNTER_SKIP_LOCK
 
-* When requested package want to trigger new package build itself (i.e. call dependent `hunter_add_package`) it wants to acquire the lock also, but this is not possible since lock already acquired by current build. This variable resolve an issue. When `HUNTER_SKIP_LOCK` is `TRUE` the locking ignored. Also this variable can be used as a workaround for [this](https://github.com/ruslo/hunter/wiki/error.can.not.lock) error. 
+* When `HUNTER_SKIP_LOCK` is `TRUE` the locking ignored. This variable is used as a workaround for error ["can't lock"](https://github.com/ruslo/hunter/wiki/error.can.not.lock). 
 
 # cmake/Hunter
 
