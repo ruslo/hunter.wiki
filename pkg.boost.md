@@ -16,14 +16,13 @@ endif()
 
 #### CMake options
 
-This cmake options can be passed to boost build using `CMAKE_ARGS` feature (see [customization](https://github.com/ruslo/hunter/wiki/example.custom.config.id#custom-cmake-options)).
+CMake options can be passed to boost build using `CMAKE_ARGS` feature (see [customization](https://github.com/ruslo/hunter/wiki/example.custom.config.id#custom-cmake-options)). Options of special form `<COMPONENT-UPPERCASE>_<OPTION>=<VALUE>` will be added to `b2` as `-s <OPTION>=<VALUE>` while building component <COMPONENT>. For example:
 
-##### iostreams
-* http://www.boost.org/doc/libs/1_57_0/libs/iostreams/doc/index.html?path=7
 ```cmake
 hunter_config(Boost VERSION ... CMAKE_ARGS IOSTREAMS_NO_BZIP2=1)
 # add NO_BZIP2=1 to the b2 build of iostreams library, i.e. `b2 -s NO_BZIP2=1`
 ```
+* http://www.boost.org/doc/libs/1_57_0/libs/iostreams/doc/index.html?path=7
 
 #### Bugs
 * https://github.com/ruslo/hunter/issues/26
