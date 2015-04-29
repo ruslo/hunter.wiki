@@ -1,5 +1,6 @@
 * [HOME](https://github.com/ruslo/hunter/wiki)
 * Packages
+ * [BZip2](https://github.com/ruslo/hunter/wiki/pkg.bzip2)
  * [**Boost**](https://github.com/ruslo/hunter/wiki/pkg.boost)
  * [CLAPACK](https://github.com/ruslo/hunter/wiki/pkg.clapack)
  * [Comet](https://github.com/ruslo/hunter/wiki/pkg.comet)
