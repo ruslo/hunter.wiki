@@ -1,5 +1,6 @@
 * [hunter_pick_scheme](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_pick_scheme)
 * [hunter_config](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_config)
+* [hunter_cacheable](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_cacheable)
 
 ### hunter_pick_scheme
 
@@ -69,6 +70,15 @@ hunter_config(
 ```bash
 > cmake -H. -B_builds -DOPTION1=OFF -DOPTION2=ON
 > cmake --build _builds --target install
+```
+
+### hunter_cacheable
+
+This command will give permission to package so it can be saved in cache. Usually each root `<hunter-id>/<config-id>/<toolchain-id>` directory can be shared between unlimited number of projects but need to build from scratch every time. Binary cache allow to save builds in cache directory and share this cache between several `<hunter-id>/<config-id>/<toolchain-id>` roots. Note that all dependencies of this package and the package itself must be [relocatable](https://github.com/ruslo/hunter/wiki/usr.adding.new.package#important).
+
+```cmake
+hunter_cacheable(TIFF)
+hunter_download(PACKAGE_NAME TIFF)
 ```
 
 [1]: http://www.cmake.org/cmake/help/v3.0/module/ExternalProject.html
