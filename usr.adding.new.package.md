@@ -146,7 +146,9 @@ Note that CMake modern-style packages can automatically produce and install CMak
 ```
 find_package(Example CONFIG REQUIRED)
 ```
-instead of bunch of `find_library` in snipped from previous paragraph
+instead of bunch of `find_library` in snipped from previous paragraph.
+
+If your package is already relocatable use command [hunter_cacheable](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_cacheable) to allow caching.
 
 ### 05. Test
 
