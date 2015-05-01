@@ -81,4 +81,14 @@ hunter_cacheable(TIFF)
 hunter_download(PACKAGE_NAME TIFF)
 ```
 
+Messages in logs:
+* successful build of cacheable package:
+```
+-- [hunter] Cache saved: /.../.hunter/_Base/Cache/raw/752c8b96f5613ee865c0cda5f3306d67e463a977.tar.bz2
+```
+* successful cache look-up (reuse/unpacked from cache):
+```
+-- [hunter] Cache HIT: GTest
+```
+
 [1]: http://www.cmake.org/cmake/help/v3.0/module/ExternalProject.html
