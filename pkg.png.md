@@ -1,12 +1,10 @@
 * [Official](http://libpng.sourceforge.net)
-* [Hunterized](https://github.com/alamaison/libpng)
+* [Hunterized](https://github.com/hunter-packages/libpng)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/PNG/CMakeLists.txt)
 
 ```cmake
 hunter_add_package(PNG)
-find_package(PNG REQUIRED)
+find_package(PNG CONFIG REQUIRED)
 
-target_compile_definitions(... PRIVATE ${PNG_DEFINITIONS})
-target_include_directories(... PRIVATE ${PNG_INCLUDE_DIRS})
-target_link_libraries(... PRIVATE ${PNG_LIBRARIES})
+target_link_libraries(... PRIVATE PNG::png)
 ```
