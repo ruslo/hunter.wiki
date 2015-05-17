@@ -1,5 +1,19 @@
 #### Boost
 ```cmake
+# Header-only libraries
+hunter_add_package(Boost)
+find_package(Boost CONFIG REQUIRED)
+target_link_libraries(... Boost::boost)
+```
+
+```cmake
+hunter_add_package(Boost COMPONENTS system filesystem)
+find_package(Boost CONFIG REQUIRED system filesystem)
+target_link_libraries(... Boost::system Boost::filesystem)
+```
+
+#### Compatibility mode
+```cmake
 set(Boost_USE_STATIC_LIBS ON)
 find_package(Boost REQUIRED ...)
 if(MSVC)
