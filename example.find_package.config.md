@@ -4,25 +4,24 @@ Usually package can be added to project using one of the `Find<Package>.cmake` s
 
 ```cmake
 set(Boost_USE_STATIC_LIBS ON)
-find_package(Boost REQUIRED ...)
+find_package(Boost REQUIRED)
 if(WIN32)
   add_definitions(-DBOOST_ALL_NO_LIB=1)
   add_definitions(${Boost_LIB_DIAGNOSTIC_DEFINITIONS})
 endif()
 
 include_directories(${Boost_INCLUDE_DIRS})
-add_executable(foo foo.cc)
-target_link_libraries(foo ${Boost_LIBRARIES})
+add_executable(foo foo.cpp)
 ```
 
-If package installed by CMake-config mode all this code can be substituded with literally two lines (e.g. [ZLIB](https://github.com/ruslo/hunter/wiki/pkg.zlib)):
+Using CONFIG-mode of `find_package` command all this code can be substituded with literally two lines (see [Boost](https://github.com/ruslo/hunter/wiki/pkg.boost)):
 ```cmake
-find_package(ZLIB CONFIG REQUIRED)
-target_link_libraries(... ZLIB::zlib)
-    # include dirs (ZLIB_INCLUDE_DIRS) added automatically
-    # definitions (ZLIB_DEFINITIONS, if will be introduced in future) added automatically too
+find_package(Boost CONFIG REQUIRED)
+target_link_libraries(... Boost::boost)
+    # include dirs (Boost_INCLUDE_DIRS) added automatically
+    # definition BOOST_ALL_NO_LIB=1 added automatically too
 ```
-effectively this will add new [imported](http://www.cmake.org/cmake/help/v3.2/command/add_library.html?highlight=imported#imported-libraries) target `ZLIB::zlib` to your project.
+effectively this will add new [interface imported](http://www.cmake.org/cmake/help/v3.2/command/add_library.html#interface-libraries) target `Boost::boost` to your project.
 
 * [Documentation](http://www.cmake.org/cmake/help/v3.0/manual/cmake-packages.7.html#config-file-packages)
 * [Stackoverflow question](http://stackoverflow.com/a/20857070/2288008)
@@ -33,8 +32,8 @@ Note that when your dependency is found by `Find<Package>.cmake` and then instal
 
 ```cmake
 # CMakeLists.txt
-find_package(Boost REQUIRED system)
-target_link_libraries(foo PUBLIC ${Boost_LIBRARIES})
+find_package(Boost REQUIRED)
+target_include_directories(foo PUBLIC ${Boost_INCLUDE_DIRS})
 ```
 
 ```bash
@@ -46,48 +45,48 @@ Install the project...
 -- Installing: /<install-prefix>/lib/cmake/<package>/<package>Targets-release.cmake
 ```
 ```bash
-> grep -i boost /<install-prefix>/lib/cmake/<package>/<package>Targets.cmake
-  INTERFACE_LINK_LIBRARIES "/<install-prefix>/lib/libboost_system-mt.a"
+> grep -i interface_include /<install-prefix>/lib/cmake/<package>/<package>Targets.cmake
+  INTERFACE_INCLUDE_DIRECTORIES "/<install-prefix>/include"
 ```
 
-The bad thing about this is that when you pack your code and try to use it on another machine there will be no such directory like `/<install-prefix>/lib/`. Solution to this problem is to use config-mode imported targets:
+The bad thing about this is that when you pack your code and try to use it on another machine there will be no such directory like `/<install-prefix>/include/`. Solution to this problem is to use config-mode imported targets:
 ```cmake
 # CMakeLists.txt
-find_package(ZLIB CONFIG REQUIRED)
-target_link_libraries(... PUBLIC ZLIB::zlib)
+find_package(Boost CONFIG REQUIRED)
+target_link_libraries(... PUBLIC Boost::boost)
 ```
 
 ```cmake
 # <package>Config.cmake.in
 # template file that will be installed with your library
-# i.e. user don't need to call find_package(ZLIB) explicitly
-find_dependency(ZLIB)
+# i.e. user don't need to call find_package(Boost CONFIG) explicitly
+find_dependency(Boost CONFIG)
 ...
 ```
 
 ```bash
 > cmake --build _builds --target install
-> grep -i zlib /<install-prefix>/lib/cmake/<package>/<package>Targets.cmake
-  INTERFACE_LINK_LIBRARIES "ZLIB::zlib"
+> grep -i boost /<install-prefix>/lib/cmake/<package>/<package>Targets.cmake
+  INTERFACE_LINK_LIBRARIES "Boost::boost"
 ```
 
-As you can see now hardcoded path go away and [find_dependency](http://www.cmake.org/cmake/help/v3.2/module/CMakeFindDependencyMacro.html) command will find new location with new paths when package will be moved to machine with different `<install-prefix>`. Target `ZLIB::zlib` will be linked automatically on `find_package`:
+As you can see now hardcoded path go away and [find_dependency](http://www.cmake.org/cmake/help/v3.2/module/CMakeFindDependencyMacro.html) command will find new location with new paths when package will be moved to machine with different `<install-prefix>`. Target `Boost::boost` will be linked automatically on `find_package`:
 
 ```cmake
 # User's CMakeLists.txt
 find_package(<package> CONFIG REQUIRED)
 
-# find_package(ZLIB CONFIG REQUIRED) # not needed!
-# target_link_libraries(... ZLIB::zlib) # not needed!
+# find_package(Boost CONFIG REQUIRED) # not needed!
+# target_link_libraries(... Boost::boost) # not needed!
 
 target_link_libraries(... <package>::<imported-target>)
-# add ZLIB::zlib automatically with new <prefix-path>
+# add Boost::boost automatically with new <prefix-path>
 ```
 
 Note that Hunter do downloads transitively too:
 ```cmake
 hunter_add_package(<package>)
-# hunter_add_package(ZLIB) # not needed!
+# hunter_add_package(Boost) # not needed!
 
 find_package(<package> CONFIG REQUIRED)
 target_link_libraries(... <package>::<imported-target>)
