@@ -7,7 +7,7 @@
 * [Source](https://github.com/ruslo/hunter/blob/master/cmake/modules/hunter_pick_scheme.cmake)
 * [Example](https://github.com/ruslo/hunter/blob/master/cmake/projects/OpenSSL/hunter.cmake)
 
-This command used to pick a [download scheme](https://github.com/ruslo/hunter/wiki/Download-schemes) for current project and called before `hunter_download` in `project/<ProjectName>/hunter.cmake` module:
+This command used to pick a [build scheme](https://github.com/ruslo/hunter/wiki/dev.build.schemes) for current project and called before `hunter_download` in `project/<ProjectName>/hunter.cmake` module:
 
 ```cmake
 hunter_pick_scheme(
