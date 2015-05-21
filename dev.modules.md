@@ -12,7 +12,6 @@ This command used to pick a [build scheme](https://github.com/ruslo/hunter/wiki/
 ```cmake
 hunter_pick_scheme(
     DEFAULT default_scheme_name # this scheme will be used by default
-    COMBINED combined_scheme_name # this scheme will be used for multi-configuration generators
     IPHONEOS ios_scheme_name # this scheme will be used to build for iOS platform
     WINDOWS windows_scheme # this scheme will be used on windows
 )
@@ -22,15 +21,12 @@ Examples:
 
 ```cmake
 # This is regular cmake project
-hunter_pick_scheme(
-    DEFAULT url_sha1_release_debug
-    COMBINED url_sha1_combined_release_debug
-)
+hunter_pick_scheme(DEFAULT url_sha1_cmake)
 ```
 
 ```cmake
 # This is no-install (unpack only) project
-hunter_pick_scheme(DEFAULT url_sha1_no_install)
+hunter_pick_scheme(DEFAULT url_sha1_unpack)
 ```
 
 ```cmake
