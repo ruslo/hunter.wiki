@@ -1,5 +1,7 @@
 * [Official](https://github.com/Uroc327Mirrors/pixellight/tree/master/cmake/Android)
 * [Hunterized](https://github.com/hunter-packages/android-apk)
+* [Usage examples](https://github.com/forexample/android-cmake)
+
 ```cmake
 hunter_add_package(Android-Apk)
 list(APPEND CMAKE_MODULE_PATH "${ANDROID-APK_ROOT}")
