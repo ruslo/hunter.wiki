@@ -1,6 +1,6 @@
 * [HOME](https://github.com/ruslo/hunter/wiki)
 * Packages
- * [Android-APK](https://github.com/ruslo/hunter/wiki/pkg.android.apk)
+ * [Android-Apk](https://github.com/ruslo/hunter/wiki/pkg.android.apk)
  * [Android-Modules](https://github.com/ruslo/hunter/wiki/pkg.android.modules)
  * [BZip2](https://github.com/ruslo/hunter/wiki/pkg.bzip2)
  * [**Boost**](https://github.com/ruslo/hunter/wiki/pkg.boost)
