@@ -11,7 +11,7 @@ Since not every package use CMake as a build tool there are templates for [Exter
 
 #### url_sha1_cmake.cmake.in
 
-* [Scheme][7] used to build CMake projects.to unpack sources. 
+* [Scheme][7] used to build CMake projects. 
 
 ## Package special
 
