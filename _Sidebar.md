@@ -27,6 +27,7 @@
  * [TIFF](https://github.com/ruslo/hunter/wiki/pkg.tiff)
  * [Washer](https://github.com/ruslo/hunter/wiki/pkg.washer)
  * [**ZLIB**](https://github.com/ruslo/hunter/wiki/pkg.zlib)
+ * [sparsehash](https://github/com/ruslo/hunter/wiki/pkg.sparsehash)
  * [ccv](https://github.com/ruslo/hunter/wiki/pkg.ccv)
  * [cvmatio](https://github.com/ruslo/hunter/wiki/pkg.cvmatio)
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
