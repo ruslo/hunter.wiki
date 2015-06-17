@@ -1,5 +1,5 @@
 * [Official](https://code.google.com/p/sparsehash/)
-* [Hunter](http://sourceforge.net/projects/expat)
+* [Hunter](https://github.com/aadityakalsi/sparsehash)
 
 Example:
 ```cmake
