@@ -15,3 +15,9 @@ find_package(Qt5Test REQUIRED)
 find_package(Qt5Widgets REQUIRED)
 find_package(Qt5Xml REQUIRED)
 ```
+
+```cmake
+hunter_add_package(Qt COMPONENTS qtxmlpatterns)
+
+find_package(Qt5XmlPatterns REQUIRED)
+```
