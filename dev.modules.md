@@ -1,6 +1,7 @@
 * [hunter_pick_scheme](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_pick_scheme)
 * [hunter_config](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_config)
 * [hunter_cacheable](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_cacheable)
+* [hunter_download](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_download)
 
 ### hunter_pick_scheme
 
@@ -86,5 +87,7 @@ Messages in logs:
 ```
 -- [hunter] Cache HIT: GTest
 ```
+
+### hunter_download
 
 [1]: http://www.cmake.org/cmake/help/v3.0/module/ExternalProject.html
