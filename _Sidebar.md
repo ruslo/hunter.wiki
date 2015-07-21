@@ -33,7 +33,9 @@
  * [ccv](https://github.com/ruslo/hunter/wiki/pkg.ccv)
  * [cvmatio](https://github.com/ruslo/hunter/wiki/pkg.cvmatio)
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
+ * [hdf5](https://github.com/ruslo/hunter/wiki/pkg.hdf5)
  * [ios_sim](https://github.com/ruslo/hunter/wiki/pkg.ios_sim)
+ * [szip](https://github.com/ruslo/hunter/wiki/pkg.szip)
  * [**wxWidgets**](https://github.com/ruslo/hunter/wiki/pkg.wxwidgets)
 
 Don't see packages you need? Feel free to leave a package [request](https://github.com/ruslo/hunter/issues?q=is%3Aopen+is%3Aissue+label%3A%22new+package%22).
