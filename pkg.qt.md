@@ -35,6 +35,19 @@ hunter_add_package(Qt COMPONENTS qtlocation)
 find_package(Qt5Positioning REQUIRED)
 ```
 
-#### Note
+#### Notes
 
-Note that static build requires some extra libraries to link (static build is the Hunter's default). See [example](https://github.com/ruslo/hunter/blob/develop/examples/qt-widgets/CMakeLists.txt) for some hints.
+* Hunter install extra module [Qt5Widgets_HunterPlugin](https://github.com/ruslo/hunter/blob/develop/scripts/Qt5Widgets_HunterPlugin.cmake) to apply workarounds for bugs: [47349](https://bugreports.qt.io/browse/QTBUG-47349) and [47336](https://bugreports.qt.io/browse/QTBUG-47336).
+
+* Simulator's libraries not found by `find_package`: [47314](https://bugreports.qt.io/browse/QTBUG-47314)
+
+* You must use `qtmn` instead of `main` (see [SO](http://stackoverflow.com/a/25061034/2288008)):
+```cpp
+#include <QtGlobal> // Q_OS_IOS
+
+#if defined(Q_OS_IOS)
+extern "C" int qtmn(int argc, char** argv) {
+#else
+int main(int argc, char **argv) {
+#endif
+```
