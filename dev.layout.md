@@ -39,6 +39,8 @@ _Base/
 |                 |  toolchain.cmake
 |                 |  args.cmake
 |                 |  cache.sha1
+|                 |  types.info
+|                 |  internal_deps.id
 |                 +- Source/
 |                 +- Build/
 |                 +- Install/
@@ -66,17 +68,22 @@ _Base/
        +- <cache>.tar.bz2
     +- meta/
        +- <toolchain-id>/
+          |  toolchain.info
           +- <Package>/
              +- <__Component>/
                 +- <version>/
                    +- <Archive-ID>/
                       +- <Args-ID>/
+                         |  args.cmake
                          +- <Types-ID>/
+                            |  types.info
                             +- <Internal-Deps-ID>/
+                               |  internal_deps.id
                                +- <Deps-ID>/
                                   |  cache.sha1
                                   |  deps.info
                                   |  DONE
                                   |  SHA1
                                   |  CACHE.DONE
+
 ```
