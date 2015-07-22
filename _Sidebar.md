@@ -2,6 +2,7 @@
 * Packages
  * [Android-Apk](https://github.com/ruslo/hunter/wiki/pkg.android.apk)
  * [Android-Modules](https://github.com/ruslo/hunter/wiki/pkg.android.modules)
+ * [Android-SDK](https://github.com/ruslo/hunter/wiki/pkg.android.sdk)
  * [BZip2](https://github.com/ruslo/hunter/wiki/pkg.bzip2)
  * [**Boost**](https://github.com/ruslo/hunter/wiki/pkg.boost)
  * [CLAPACK](https://github.com/ruslo/hunter/wiki/pkg.clapack)
