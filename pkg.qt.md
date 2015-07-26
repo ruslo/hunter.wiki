@@ -42,6 +42,8 @@ find_package(Qt5Positioning REQUIRED)
 
 * Simulator's libraries not found by `find_package`: [47314](https://bugreports.qt.io/browse/QTBUG-47314)
 
+* Workaround for [bug #47453](https://bugreports.qt.io/browse/QTBUG-47453)
+
 * You must use `qtmn` instead of `main` (see [SO](http://stackoverflow.com/a/25061034/2288008)):
 ```cpp
 #include <QtGlobal> // Q_OS_IOS
