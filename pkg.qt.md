@@ -1,6 +1,7 @@
 * [Official](http://qt.io)
 * [Example](https://github.com/ruslo/hunter/blob/develop/examples/qt-widgets/CMakeLists.txt)
-* [More examples](https://github.com/forexample/qt-ios-examples)
+* [iOS examples](https://github.com/forexample/qt-ios-examples)
+* [Android example](https://github.com/forexample/android-cmake/tree/master/05-qt-hellogl2)
 * Available since [v0.12.0](https://github.com/ruslo/hunter/releases/tag/v0.12.0)
 
 #### Usage
@@ -44,7 +45,7 @@ find_package(Qt5Positioning REQUIRED)
 
 * Workaround for [bug #47453](https://bugreports.qt.io/browse/QTBUG-47453)
 
-* You must use `qtmn` instead of `main` (see [SO](http://stackoverflow.com/a/25061034/2288008)):
+* iOS: you must use `qtmn` instead of `main` (see [SO](http://stackoverflow.com/a/25061034/2288008)):
 ```cpp
 #include <QtGlobal> // Q_OS_IOS
 
