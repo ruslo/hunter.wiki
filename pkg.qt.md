@@ -6,7 +6,7 @@
 
 #### Usage
 
-Qt splitted into the [components](https://github.com/ruslo/hunter/tree/develop/cmake/projects/Qt). Each component install corresponding `Qt5*Config.cmake` and libraries.
+Qt is split into [components](https://github.com/ruslo/hunter/tree/develop/cmake/projects/Qt). Each component installs its corresponding `Qt5*Config.cmake` and libraries.
 
 Examples:
 
