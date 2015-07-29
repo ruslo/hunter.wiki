@@ -86,7 +86,7 @@ Messages in logs:
 ```
 * successful cache look-up (reuse/unpacked from cache):
 ```
--- [hunter] Cache HIT: GTest
+-- [hunter] Cache HIT: TIFF
 ```
 
 ### hunter_download
