@@ -32,6 +32,7 @@
  * [rabbitmq-c](https://github.com/ruslo/hunter/wiki/pkg.rabbitmq.c)
  * [sparsehash](https://github.com/ruslo/hunter/wiki/pkg.sparsehash)
  * [ccv](https://github.com/ruslo/hunter/wiki/pkg.ccv)
+ * [cereal](https://github.com/ruslo/hunter/wiki/pkg.cereal)
  * [cvmatio](https://github.com/ruslo/hunter/wiki/pkg.cvmatio)
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
  * [hdf5](https://github.com/ruslo/hunter/wiki/pkg.hdf5)
