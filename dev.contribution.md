@@ -13,6 +13,22 @@ Keep your commits as trivial as possible, do not mix nonrelated changes in one c
 
 In short keep in mind that cosmetic/trivial changes is quite easy to review (unlike logic) but they can add additional mess.
 
+### Vim hints
+
+* [vimrc](https://github.com/ruslo/configs/blob/master/vim/vimrc)
+
+Highlight tabs and trailing whitespaces:
+```
+highlight TabsAndTrailingSpaces ctermbg=red guibg=red
+match TabsAndTrailingSpaces /\t\| \+$/
+```
+
+80 chars margin:
+```
+let &colorcolumn=join(range(81,9999),",")
+```
+
+
 [hunter-wiki]: https://github.com/ruslo/hunter/wiki
 [hunter-master-branch]: https://github.com/ruslo/hunter/tree/master
 [hunter-dev-branch]: https://github.com/ruslo/hunter/tree/develop
