@@ -2,7 +2,7 @@ Read [wiki][hunter-wiki] before making changes. Please send a patch as a pull re
 
 Before making pull request:
 * Minimum version of CMake for using Hunter is `3.0`. Please check that you're using no commands from newer versions (see [documentation for 3.0](http://www.cmake.org/cmake/help/v3.0/))
-* Check that there is no tabs or trailing whitespaces
+* Check that there is no tabs or trailing whitespaces (e.g. by [git diff --check](http://git-scm.com/docs/git-diff))
 * Check there is a new line at end of file
 * Set your copyrights
 
