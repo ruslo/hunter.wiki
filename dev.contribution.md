@@ -2,7 +2,7 @@ Read [wiki][hunter-wiki] before making changes. Please send a patch as a pull re
 
 Before making pull request:
 * Minimum version of CMake for using Hunter is `3.0`. Please check that you're using no commands from newer versions (see [documentation for 3.0](http://www.cmake.org/cmake/help/v3.0/))
-* Check that there is no tabs or trailing whitespaces (e.g. by [git diff --check](http://git-scm.com/docs/git-diff))
+* Check that there is no tabs or trailing whitespaces
 * Check there is a new line at end of file
 * Set your copyrights
 
@@ -28,6 +28,10 @@ match TabsAndTrailingSpaces /\t\| \+$/
 let &colorcolumn=join(range(81,9999),",")
 ```
 
+### See also
+
+* [GitHub collaborating](https://help.github.com/categories/collaborating/)
+* [Git: contributing to a project](http://git-scm.com/book/en/v1/Distributed-Git-Contributing-to-a-Project)
 
 [hunter-wiki]: https://github.com/ruslo/hunter/wiki
 [hunter-master-branch]: https://github.com/ruslo/hunter/tree/master
