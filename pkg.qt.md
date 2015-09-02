@@ -37,6 +37,9 @@ hunter_add_package(Qt COMPONENTS qtlocation)
 find_package(Qt5Positioning REQUIRED)
 ```
 
+#### Pitfalls
+* Conflicts with system Qt: [bug with workaround](https://github.com/ruslo/hunter/issues/224#issuecomment-137101944)
+
 #### Notes
 
 * Hunter install extra module [Qt5Widgets_HunterPlugin](https://github.com/ruslo/hunter/blob/develop/scripts/Qt5Widgets_HunterPlugin.cmake) to apply workarounds for bugs: [47349](https://bugreports.qt.io/browse/QTBUG-47349) and [47336](https://bugreports.qt.io/browse/QTBUG-47336).
