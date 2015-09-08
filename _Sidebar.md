@@ -35,6 +35,7 @@
  * [cereal](https://github.com/ruslo/hunter/wiki/pkg.cereal)
  * [cvmatio](https://github.com/ruslo/hunter/wiki/pkg.cvmatio)
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
+ * [glog](https://github.com/ruslo/hunter/wiki/pkg.glog)
  * [hdf5](https://github.com/ruslo/hunter/wiki/pkg.hdf5)
  * [ios_sim](https://github.com/ruslo/hunter/wiki/pkg.ios_sim)
  * [szip](https://github.com/ruslo/hunter/wiki/pkg.szip)
