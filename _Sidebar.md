@@ -38,6 +38,7 @@
  * [glog](https://github.com/ruslo/hunter/wiki/pkg.glog)
  * [hdf5](https://github.com/ruslo/hunter/wiki/pkg.hdf5)
  * [ios_sim](https://github.com/ruslo/hunter/wiki/pkg.ios_sim)
+ * [log4cplus](https://github.com/ruslo/hunter/wiki/pkg.log4cplus)
  * [spdlog](https://github.com/ruslo/hunter/wiki/pkg.spdlog)
  * [szip](https://github.com/ruslo/hunter/wiki/pkg.szip)
  * [**wxWidgets**](https://github.com/ruslo/hunter/wiki/pkg.wxwidgets)
