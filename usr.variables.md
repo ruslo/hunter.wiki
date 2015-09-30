@@ -25,6 +25,12 @@ endif()
 * Set this variable to `ON` before submitting bugs
 * Default: `OFF`
 
+### HUNTER_PACKAGE_LOG_BUILD
+* Apply `LOG_BUILD 1` (see [ExternalProject](https://cmake.org/cmake/help/v3.3/module/ExternalProject.html))
+
+### HUNTER_PACKAGE_LOG_INSTALL
+* Apply `LOG_INSTALL 1` (see [ExternalProject](https://cmake.org/cmake/help/v3.3/module/ExternalProject.html))
+
 ### HUNTER_CONFIGURATION_TYPES
 * Build type of the 3rd party packages
 * See [example](https://github.com/ruslo/hunter/wiki/example.hunter_configuration_types)
