@@ -25,6 +25,7 @@
  * [**OpenSSL**](https://github.com/ruslo/hunter/wiki/pkg.openssl)
  * [PNG](https://github.com/ruslo/hunter/wiki/pkg.png)
  * [**Qt**](https://github.com/ruslo/hunter/wiki/pkg.qt)
+ * [Qt-Android-CMake](https://github.com/ruslo/hunter/wiki/pkg.qt.android.cmake)
  * [RapidJSON](https://github.com/ruslo/hunter/wiki/pkg.rapidjson)
  * [Sugar](https://github.com/ruslo/hunter/wiki/pkg.sugar)
  * [TIFF](https://github.com/ruslo/hunter/wiki/pkg.tiff)
