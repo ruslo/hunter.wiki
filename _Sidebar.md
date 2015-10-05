@@ -21,6 +21,7 @@
  * [**LLVM (Clang)**](https://github.com/ruslo/hunter/wiki/pkg.llvm.clang)
  * [Leathers](https://github.com/ruslo/hunter/wiki/pkg.leathers)
  * [Libssh2](https://github.com/ruslo/hunter/wiki/pkg.libssh2)
+ * [nlohmann::json](https://github.com/ruslo/hunter/wiki/pkg.nlohmann-json)
  * [**OpenCV**](https://github.com/ruslo/hunter/wiki/pkg.opencv)
  * [**OpenSSL**](https://github.com/ruslo/hunter/wiki/pkg.openssl)
  * [PNG](https://github.com/ruslo/hunter/wiki/pkg.png)
