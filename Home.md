@@ -7,6 +7,7 @@ Cross-platform package manager for C++ (based on CMake ExternalProject).
  * [Build type](https://github.com/ruslo/hunter/wiki/example.hunter_configuration_types)
 * [Multiple HunterGate commands (e.g. projects/subprojects)]
 (https://github.com/ruslo/hunter/wiki/usr.multiple.huntergate)
+* [Using license file of package](https://github.com/ruslo/hunter/wiki/Using-license-file-of-package)
 
 ### Tutorials
 * [Adding new package](https://github.com/ruslo/hunter/wiki/usr.adding.new.package)
