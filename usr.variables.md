@@ -14,6 +14,7 @@ endif()
 
 ### HUNTER_ROOT
 * Path to Hunter root directory. Set this variable if you don't want to install Hunter packages to default location
+* You can set [environment variable](https://github.com/ruslo/hunter/wiki/usr.variables#hunter_root-1) with the same name to avoid specitying it for every project
 * See [HunterGate](https://github.com/hunter-packages/gate#effects)
 
 ### HUNTER_STATUS_PRINT
