@@ -28,6 +28,11 @@ find_package(Qt5Xml REQUIRED)
 ```
 
 ```cmake
+hunter_add_package(Qt COMPONENTS qtsvg)
+find_package(Qt5Svg REQUIRED)
+```
+
+```cmake
 hunter_add_package(Qt COMPONENTS qtxmlpatterns)
 find_package(Qt5XmlPatterns REQUIRED)
 ```
