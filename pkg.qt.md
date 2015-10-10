@@ -51,6 +51,27 @@ find_package(Qt5QuickTest REQUIRED)
 find_package(Qt5QuickWidgets REQUIRED)
 ```
 
+```cmake
+hunter_add_package(Qt COMPONENT qtmultimedia)
+find_package(Qt5Multimedia REQUIRED)
+find_package(Qt5MultimediaWidgets REQUIRED)
+```
+
+```cmake
+hunter_add_package(Qt COMPONENT qtsensors)
+find_package(Qt5Sensors REQUIRED)
+```
+
+```cmake
+hunter_add_package(Qt COMPONENT qtwebsockets)
+find_package(Qt5WebSockets REQUIRED)
+```
+
+```cmake
+hunter_add_package(Qt COMPONENT qtwebchannel)
+find_package(Qt5WebChannel REQUIRED)
+```
+
 #### Pitfalls
 * Conflicts with system Qt: [bug with workaround](https://github.com/ruslo/hunter/issues/224#issuecomment-137101944)
 * Default version of Xcode should not be set to `7.0` for Qt `5.5.0`. See [bug #47383](https://bugreports.qt.io/browse/QTBUG-47383).
