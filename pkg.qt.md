@@ -40,6 +40,7 @@ find_package(Qt5XmlPatterns REQUIRED)
 ``` cmake
 hunter_add_package(Qt COMPONENTS qtlocation)
 find_package(Qt5Positioning REQUIRED)
+find_package(Qt5Location REQUIRED)
 ```
 
 ```cmake
