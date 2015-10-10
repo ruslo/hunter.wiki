@@ -42,6 +42,14 @@ hunter_add_package(Qt COMPONENTS qtlocation)
 find_package(Qt5Positioning REQUIRED)
 ```
 
+```cmake
+hunter_add_package(Qt COMPONENT qtdeclarative)
+find_package(Qt5Qml REQUIRED)
+find_package(Qt5Quick REQUIRED)
+find_package(Qt5QuickTest REQUIRED)
+find_package(Qt5QuickWidgets REQUIRED)
+```
+
 #### Pitfalls
 * Conflicts with system Qt: [bug with workaround](https://github.com/ruslo/hunter/issues/224#issuecomment-137101944)
 * Default version of Xcode should not be set to `7.0` for Qt `5.5.0`. See [bug #47383](https://bugreports.qt.io/browse/QTBUG-47383).
