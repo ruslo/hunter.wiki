@@ -44,7 +44,7 @@ find_package(Qt5Location REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(Qt COMPONENT qtdeclarative)
+hunter_add_package(Qt COMPONENTS qtdeclarative)
 find_package(Qt5Qml REQUIRED)
 find_package(Qt5Quick REQUIRED)
 find_package(Qt5QuickTest REQUIRED)
@@ -52,23 +52,23 @@ find_package(Qt5QuickWidgets REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(Qt COMPONENT qtmultimedia)
+hunter_add_package(Qt COMPONENTS qtmultimedia)
 find_package(Qt5Multimedia REQUIRED)
 find_package(Qt5MultimediaWidgets REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(Qt COMPONENT qtsensors)
+hunter_add_package(Qt COMPONENTS qtsensors)
 find_package(Qt5Sensors REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(Qt COMPONENT qtwebsockets)
+hunter_add_package(Qt COMPONENTS qtwebsockets)
 find_package(Qt5WebSockets REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(Qt COMPONENT qtwebchannel)
+hunter_add_package(Qt COMPONENTS qtwebchannel)
 find_package(Qt5WebChannel REQUIRED)
 ```
 
