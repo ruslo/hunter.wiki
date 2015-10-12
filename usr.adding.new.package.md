@@ -152,7 +152,7 @@ If your package is already relocatable use command [hunter_cacheable](https://gi
 
 ### 05. Test
 
-Let's test it:
+Let's test it (see [how to do it nicely](https://github.com/ruslo/hunter/wiki/dev.hunter.root)):
 ```
 > cmake -H. -B_builds
 -- [hunter] HUNTER_ROOT: /.../Hunter
