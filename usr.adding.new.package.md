@@ -106,7 +106,7 @@ hunter_config(Example VERSION 1.0.1)
 Package configuration can be also be performed at a project level, e.g. customization can be performed within `${CMAKE_CURRENT_LIST_DIR}/cmake/Hunter/config.cmake`.  See [customizing external packages](https://github.com/ruslo/hunter/wiki/example.custom.config.id) for more detailed information.
 
 ### 04. Using
-That's all! Now package can be used:
+That's all! Now package can be used (see next section for testing):
 ```bash
 > cat CMakeLists.txt
 cmake_minimum_required(VERSION 3.0)
