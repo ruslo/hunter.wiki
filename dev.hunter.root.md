@@ -27,7 +27,7 @@ Check logs:
 -- [hunter] [ Hunter-ID: xxxxxxx | Config-ID: 496782c | Toolchain-ID: 5a219cb ]
 ```
 
-Hence for example you need to do `git pull` to download new changes since modifying `HunterGate` arguments will not have any effects for you (but will have for non-git users, so may be needed too). There are other peculiarities with such approach so probably it make sense to not mix "user" and "development" versions of Hunter. You can achieve this by setting `HUNTER_ROOT` environment variable to an empty directory and do the clone to another one and use `jenkins.py` script for testing (see section below).
+Hence for example you need to do `git pull` to download new changes since modifying `HunterGate` arguments will not have any effects for you (but will have for non-git users, so may be needed too). There are other peculiarities with such approach so probably it make sense to not mix "user" and "development" versions of Hunter. You can achieve this by setting `HUNTER_ROOT` environment variable to an empty directory, do the clone to another one and use `jenkins.py` script for testing (see section below).
 
 ### jenkins.py
 
