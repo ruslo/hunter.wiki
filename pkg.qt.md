@@ -72,6 +72,15 @@ hunter_add_package(Qt COMPONENTS qtwebchannel)
 find_package(Qt5WebChannel REQUIRED)
 ```
 
+```cmake
+hunter_add_package(qttools)
+find_package(Qt5Designer REQUIRED)
+find_package(Qt5Help REQUIRED)
+find_package(Qt5LinguistTools REQUIRED)
+find_package(Qt5UiPlugin REQUIRED)
+find_package(Qt5UiTools REQUIRED)
+```
+
 #### Pitfalls
 * Conflicts with system Qt: [bug with workaround](https://github.com/ruslo/hunter/issues/224#issuecomment-137101944)
 * Default version of Xcode should not be set to `7.0` for Qt `5.5.0`. See [bug #47383](https://bugreports.qt.io/browse/QTBUG-47383).
