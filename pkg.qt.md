@@ -81,6 +81,17 @@ find_package(Qt5UiPlugin REQUIRED)
 find_package(Qt5UiTools REQUIRED)
 ```
 
+```cmake
+hunter_add_package(qtscript)
+find_package(Qt5Script REQUIRED)
+find_package(Qt5ScriptTools REQUIRED)
+```
+
+```cmake
+hunter_add_package(qtquick1)
+find_package(Qt5Declarative)
+```
+
 #### Pitfalls
 * Conflicts with system Qt: [bug with workaround](https://github.com/ruslo/hunter/issues/224#issuecomment-137101944)
 * Default version of Xcode should not be set to `7.0` for Qt `5.5.0`. See [bug #47383](https://bugreports.qt.io/browse/QTBUG-47383).
