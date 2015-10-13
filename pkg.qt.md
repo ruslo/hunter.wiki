@@ -89,7 +89,7 @@ find_package(Qt5ScriptTools REQUIRED)
 
 ```cmake
 hunter_add_package(qtquick1)
-find_package(Qt5Declarative)
+find_package(Qt5Declarative REQUIRED)
 ```
 
 #### Pitfalls
