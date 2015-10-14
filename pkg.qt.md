@@ -122,3 +122,6 @@ If you are writing a native iOS application, and only want to use Qt for
 parts of the application, a good place to create QApplication is from within
 'applicationDidFinishLaunching' inside your UIApplication delegate.
 ```
+
+#### Hints
+* Set `QT_DEBUG_PLUGINS=1` environment variable to obtain some diagnostic info: http://doc.qt.io/qt-5.5/deployment-plugins.html
