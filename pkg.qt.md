@@ -94,15 +94,6 @@ find_package(Qt5Declarative REQUIRED)
 
 #### Pitfalls
 * Conflicts with system Qt: [bug with workaround](https://github.com/ruslo/hunter/issues/224#issuecomment-137101944)
-* Default version of Xcode should not be set to `7.0` for Qt `5.5.0`. See [bug #47383](https://bugreports.qt.io/browse/QTBUG-47383).
-
-#### Notes
-
-* Hunter install extra module [Qt5Widgets_HunterPlugin](https://github.com/ruslo/hunter/blob/develop/scripts/Qt5Widgets_HunterPlugin.cmake) to apply workarounds for bugs: [47349](https://bugreports.qt.io/browse/QTBUG-47349) and [47336](https://bugreports.qt.io/browse/QTBUG-47336).
-
-* Simulator's libraries not found by `find_package`: [47314](https://bugreports.qt.io/browse/QTBUG-47314)
-
-* Workaround for [bug #47453](https://bugreports.qt.io/browse/QTBUG-47453)
 
 * iOS: you must use `qtmn` instead of `main` (see [SO](http://stackoverflow.com/a/25061034/2288008)):
 ```cpp
@@ -122,6 +113,16 @@ If you are writing a native iOS application, and only want to use Qt for
 parts of the application, a good place to create QApplication is from within
 'applicationDidFinishLaunching' inside your UIApplication delegate.
 ```
+
+#### Applied workaround for next bugs
+
+* Default version of Xcode should not be set to `7.0` for Qt `5.5.0`. See [bug #47383](https://bugreports.qt.io/browse/QTBUG-47383).
+
+* Hunter install extra module [Qt5Widgets_HunterPlugin](https://github.com/ruslo/hunter/blob/develop/scripts/Qt5Widgets_HunterPlugin.cmake) to apply workarounds for bugs: [47349](https://bugreports.qt.io/browse/QTBUG-47349) and [47336](https://bugreports.qt.io/browse/QTBUG-47336).
+
+* Simulator's libraries not found by `find_package`: [47314](https://bugreports.qt.io/browse/QTBUG-47314)
+
+* Workaround for [bug #47453](https://bugreports.qt.io/browse/QTBUG-47453)
 
 #### Hints
 * Set `QT_DEBUG_PLUGINS=1` environment variable to obtain some diagnostic info: http://doc.qt.io/qt-5.5/deployment-plugins.html
