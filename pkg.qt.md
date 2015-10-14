@@ -114,3 +114,11 @@ extern "C" int qtmn(int argc, char** argv) {
 int main(int argc, char **argv) {
 #endif
 ```
+
+you will see next error without this fix applied:
+```
+Error: You are creating QApplication before calling UIApplicationMain.
+If you are writing a native iOS application, and only want to use Qt for
+parts of the application, a good place to create QApplication is from within
+'applicationDidFinishLaunching' inside your UIApplication delegate.
+```
