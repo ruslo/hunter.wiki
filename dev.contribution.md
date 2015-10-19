@@ -5,6 +5,7 @@ Before making pull request:
 * Check that there is no tabs or trailing whitespaces
 * Check there is a new line at end of file
 * Set your copyrights
+* Keep your summary short so `git log --pretty=oneline` will look good ([linux recommendation](http://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/Documentation/SubmittingPatches?id=HEAD#n655))
 
 Keep your commits as trivial as possible, do not mix nonrelated changes in one commit. For example:
 * Do not mix renaming of variable with changes in logic - make two commits 1. rename variable 2. apply other changes
