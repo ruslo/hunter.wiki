@@ -27,6 +27,7 @@
  * [PNG](https://github.com/ruslo/hunter/wiki/pkg.png)
  * [**Qt**](https://github.com/ruslo/hunter/wiki/pkg.qt)
  * [Qt-Android-CMake](https://github.com/ruslo/hunter/wiki/pkg.qt.android.cmake)
+ * [QtQmlManager](https://github.com/ruslo/hunter/wiki/pkg.qt.qml.manager)
  * [RapidJSON](https://github.com/ruslo/hunter/wiki/pkg.rapidjson)
  * [Sugar](https://github.com/ruslo/hunter/wiki/pkg.sugar)
  * [TIFF](https://github.com/ruslo/hunter/wiki/pkg.tiff)
