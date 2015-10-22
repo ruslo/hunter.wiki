@@ -92,6 +92,20 @@ hunter_add_package(qtquick1)
 find_package(Qt5Declarative REQUIRED)
 ```
 
+```cmake
+hunter_add_package(qtimageformats)
+find_package(Qt5Gui) # load plugins
+# targets available:
+#  * Qt5::QDDSPlugin
+#  * Qt5::QICNSPlugin
+#  * Qt5::QJp2Plugin
+#  * Qt5::QMngPlugin
+#  * Qt5::QTgaPlugin
+#  * Qt5::QTiffPlugin
+#  * Qt5::QWbmpPlugin
+#  * Qt5::QWebpPlugin
+```
+
 #### Pitfalls
 * Conflicts with system Qt: [bug with workaround](https://github.com/ruslo/hunter/issues/224#issuecomment-137101944)
 
