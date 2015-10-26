@@ -25,6 +25,7 @@ find_package(Qt5Sql REQUIRED)
 find_package(Qt5Test REQUIRED)
 find_package(Qt5Widgets REQUIRED)
 find_package(Qt5Xml REQUIRED)
+find_package(Qt5DBus REQUIRED)
 ```
 
 ```cmake
