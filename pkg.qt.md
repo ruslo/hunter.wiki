@@ -129,6 +129,21 @@ parts of the application, a good place to create QApplication is from within
 'applicationDidFinishLaunching' inside your UIApplication delegate.
 ```
 
+* `QtQuick2Plugin` conflict.
+
+Both `plugins/qmltooling/libqmldbg_qtquick2.a` and `qml/QtQuick.2/libqtquick2plugin.a` implement this plugin:
+```
+[Install]> nm -gU plugins/qmltooling/libqmldbg_qtquick2.a | grep static_plugin
+00000000000000b0 T __Z31qt_static_plugin_QtQuick2Pluginv
+[Install]> nm -gU qml/QtQuick.2/libqtquick2plugin.a | grep static_plugin
+0000000000000080 T __Z31qt_static_plugin_QtQuick2Pluginv
+```
+Linking of `libqmldbg_qtquick2.a` may lead to the next runtime error:
+```
+module "QtQuick" plugin "qtquick2plugin" not found
+```
+if you see this error try to remove usage of target `Qt5::QtQuick2Plugin` and variable `Qt5Qml_PLUGINS`.
+
 #### Applied workaround for next bugs
 
 * Default version of Xcode should not be set to `7.0` for Qt `5.5.0`. See [bug #47383](https://bugreports.qt.io/browse/QTBUG-47383).
