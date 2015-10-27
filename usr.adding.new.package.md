@@ -138,6 +138,8 @@ message("Release: ${example_release}")
 message("Debug: ${example_debug}")
 ```
 
+`EXAMPLE_ROOT` variable assembled by moving package name to upper case and adding `_ROOT`. For the packages containing `-` char the "snake case" variant also available. E.g. for package `foo-bar-boo` both `FOO-BAR-BOO_ROOT` and `FOO_BAR_BOO_ROOT` can be used.
+
 Note that for real packages there will be more code like searching for `EXAMPLE_INCLUDE_DIR` or setting `EXAMPLE_COMPILE_DEFINITIONS`.
 
 #### Important!
