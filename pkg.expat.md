@@ -1,5 +1,6 @@
 * [Official](http://sourceforge.net/projects/expat)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/Expat/CMakeLists.txt)
+* Added by [Alexander Lamaison](https://github.com/alamaison) ([pr-59](https://github.com/ruslo/hunter/pull/59))
 
 ```cmake
 hunter_add_package(Expat)
