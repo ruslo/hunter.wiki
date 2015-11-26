@@ -2,6 +2,8 @@
 * [hunter_config](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_config)
 * [hunter_cacheable](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_cacheable)
 * [hunter_download](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_download)
+* [hunter_fatal_error](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_fatal_error)
+* [hunter_internal_error](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_internal_error)
 
 ### hunter_pick_scheme
 
@@ -103,5 +105,25 @@ Final stage of adding package to the project. This command will read all package
 Option `PACKAGE_DEPENDS_ON` used to register dependency explicitly (this is a workaround for non-hunterized packages). Note that dependencies tracked automatically in Hunter. Also note that this will only register dependency without downloading it and in fact used only for unpacking archives of `Cache` directory.
 
 Option `PACKAGE_INTERNAL_DEPS_ID` is an identifier of internal files that build the package (like build scheme or additional scripts). Usually there is no need to set this variable, take a look at this issues if you want to understand the meaning of it: [binaries cache](https://github.com/ruslo/hunter/issues/74) and [correct reusing of cache directory](https://github.com/ruslo/hunter/issues/194).
+
+### hunter_fatal_error
+
+Wrapper for the `message(FATAL_ERROR ...)` command. Message marked as one from Hunter by adding prefix
+`[hunter ** FATAL ERROR **]`. Additionally current module directory printed. This command expects `WIKI` argument which will link to the page with detailed description of the problem. For example:
+```cmake
+hunter_fatal_error(
+    "Please set hunter_add_package *after* project command"
+    WIKI "error.hunteraddpackage.after.project"
+)
+```
+will convert
+* `error.hunteraddpackage.after.project`
+
+to
+* `https://github.com/ruslo/hunter/wiki/error.hunteraddpackage.after.project` (real [link](https://github.com/ruslo/hunter/wiki/error.hunteraddpackage.after.project))
+
+### hunter_internal_error
+
+Wrapper for the `message(FATAL_ERROR ...)`. Some internal unrecoverable error.
 
 [1]: http://www.cmake.org/cmake/help/v3.0/module/ExternalProject.html
