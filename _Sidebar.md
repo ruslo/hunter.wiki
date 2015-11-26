@@ -3,7 +3,7 @@
  * [Android-Apk](https://github.com/ruslo/hunter/wiki/pkg.android.apk)
  * [Android-Modules](https://github.com/ruslo/hunter/wiki/pkg.android.modules)
  * [Android-SDK](https://github.com/ruslo/hunter/wiki/pkg.android.sdk)
- * [Async++](https://github.com/ruslo/hunter/wiki/pkg.async--)
+ * [Async++](https://github.com/ruslo/hunter/wiki/pkg.async)
  * [Avahi](https://github.com/ruslo/hunter/wiki/pkg.avahi)
  * [BZip2](https://github.com/ruslo/hunter/wiki/pkg.bzip2)
  * [**Boost**](https://github.com/ruslo/hunter/wiki/pkg.boost)
