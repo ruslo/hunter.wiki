@@ -23,9 +23,10 @@ HunterGate(
     SHA1 ...
 )
 
-# Your project
+# Your project (must exist, see note below)
 project(Foo)
 
 # Use hunter_add_package after project command
 hunter_add_package(Boo)
 ```
+* Note that if there is no `project` command in `CMakeLists.txt` then CMake will set `PROJECT_NAME` to `Project` which is same side-effect as calling `project(Project)` **before** `HunterGate`. It means there **must** be at least one `project` call in `CMakeLists.txt` (which usually quite normal requirement). Related: https://github.com/ruslo/hunter/issues/285
