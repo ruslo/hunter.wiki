@@ -42,6 +42,7 @@
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
  * [freetype](https://github.com/ruslo/hunter/wiki/pkg.freetype)
  * [glog](https://github.com/ruslo/hunter/wiki/pkg.glog)
+ * [half](https://github.com/ruslo/hunter/wiki/pkg.half)
  * [hdf5](https://github.com/ruslo/hunter/wiki/pkg.hdf5)
  * [ios_sim](https://github.com/ruslo/hunter/wiki/pkg.ios_sim)
  * [libyuv](https://github.com/ruslo/hunter/wiki/pkg.libyuv)
