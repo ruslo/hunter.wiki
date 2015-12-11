@@ -8,11 +8,19 @@ Before making pull request:
 * Keep your summary short so `git log --pretty=oneline` will look good ([linux recommendation](http://git.kernel.org/cgit/linux/kernel/git/torvalds/linux.git/tree/Documentation/SubmittingPatches?id=HEAD#n655))
 
 Keep your commits as trivial as possible, do not mix nonrelated changes in one commit. For example:
-* Do not mix renaming of variable with changes in logic - make two commits 1. rename variable 2. apply other changes
-* Do not rename file and do change of it's internals - make two commits 1. rename file 2. change internals
-* Quite the same with big blocks of code. If block moves with a small change make two commits: 1. move big block only 2. change code in block
+* Do not mix renaming of variable with changes in logic - make two commits:
+ 1. rename variable
+ 2. apply other changes
+* Do not rename file and do change of it's internals - make two commits:
+ 1. rename file
+ 2. change internals
+* Quite the same with big blocks of code. If block moves with a small change make two commits:
+ 1. move big block only
+ 2. change code in block
 
 In short keep in mind that cosmetic/trivial changes is quite easy to review (unlike logic) but they can add additional mess.
+
+Please note that when you're updating pull request (by doing `git push origin <branch-linked-to-pr>`) I'm **not** receiving any notifications! So when you're done just add "ping" note, like `@ruslo Updated!`.
 
 ### Vim hints
 
