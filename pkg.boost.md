@@ -6,12 +6,20 @@ find_package(Boost CONFIG REQUIRED)
 target_link_libraries(... Boost::boost)
 ```
 
+* [Example](https://github.com/ruslo/hunter/blob/master/examples/Boost/CMakeLists.txt)
+
 ```cmake
 # Boost components (see list below)
 hunter_add_package(Boost COMPONENTS system filesystem)
 find_package(Boost CONFIG REQUIRED system filesystem)
 target_link_libraries(... Boost::system Boost::filesystem)
 ```
+
+Examples:
+* [Boost-uuid](https://github.com/ruslo/hunter/blob/master/examples/Boost-uuid/CMakeLists.txt)
+* [Boost-system](https://github.com/ruslo/hunter/blob/master/examples/Boost-system/CMakeLists.txt)
+* [Boost-iostreams](https://github.com/ruslo/hunter/blob/master/examples/Boost-iostreams/CMakeLists.txt)
+* [Boost-filesystem](https://github.com/ruslo/hunter/blob/master/examples/Boost-filesystem/CMakeLists.txt)
 
 List of components (other libraries are header-only):
 * `atomic`
