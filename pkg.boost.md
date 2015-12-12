@@ -7,10 +7,38 @@ target_link_libraries(... Boost::boost)
 ```
 
 ```cmake
+# Boost components (see list below)
 hunter_add_package(Boost COMPONENTS system filesystem)
 find_package(Boost CONFIG REQUIRED system filesystem)
 target_link_libraries(... Boost::system Boost::filesystem)
 ```
+
+List of components (other libraries are header-only):
+* `atomic`
+* `chrono`
+* `context`
+* `coroutine`
+* `date_time`
+* `exception`
+* `filesystem`
+* `graph`
+* `graph_parallel`
+* `iostreams`
+* `locale`
+* `log`
+* `math`
+* `mpi`
+* `program_options`
+* `python`
+* `random`
+* `regex`
+* `serialization`
+* `signals`
+* `system`
+* `test`
+* `thread`
+* `timer`
+* `wave`
 
 #### Compatibility mode
 ```cmake
