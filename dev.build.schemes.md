@@ -15,6 +15,8 @@ Since not every package use CMake as a build tool there are templates for [Exter
 
 ## Package special
 
+Also refer to [Useful variables while building schemes](https://github.com/ruslo/hunter/wiki/dev.scheme_variables)
+
 ### Boost
 * [url_sha1_boost.cmake.in](https://github.com/ruslo/hunter/blob/master/cmake/schemes/url_sha1_boost.cmake.in)
 * [url_sha1_boost_ios_library.cmake.in](https://github.com/ruslo/hunter/blob/master/cmake/schemes/url_sha1_boost_ios_library.cmake.in)
