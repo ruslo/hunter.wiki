@@ -27,6 +27,7 @@
  * [**OpenCV**](https://github.com/ruslo/hunter/wiki/pkg.opencv)
  * [**OpenSSL**](https://github.com/ruslo/hunter/wiki/pkg.openssl)
  * [PNG](https://github.com/ruslo/hunter/wiki/pkg.png)
+ * [PostgreSQL](https://github.com/ruslo/hunter/wiki/pkg.postgresql)
  * [**Qt**](https://github.com/ruslo/hunter/wiki/pkg.qt)
  * [Qt-Android-CMake](https://github.com/ruslo/hunter/wiki/pkg.qt.android.cmake)
  * [QtQmlManager](https://github.com/ruslo/hunter/wiki/pkg.qt.qml.manager)
