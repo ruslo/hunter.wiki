@@ -9,3 +9,10 @@ hunter_add_package(PostgreSQL)
 find_package(PostgreSQL REQUIRED)
 target_link_libraries(... PostgreSQL::libpq)
 ```
+
+Ubuntu workarounds for missing dependencies (See [pr-301](https://github.com/ruslo/hunter/pull/301)):
+```
+> sudo apt-get install libreadline-dev
+> sudo apt-get install bison
+> sudo apt-get install flex
+```
