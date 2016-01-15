@@ -72,6 +72,7 @@ hunter_config(Boost VERSION ... CMAKE_ARGS IOSTREAMS_NO_BZIP2=1)
 * [boost.iostreams options](http://www.boost.org/doc/libs/1_57_0/libs/iostreams/doc/index.html?path=7)
 
 #### Bugs
+* [Only static libs supported for now](https://github.com/ruslo/hunter/issues/130)
 * [boost.system analyzer](https://github.com/ruslo/hunter/issues/26)
 * [boost.filesystem analyzer](https://github.com/ruslo/hunter/issues/25)
 * [boost mingw](https://github.com/ruslo/hunter/issues/27)
