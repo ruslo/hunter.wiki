@@ -144,6 +144,8 @@ module "QtQuick" plugin "qtquick2plugin" not found
 ```
 if you see this error try to remove usage of target `Qt5::QtQuick2Plugin` and variable `Qt5Qml_PLUGINS`.
 
+* Static QML plugins loading issue and workaround: https://bugreports.qt.io/browse/QTBUG-35754
+
 #### Applied workaround for next bugs
 
 * Default version of Xcode should not be set to `7.0` for Qt `5.5.0`. See [bug #47383](https://bugreports.qt.io/browse/QTBUG-47383).
