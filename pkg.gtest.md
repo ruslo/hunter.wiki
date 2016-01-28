@@ -25,5 +25,6 @@ Note that package version 1.8.0-hunter-p1 does **not** support the **MinGW** and
 hunter_add_package(GTest)
 find_package(GMock CONFIG REQUIRED)
 
-target_link_libraries(foo GMock::main) # GMock::gmock, GTest::main will be linked automatically
+# GMock::gmock and GTest::main will be linked automatically
+target_link_libraries(foo GMock::main) 
 ```
