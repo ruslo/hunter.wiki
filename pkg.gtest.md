@@ -13,3 +13,17 @@ find_package(GTest CONFIG REQUIRED)
 target_link_libraries(foo GTest::main) # GTest::gtest will be linked automatically
 target_link_libraries(boo GTest::gtest)
 ```
+
+
+##### GMock
+
+For package versions 1.8.0-hunter-p1 and higher the package also includes GMock.
+When finding the GMock package GTest is automatically included.
+Note that package version 1.8.0-hunter-p1 does **not** support the **MinGW** and **Visual Studio 2005** toolchains, so GMock is not available in these cases.
+
+```cmake
+hunter_add_package(GTest)
+find_package(GMock CONFIG REQUIRED)
+
+target_link_libraries(foo GMock::main) # GMock::gmock, GTest::main will be linked automatically
+```
