@@ -1,4 +1,4 @@
-##### GTest
+### GTest
 
 * [Official](https://code.google.com/p/googletest/)
 * [Hunter repository](https://github.com/hunter-packages/gtest)
@@ -14,8 +14,10 @@ target_link_libraries(foo GTest::main) # GTest::gtest will be linked automatical
 target_link_libraries(boo GTest::gtest)
 ```
 
+##### Bugs
+* Cygwin GCC build failed with `c++11` flag
 
-##### GMock
+### GMock
 
 For package versions 1.8.0-hunter-p1 and higher the package also includes GMock.
 When finding the GMock package GTest is automatically included.
