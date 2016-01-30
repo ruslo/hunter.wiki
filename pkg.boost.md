@@ -78,3 +78,7 @@ hunter_config(Boost VERSION ... CMAKE_ARGS IOSTREAMS_NO_BZIP2=1)
 * [boost mingw](https://github.com/ruslo/hunter/issues/27)
 * [arm64 unknown](https://svn.boost.org/trac/boost/ticket/10910)
  * _workaround: set additional `armv7`, i.e. when `arm64` build alone - result will be universal library `armv7` + `arm64`_
+
+#### CI
+
+* Testing branch: https://github.com/ingenue/hunter/tree/pkg.boost
