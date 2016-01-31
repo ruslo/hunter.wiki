@@ -5,6 +5,7 @@
 * [Dev branch](https://github.com/ruslo/hunter/tree/gtest)
 * [Versions](https://github.com/ruslo/hunter/blob/gtest/cmake/projects/GTest/hunter.cmake)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/GTest/CMakeLists.txt)
+* Added by [Knitschi](https://github.com/Knitschi) ([pr-306](https://github.com/ruslo/hunter/pull/306))
 
 ```cmake
 hunter_add_package(GTest)
@@ -18,6 +19,8 @@ target_link_libraries(boo GTest::gtest)
 * Cygwin GCC build failed with `c++11` flag
 
 ### GMock
+
+* Available since [v0.12.42](https://github.com/ruslo/hunter/releases/tag/v0.12.42)
 
 For package versions 1.8.0-hunter-p1 and higher the package also includes GMock.
 When finding the GMock package GTest is automatically included.
