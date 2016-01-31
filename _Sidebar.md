@@ -16,6 +16,7 @@
  * [GPUImage](https://github.com/ruslo/hunter/wiki/pkg.gpuimage)
  * [GSL](https://github.com/ruslo/hunter/wiki/pkg.gsl)
  * [**GTest**](https://github.com/ruslo/hunter/wiki/pkg.gtest)
+ * [**GMock**](https://github.com/ruslo/hunter/wiki/pkg.gtest)
  * [Igloo](https://github.com/ruslo/hunter/wiki/pkg.igloo)
  * [IntSizeof](https://github.com/ruslo/hunter/wiki/pkg.intsizeof)
  * [JsonSpirit](https://github.com/ruslo/hunter/wiki/pkg.jsonspirit)
