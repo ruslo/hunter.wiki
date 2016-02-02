@@ -118,6 +118,8 @@ HunterGate(
     SHA1 "put-archive-sha1-here"
 )
 
+project(TestExampleDownload)
+
 hunter_add_package(Example)
 ```
 Library can be found by `EXAMPLE_ROOT` cmake variable:
