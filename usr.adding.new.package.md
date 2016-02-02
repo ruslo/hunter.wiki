@@ -47,6 +47,8 @@ foo.hpp
 ### 03. Add new package
 First, new `hunter.cmake` file need to be add to `projects` directory
 ```bash
+> git clone https://github.com/ruslo/hunter
+> export HUNTER_ROOT="`pwd`/hunter"
 > cd ${HUNTER_ROOT}
 > mkdir cmake/projects/Example
 > cat cmake/projects/Example/hunter.cmake
@@ -113,6 +115,8 @@ cmake_minimum_required(VERSION 3.0)
 
 include("cmake/HunterGate.cmake")
 
+# If Hunter is cloned this line will not
+# be used if fact. See 'testing' section for me info
 HunterGate(
     URL "https://url/to/your/hunter-archive.tar.gz"
     SHA1 "put-archive-sha1-here"
