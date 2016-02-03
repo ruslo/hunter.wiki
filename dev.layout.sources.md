@@ -21,6 +21,10 @@ cmake/
       +- scripts/          # package specific scripts
       +- templates/        # package specific CMake templates
       +- schemes/          # package specific schemes
+      |  |  default.cmake.in
+      |  |  iphoneos.cmake.in
+      |  |  windows.cmake.in
+      |
       +- ep-stages/
       |  |  configure.cmake.in
       |  |  build.cmake.in
@@ -34,3 +38,4 @@ cmake/
 Notes:
 * all top directories except `cmake` can be removed from final release since none of them used by user
 * `maintenance` holds scripts for generating files that will be saved in git. Generation done by developers and never runs by Hunter so it can be any kind of scripts, e.g. Python. This directory can be removed from release too
+* for name of package specific `schemes` see [hunter_pick_scheme](https://github.com/ruslo/hunter/wiki/dev.modules#hunter_pick_scheme)
