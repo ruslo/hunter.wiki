@@ -1,0 +1,30 @@
+```
+examples/<name>            # examples for testing
+gate/                      # HunterGate module for testing
+maintenance/               # scripts for generating files for Hunter
+tests/<name>               # unit-testing
+wiki/                      # files for wiki
+cmake/
+|  Hunter                  # master file
++- scripts/                # global scripts
++- templates/              # global CMake templates
++- configs/
+|  |  default.cmake        # default config
+|
++- find/                   # Hunterized CMake Find*.cmake modules
++- modules/                # CMake modules
++- schemes/                # build schemes
++- projects/
+   +- <name>/
+      |  hunter.cmake
+      |
+      +- scripts/         # package specific scripts
+      +- templates/       # package specific CMake templates
+      +- <component>
+         |
+         |  hunter.cmake
+```
+
+Notes:
+* all top directories except `cmake` can be removed from final release since none of them used by user
+* `maintenance` holds scripts for generating files that will be saved in git. Generation done by developers and never runs by Hunter so it can be any kind of scripts, e.g. Python. This directory can be removed from release too
