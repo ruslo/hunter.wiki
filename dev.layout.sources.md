@@ -18,9 +18,14 @@ cmake/
    +- <name>/
       |  hunter.cmake
       |
-      +- scripts/         # package specific scripts
-      +- templates/       # package specific CMake templates
-      +- schemes/         # package specific schemes
+      +- scripts/          # package specific scripts
+      +- templates/        # package specific CMake templates
+      +- schemes/          # package specific schemes
+      +- ep-stages/
+      |  |  configure.cmake.in
+      |  |  build.cmake.in
+      |  |  install.cmake.in
+      |
       +- <component>
          |
          |  hunter.cmake
