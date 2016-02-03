@@ -8,18 +8,19 @@ cmake/
 |  Hunter                  # master file
 +- scripts/                # global scripts
 +- templates/              # global CMake templates
++- schemes/                # global schemes
 +- configs/
 |  |  default.cmake        # default config
 |
 +- find/                   # Hunterized CMake Find*.cmake modules
 +- modules/                # CMake modules
-+- schemes/                # build schemes
 +- projects/
    +- <name>/
       |  hunter.cmake
       |
       +- scripts/         # package specific scripts
       +- templates/       # package specific CMake templates
+      +- schemes/         # package specific schemes
       +- <component>
          |
          |  hunter.cmake
