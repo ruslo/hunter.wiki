@@ -7,6 +7,7 @@
  * [Avahi](https://github.com/ruslo/hunter/wiki/pkg.avahi)
  * [BZip2](https://github.com/ruslo/hunter/wiki/pkg.bzip2)
  * [**Boost**](https://github.com/ruslo/hunter/wiki/pkg.boost)
+ * [Boost.compute](https://github.com/ruslo/hunter/wiki/pkg.boost.compute)
  * [CLAPACK](https://github.com/ruslo/hunter/wiki/pkg.clapack)
  * [Comet](https://github.com/ruslo/hunter/wiki/pkg.comet)
  * [CppNetlib.URI](https://github.com/ruslo/hunter/wiki/pkg.cppnetlib.uri)
