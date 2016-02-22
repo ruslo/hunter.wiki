@@ -85,5 +85,6 @@ _Base/
                                   |  DONE
                                   |  SHA1
                                   |  CACHE.DONE
+                                  |  from.server
 
 ```
