@@ -79,6 +79,7 @@ _Base/
                             |  types.info
                             +- <Internal-Deps-ID>/
                                |  internal_deps.id
+                               |  basic-deps.info
                                +- <Deps-ID>/
                                   |  cache.sha1
                                   |  deps.info
