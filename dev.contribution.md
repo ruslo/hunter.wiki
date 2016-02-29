@@ -5,6 +5,8 @@ Please read the [wiki][hunter-wiki] before making changes. Please send a patch a
 
 **Important!** Please note that when you're updating pull request there will be no notification messages sent to anybody, so when you finish update please add ping note, like `Updated!` (see [updating PR](http://0.readthedocs.org/en/latest/git.html#updating-pull-request)).
 
+*Note*: [repository for per package CI testing contribution](https://github.com/ingenue/hunter)
+
 [hunter-wiki]: https://github.com/ruslo/hunter/wiki
 [hunter-master-branch]: https://github.com/ruslo/hunter/tree/master
 [hunter-dev-branch]: https://github.com/ruslo/hunter/tree/develop
