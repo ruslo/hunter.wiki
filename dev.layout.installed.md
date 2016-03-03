@@ -80,6 +80,7 @@ _Base/
                             +- <Internal-Deps-ID>/
                                |  internal_deps.id
                                |  basic-deps.info
+                               |  basic-deps.DONE
                                +- <Deps-ID>/
                                   |  cache.sha1
                                   |  deps.info
