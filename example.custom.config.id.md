@@ -1,4 +1,4 @@
-Package version and extra CMake options can be set in user's `config.cmake` file.
+Package version and extra CMake options can be set in user's `config.cmake` file (see also [how to specify custom config location](https://github.com/hunter-packages/gate#usage-custom-config)).
 
 ### Custom package version
 
