@@ -3,7 +3,7 @@
 * CMake fatal error with message:
 `[hunter ** FATAL ERROR **] Can't detect HUNTER_ROOT`
 
-##### Explanation
+##### *Explanation*
 
 * Hunter need to have directory where all the packages will be installed. Next locations tried (by priority):
  * CMake variable `HUNTER_ROOT` (*high priority*; not recommended, since you need to set it for every build)
