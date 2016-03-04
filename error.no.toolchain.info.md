@@ -2,7 +2,7 @@
 
 * CMake fatal error with message: `[hunter ** FATAL ERROR **] No toolchain info generated`
 
-##### Explanation
+##### *Explanation*
 
 * Hunter use [try_compile](https://cmake.org/cmake/help/v3.0/command/try_compile.html) to calculate [toolchain-id](https://github.com/ruslo/hunter#toolchain-id). Internally `*.cpp` file with `#pragma message(...)` directives used to print different system macroses. This error occurs when no information printed on compilation step.
 
