@@ -3,7 +3,7 @@
 * CMake fatal error with message:
 `[hunter ** FATAL ERROR **] HUNTER_ROOT (...) contains spaces`
 
-##### Explanation
+##### *Explanation*
 
 * Though CMake works fine with spaces (hence Hunter) some packages doesn't work with paths which contain space symbols. Examples:
  * [OpenSSL](https://github.com/openssl/openssl/pull/185)
