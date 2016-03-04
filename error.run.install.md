@@ -6,7 +6,7 @@
 [hunter ** FATAL ERROR **] Set HUNTER_RUN_INSTALL=ON to auto-install it from '...'
 ```
 
-##### Explanation
+##### *Explanation*
 
 * To avoid uninintended buildings installation must be triggered only by user.
 
