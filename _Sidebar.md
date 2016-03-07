@@ -57,6 +57,7 @@
  * [libyuv](https://github.com/ruslo/hunter/wiki/pkg.libyuv)
  * [log4cplus](https://github.com/ruslo/hunter/wiki/pkg.log4cplus)
  * [odb-pgsql](https://github.com/ruslo/hunter/wiki/pkg.odb-pgsql)
+ * [odb-mysql](https://github.com/ruslo/hunter/wiki/pkg.odb-mysql)
  * [spdlog](https://github.com/ruslo/hunter/wiki/pkg.spdlog)
  * [szip](https://github.com/ruslo/hunter/wiki/pkg.szip)
  * [**wxWidgets**](https://github.com/ruslo/hunter/wiki/pkg.wxwidgets)
