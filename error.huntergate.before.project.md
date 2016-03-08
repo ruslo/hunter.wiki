@@ -29,4 +29,27 @@ project(Foo)
 # Use hunter_add_package after project command
 hunter_add_package(Boo)
 ```
-* Note that if there is no `project` command in `CMakeLists.txt` then CMake will set `PROJECT_NAME` to `Project` which is same side-effect as calling `project(Project)` **before** `HunterGate`. It means there **must** be at least one `project` call in `CMakeLists.txt` (which usually quite normal requirement). Related: https://github.com/ruslo/hunter/issues/285
+* Note that if there is no `project` command in `CMakeLists.txt` then CMake will set `PROJECT_NAME` to `Project` which is same side-effect as calling `project(Project)` **before** `HunterGate`. It means there **must** be at least one `project` call in `CMakeLists.txt` (which usually quite normal requirement). Related: https://github.com/ruslo/hunter/issues/285. Quite the same will happen if `project` command is in subdirectory so next code will not work too:
+```cmake
+# CMakeLists.txt
+cmake_minimum_required(VERSION 3.0)
+include("cmake/HunterGate.cmake")
+HunterGate(URL ... SHA1 ...)
+add_subdirectory(subdir1)
+```
+
+```cmake
+# subdir1/CMakeLists.txt
+project(Foo)
+```
+
+Fix is to place `project` in top CMakeLists.txt before `add_subdirectory`:
+
+```cmake
+# CMakeLists.txt
+cmake_minimum_required(VERSION 3.0)
+include("cmake/HunterGate.cmake")
+HunterGate(URL ... SHA1 ...)
+project(Foo) # <--------------- before add_subdirectory
+add_subdirectory(subdir1)
+```
