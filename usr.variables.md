@@ -48,6 +48,10 @@ endif()
 * Set this variable to `ON` to run auto-install procedure if it's disabled by `HUNTER_DISABLE_AUTOINSTALL` environment variable
 * See `HUNTER_DISABLE_AUTOINSTALL`
 
+### HUNTER_DISABLE_BUILDS
+* Set this variable to `YES` to disable building packages from sources. This may be useful in case you want to check that package can be loaded fully from local/server cache
+* Default: `NO`
+
 # Environment variables
 
 ### HUNTER_ROOT
