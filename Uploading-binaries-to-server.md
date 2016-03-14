@@ -22,5 +22,34 @@ Uploading from CI servers like Travis or AppVeyor require to store password as a
 Travis CI
 =========
 
+Excerpts from documentation ([1](https://docs.travis-ci.com/user/encryption-keys/) and [2](https://docs.travis-ci.com/user/environment-variables/#Encrypted-Variables)) for OSX  (see also [this repo](https://github.com/forexample/github-binary-release)):
+
+```bash
+> git clone https://github.com/ingenue/hunter # your repository here
+    # note that this is repository where password **will be used** in .travis.yml
+> cd hunter-cache
+> gem install travis
+> travis encrypt GITHUB_USER_PASSWORD=very-secured-password
+...
+Please add the following to your .travis file:
+
+secure: "..."
+```
+
+If you have problems with installing `travis` try to install [ruby from brew](http://stackoverflow.com/questions/31972968/cant-install-gems-on-os-x-el-capitan):
+```bash
+> brew install ruby
+```
+
+Now you can add secure variable to `.travis.yml` matrix:
+```
+env:
+  global:
+    - secure: "uTvW...TAE="
+  matrix:
+    - PROJECT_DIR=... TOOLCHAIN=...
+    - PROJECT_DIR=... TOOLCHAIN=...
+```
+
 
 
