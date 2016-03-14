@@ -51,5 +51,22 @@ env:
     - PROJECT_DIR=... TOOLCHAIN=...
 ```
 
+AppVeyor
+========
+
+Use [this form](https://ci.appveyor.com/tools/encrypt) to encrypt your password. I.e. put `very-secured-password` to this form, run `Encrypt` and copy/paste results into your `appveyor.yml`:
+
+```
+environment:
+  global:
+    GITHUB_USER_PASSWORD:
+      secure: 2Sd...g==
+  matrix:
+    - TOOLCHAIN=...
+      PROJECT_DIR=...
+
+    - TOOLCHAIN=...
+      PROJECT_DIR=...
+```
 
 
