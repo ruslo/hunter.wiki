@@ -27,7 +27,7 @@ Excerpts from documentation ([1](https://docs.travis-ci.com/user/encryption-keys
 ```bash
 > git clone https://github.com/ingenue/hunter # your repository here
     # note that this is repository where password **will be used** in .travis.yml
-> cd hunter-cache
+> cd hunter
 > gem install travis
 > travis encrypt GITHUB_USER_PASSWORD=very-secured-password
 ...
