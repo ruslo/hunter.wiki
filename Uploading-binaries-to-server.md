@@ -54,7 +54,7 @@ env:
 AppVeyor
 ========
 
-Use [this form](https://ci.appveyor.com/tools/encrypt) to encrypt your password. I.e. put `very-secured-password` to this form, run `Encrypt` and copy/paste results into your `appveyor.yml`:
+Use [this form](https://ci.appveyor.com/tools/encrypt) to encrypt your password. I.e. put `very-secured-password` to this form, run `Encrypt` and copy/paste results into your `appveyor.yml` (note that you should be logged in as an **owner** of repository):
 
 ```
 environment:
