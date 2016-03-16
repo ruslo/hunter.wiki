@@ -52,6 +52,29 @@ endif()
 * Set this variable to `YES` to disable building packages from sources. This may be useful in case you want to check that package can be loaded fully from local/server cache
 * Default: `NO`
 
+### HUNTER_CACHE_SERVERS
+* Variable contains list of servers with cache binaries
+* For now only GitHub supported (see [overview](https://github.com/ruslo/hunter/wiki/Uploading-binaries-to-server))
+* Variable should be modified before `HunterGate` command:
+```cmake
+list(APPEND HUNTER_CACHE_SERVERS "https://github.com/ingenue/hunter-cache")
+HunterGate(URL ... SHA1 ...)
+```
+* Default: https://github.com/ingenue/hunter-cache
+
+### HUNTER_USE_CACHE_SERVERS
+* Policy to control downloading cache from server. Possible values:
+ * **NO** - never download cache from server, use local cache or build from sources
+ * **ONLY** - never build from sources, use server/local cache
+ * **YES** - try to download from server, build from sources if not found
+
+                     | NO  | ONLY | YES |
+---------------------|-----|------|------
+Build from sources   | yes | no   | yes |
+Download from server | no  | yes  | yes |
+
+* Default is empty string. Effectively equivalent to **YES**.
+
 # Environment variables
 
 ### HUNTER_ROOT
