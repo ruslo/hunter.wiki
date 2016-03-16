@@ -1,5 +1,5 @@
 Overview
---------
+========
 
 It is possible to upload Hunter binary cache to the server. This job can be done using Python script `maintenance/upload-cache-to-github.py` (which may be called by `jenkins.py --upload`). Note that downloading from server done by `file(DOWNLOAD ...)` CMake commands, so client is still CMake-only based.
 
@@ -15,12 +15,12 @@ HunterGate(URL ... SHA1 ...)
 If you want to check that there is no 3rd party builds triggered by cmake and all packages downloaded from server you can use [HUNTER_DISABLE_BUILDS](https://github.com/ruslo/hunter/wiki/usr.variables#hunter_disable_builds) variable.
 
 CI -> GitHub
-------------
+============
 
 Uploading from CI servers like Travis or AppVeyor require to store password as an environment variable `GITHUB_USER_PASSWORD` (note that you can create separate "bot" account to manage all this stuff).
 
 Travis CI
-=========
+---------
 
 Excerpts from documentation ([1](https://docs.travis-ci.com/user/encryption-keys/) and [2](https://docs.travis-ci.com/user/environment-variables/#Encrypted-Variables)) for OSX  (see also [this repo](https://github.com/forexample/github-binary-release)):
 
@@ -55,7 +55,7 @@ env:
 * [.travis.yml example](https://github.com/ingenue/hunter/blob/4f3b76832d2404c90af98c2557ec06ec7da9eb06/.travis.yml)
 
 AppVeyor
-========
+--------
 
 Use [this form](https://ci.appveyor.com/tools/encrypt) to encrypt your password. I.e. put `very-secured-password` to this form, run `Encrypt` and copy/paste results into your `appveyor.yml` (note that you should be logged in as an **owner** of repository):
 
