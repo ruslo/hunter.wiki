@@ -52,6 +52,8 @@ env:
     - PROJECT_DIR=... TOOLCHAIN=...
 ```
 
+* [.travis.yml example](https://github.com/ingenue/hunter/blob/4f3b76832d2404c90af98c2557ec06ec7da9eb06/.travis.yml)
+
 AppVeyor
 ========
 
@@ -69,5 +71,7 @@ environment:
     - TOOLCHAIN=...
       PROJECT_DIR=...
 ```
+
+* [appveyor.yml example](https://github.com/ingenue/hunter/blob/4f3b76832d2404c90af98c2557ec06ec7da9eb06/appveyor.yml)
 
 
