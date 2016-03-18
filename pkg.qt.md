@@ -74,7 +74,7 @@ find_package(Qt5WebChannel REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(qttools)
+hunter_add_package(Qt COMPONENTS qttools)
 find_package(Qt5Designer REQUIRED)
 find_package(Qt5Help REQUIRED)
 find_package(Qt5LinguistTools REQUIRED)
@@ -83,18 +83,18 @@ find_package(Qt5UiTools REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(qtscript)
+hunter_add_package(Qt COMPONENTS qtscript)
 find_package(Qt5Script REQUIRED)
 find_package(Qt5ScriptTools REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(qtquick1)
+hunter_add_package(Qt COMPONENTS qtquick1)
 find_package(Qt5Declarative REQUIRED)
 ```
 
 ```cmake
-hunter_add_package(qtimageformats)
+hunter_add_package(Qt COMPONENTS qtimageformats)
 find_package(Qt5Gui) # load plugins
 # targets available:
 #  * Qt5::QDDSPlugin
@@ -105,6 +105,11 @@ find_package(Qt5Gui) # load plugins
 #  * Qt5::QTiffPlugin
 #  * Qt5::QWbmpPlugin
 #  * Qt5::QWebpPlugin
+```
+
+```cmake
+hunter_add_package(Qt COMPONENTS qtquickcontrols)
+# no *.cmake modules installed
 ```
 
 #### Pitfalls
