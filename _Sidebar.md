@@ -22,6 +22,7 @@
  * [**GMock**](https://github.com/ruslo/hunter/wiki/pkg.gtest)
  * [Igloo](https://github.com/ruslo/hunter/wiki/pkg.igloo)
  * [IntSizeof](https://github.com/ruslo/hunter/wiki/pkg.intsizeof)
+ * [Jpeg](https://github.com/ruslo/hunter/wiki/pkg.jpeg)
  * [JsonSpirit](https://github.com/ruslo/hunter/wiki/pkg.jsonspirit)
  * [**LLVM (Clang)**](https://github.com/ruslo/hunter/wiki/pkg.llvm.clang)
  * [Leathers](https://github.com/ruslo/hunter/wiki/pkg.leathers)
