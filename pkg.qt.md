@@ -151,6 +151,11 @@ if you see this error try to remove usage of target `Qt5::QtQuick2Plugin` and va
 
 * Static QML plugins loading issue and workaround: https://bugreports.qt.io/browse/QTBUG-35754
 * iOS with `armv7s` architecture is broken: https://bugreports.qt.io/browse/QTBUG-48805
+* **Errors when compiling on Linux Debian** without manually installing some Qt dependencies first. See [Qt Issue 2](https://github.com/hunter-packages/Qt/issues/2). The Problem can be fixed by installing the necessary libraries before calling cmake with the command:
+```shell
+$ sudo apt-get install libfontconfig1-dev libfreetype6-dev libx11-dev libxext-dev libxfixes-dev libxi-dev libxrender-dev libxcb1-dev libx11-xcb-dev libxcb-glx0-dev
+```
+
 
 #### Applied workaround for next bugs
 
