@@ -150,6 +150,7 @@ module "QtQuick" plugin "qtquick2plugin" not found
 if you see this error try to remove usage of target `Qt5::QtQuick2Plugin` and variable `Qt5Qml_PLUGINS`.
 
 * Static QML plugins loading issue and workaround: https://bugreports.qt.io/browse/QTBUG-35754
+* iOS with `armv7s` architecture is broken: https://bugreports.qt.io/browse/QTBUG-48805
 
 #### Applied workaround for next bugs
 
