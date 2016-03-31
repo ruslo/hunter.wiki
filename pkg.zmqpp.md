@@ -1,2 +1,10 @@
+* [Official](http://zeromq.github.io/zmqpp/)
+* [Example](https://github.com/ruslo/hunter/blob/develop/examples/ZMQPP/CMakeLists.txt)
 * Available since [v0.14.7](https://github.com/ruslo/hunter/releases/tag/v0.14.7)
 * Added by [Antal Tátrai](https://github.com/tatraian) ([pr-343](https://github.com/ruslo/hunter/pull/343))
+
+### Note
+This library requires C++11.
+
+### Bugs
+* Currently can be used only on Linux
