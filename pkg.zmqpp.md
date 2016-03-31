@@ -3,6 +3,15 @@
 * Available since [v0.14.7](https://github.com/ruslo/hunter/releases/tag/v0.14.7)
 * Added by [Antal Tátrai](https://github.com/tatraian) ([pr-343](https://github.com/ruslo/hunter/pull/343))
 
+```cmake
+# This will failed if C++11 is not enabled or not supported.
+hunter_add_package(ZMQPP)
+
+find_package(ZMQPP CONFIG REQUIRED)
+
+target_link_libraries(... ZMQPP::zmqpp)
+```
+
 ### Note
 This library requires C++11.
 
