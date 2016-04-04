@@ -123,3 +123,6 @@ Environment notes
  * [iOS 8.1 SDK is default for Xcode 6.1](https://github.com/ruslo/polly/wiki/Toolchain-list#ios)
  * [Xcode 6.1 direct download link](http://adcdownload.apple.com/Developer_Tools/xcode_6.1/56841_xcode_6.1.dmg)
 
+* Docker can be used for reproducing Travis CI Linux environment:
+ * Install Docker on Ubuntu: https://docs.docker.com/engine/installation/linux/ubuntulinux/
+ * Pull image and run container by `docker run --workdir /home/travis -it quay.io/ruslo/hunter-travis bash` (see [details](https://github.com/hunter-packages/travis-linux-docker))
