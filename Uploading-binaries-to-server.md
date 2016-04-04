@@ -125,4 +125,7 @@ Environment notes
 
 * Docker can be used for reproducing Travis CI Linux environment:
  * Install Docker on Ubuntu: https://docs.docker.com/engine/installation/linux/ubuntulinux/
- * Pull image and run container by `docker run --workdir /home/travis -it quay.io/ruslo/hunter-travis bash` (see [details](https://github.com/hunter-packages/travis-linux-docker))
+ * Pull image and run container by (see [details](https://github.com/hunter-packages/travis-linux-docker)):
+```shell
+docker run --workdir /home/travis -it quay.io/ruslo/hunter-travis bash
+```
