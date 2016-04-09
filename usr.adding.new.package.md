@@ -201,7 +201,7 @@ hunter_pick_scheme(DEFAULT url_sha1_cmake)
 hunter_download(PACKAGE_NAME Foo)
 ```
 
-Options set by `hunter_cmake_args` have lower precedence than options set by `hunter_config(... CMAKE_ARGS ...)`
+Options set by `hunter_cmake_args` have lower precedence than options set by `hunter_config(... CMAKE_ARGS ...)` (see [order](https://github.com/ruslo/hunter/wiki/example.custom.config.id#order))
 
 #### Build types
 
