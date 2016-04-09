@@ -201,6 +201,8 @@ hunter_pick_scheme(DEFAULT url_sha1_cmake)
 hunter_download(PACKAGE_NAME Foo)
 ```
 
+Options set by `hunter_cmake_args` have lower precedence than options set by `hunter_config(... CMAKE_ARGS ...)`
+
 #### Build types
 
 Default build type(s) can be set by `hunter_configuration_types`:
