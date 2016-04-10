@@ -127,5 +127,9 @@ Environment notes
  * Install Docker on Ubuntu: https://docs.docker.com/engine/installation/linux/ubuntulinux/
  * Pull image and run container by (see [details](https://github.com/hunter-packages/travis-linux-docker)):
 ```shell
-docker run --workdir /home/travis -it quay.io/ruslo/hunter-travis bash
+> docker pull quay.io/ruslo/hunter-travis # pull/update image
+> docker run -it quay.io/ruslo/hunter-travis bash
+travis@...:~$ (cd polly && git pull) # fetch last changes, note that branch "develop" is used!
+travis@...:~$ (cd hunter && git pull) # - // -
+travis@...:~$  cd hunter && TOOLCHAIN=gcc-4-8 PROJECT_DIR=examples/GTest ./jenkins.py --verbose --clear-except
 ```
