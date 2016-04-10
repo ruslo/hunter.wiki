@@ -133,3 +133,9 @@ travis@...:~$ (cd polly && git pull) # fetch last changes, note that branch "dev
 travis@...:~$ (cd hunter && git pull) # - // -
 travis@...:~$  cd hunter && TOOLCHAIN=gcc-4-8 PROJECT_DIR=examples/GTest ./jenkins.py --verbose --clear-except
 ```
+Starting GUI:
+```shell
+> xhost +
+> docker run -it -e DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix quay.io/ruslo/hunter-travis bash
+travis@...:~$ firefox
+```
