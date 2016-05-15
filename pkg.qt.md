@@ -155,7 +155,7 @@ if you see this error try to remove usage of target `Qt5::QtQuick2Plugin` and va
 ```shell
 > sudo apt-get install libfontconfig1-dev libfreetype6-dev libx11-dev libxext-dev libxfixes-dev libxi-dev libxrender-dev libxcb1-dev libx11-xcb-dev libxcb-glx0-dev
 ```
-* Requirements for Ubuntu for Hunter v0.14.14+:
+* Requirements for Ubuntu for Hunter v0.14.14+ (need `GL`,`EGL`: `/usr/include/GL/gl.h`, `usr/include/EGL/egl.h`):
 ```shell
 > sudo apt-get install libegl1-mesa-dev libgl1-mesa-dev libegl1-mesa-drivers
 ```
