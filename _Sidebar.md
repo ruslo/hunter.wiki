@@ -64,6 +64,7 @@
  * [spdlog](https://github.com/ruslo/hunter/wiki/pkg.spdlog)
  * [szip](https://github.com/ruslo/hunter/wiki/pkg.szip)
  * [websocketpp](https://github.com/ruslo/hunter/wiki/pkg.websocketpp)
+ * [msgpack](https://github.com/ruslo/hunter/wiki/pkg.msgpack)
  * [**wxWidgets**](https://github.com/ruslo/hunter/wiki/pkg.wxwidgets)
 
 Don't see packages you need? Feel free to leave a package [request](https://github.com/ruslo/hunter/issues?q=is%3Aopen+is%3Aissue+label%3A%22new+package%22).
