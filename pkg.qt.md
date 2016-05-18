@@ -159,6 +159,7 @@ if you see this error try to remove usage of target `Qt5::QtQuick2Plugin` and va
 ```shell
 > sudo apt-get install libegl1-mesa-dev libgl1-mesa-dev libegl1-mesa-drivers
 ```
+* Extra libraries for Android tools on Ubuntu needed (see [this answer](http://superuser.com/a/360398/252568))
 
 
 #### Applied workaround for next bugs
