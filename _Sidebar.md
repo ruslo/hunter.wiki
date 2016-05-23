@@ -52,6 +52,7 @@
  * [cereal](https://github.com/ruslo/hunter/wiki/pkg.cereal)
  * [cvmatio](https://github.com/ruslo/hunter/wiki/pkg.cvmatio)
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
+ * [fmt](https://github.com/ruslo/hunter/wiki/pkg.fmt)
  * [freetype](https://github.com/ruslo/hunter/wiki/pkg.freetype)
  * [glog](https://github.com/ruslo/hunter/wiki/pkg.glog)
  * [half](https://github.com/ruslo/hunter/wiki/pkg.half)
