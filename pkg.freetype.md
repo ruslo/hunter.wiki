@@ -6,5 +6,5 @@
 ```cmake
 hunter_add_package(freetype)
 find_package(freetype CONFIG REQUIRED)
-target_link_libraries(... freetype)
+target_link_libraries(... freetype::freetype)
 ```
