@@ -123,6 +123,11 @@ Environment notes
  * [iOS 8.1 SDK is default for Xcode 6.1](https://github.com/ruslo/polly/wiki/Toolchain-list#ios)
  * [Xcode 6.1 direct download link](http://adcdownload.apple.com/Developer_Tools/xcode_6.1/56841_xcode_6.1.dmg)
 
+* Xcode 7.3.1 used for `osx_image: xcode7.3` on Travis CI:
+ * [Xcode 7.3.1 image](https://docs.travis-ci.com/user/osx-ci-environment/#Xcode-7.3)
+ * [iOS 9.3 SDK is default for Xcode 7.3](https://github.com/ruslo/polly/wiki/Toolchain-list#ios)
+ * [Xcode 7.3.1 direct download link](http://adcdownload.apple.com/Developer_Tools/Xcode_7.3.1/Xcode_7.3.1.dmg)
+
 * Docker can be used for reproducing Travis CI Linux environment:
  * Install Docker on Ubuntu: https://docs.docker.com/engine/installation/linux/ubuntulinux/
  * Pull image and run container by (see [details](https://github.com/hunter-packages/travis-linux-docker)):
