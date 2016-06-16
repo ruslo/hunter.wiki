@@ -33,6 +33,7 @@
  * [**OpenCV**](https://github.com/ruslo/hunter/wiki/pkg.opencv)
  * [**OpenSSL**](https://github.com/ruslo/hunter/wiki/pkg.openssl)
  * [PNG](https://github.com/ruslo/hunter/wiki/pkg.png)
+ * [Poco C++](https://github.com/ruslo/hunter/wiki/pkg.pococpp)
  * [PostgreSQL](https://github.com/ruslo/hunter/wiki/pkg.postgresql)
  * [Protobuf](https://github.com/ruslo/hunter/wiki/pkg.protobuf)
  * [**Qt**](https://github.com/ruslo/hunter/wiki/pkg.qt)
