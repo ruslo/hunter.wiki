@@ -60,6 +60,7 @@
  * [half](https://github.com/ruslo/hunter/wiki/pkg.half)
  * [hdf5](https://github.com/ruslo/hunter/wiki/pkg.hdf5)
  * [ios_sim](https://github.com/ruslo/hunter/wiki/pkg.ios_sim)
+ * [irrXML](https://github.com/ruslo/hunter/wiki/pkg.irrXML)
  * [libyuv](https://github.com/ruslo/hunter/wiki/pkg.libyuv)
  * [log4cplus](https://github.com/ruslo/hunter/wiki/pkg.log4cplus)
  * [odb-pgsql](https://github.com/ruslo/hunter/wiki/pkg.odb-pgsql)
