@@ -51,6 +51,7 @@
  * [sparsehash](https://github.com/ruslo/hunter/wiki/pkg.sparsehash)
  * [ccv](https://github.com/ruslo/hunter/wiki/pkg.ccv)
  * [cereal](https://github.com/ruslo/hunter/wiki/pkg.cereal)
+ * [convertutf](https://github.com/ruslo/hunter/wiki/pkg.convertutf)
  * [cvmatio](https://github.com/ruslo/hunter/wiki/pkg.cvmatio)
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
  * [fmt](https://github.com/ruslo/hunter/wiki/pkg.fmt)
