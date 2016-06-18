@@ -65,6 +65,7 @@
  * [odb-pgsql](https://github.com/ruslo/hunter/wiki/pkg.odb-pgsql)
  * [odb-mysql](https://github.com/ruslo/hunter/wiki/pkg.odb-mysql)
  * [poly2tri](https://github.com/ruslo/hunter/wiki/pkg.poly2tri)
+ * [polyclipping](https://github.com/ruslo/hunter/wiki/pkg.polyclipping)
  * [spdlog](https://github.com/ruslo/hunter/wiki/pkg.spdlog)
  * [szip](https://github.com/ruslo/hunter/wiki/pkg.szip)
  * [websocketpp](https://github.com/ruslo/hunter/wiki/pkg.websocketpp)
