@@ -1,8 +1,7 @@
 libsodium
 ==========
 
-* Official Repository: [jedisct1/libsodium](https://github.com/jedisct1/libsodium)
-* Hunterized Repository: None
+* [Official Repository](https://github.com/jedisct1/libsodium)
 
 Example
 -------
