@@ -63,6 +63,7 @@
  * [irrXML](https://github.com/ruslo/hunter/wiki/pkg.irrXML)
  * [libyuv](https://github.com/ruslo/hunter/wiki/pkg.libyuv)
  * [log4cplus](https://github.com/ruslo/hunter/wiki/pkg.log4cplus)
+ * [minizip](https://github.com/ruslo/hunter/wiki/pkg.minizip)
  * [odb-pgsql](https://github.com/ruslo/hunter/wiki/pkg.odb-pgsql)
  * [odb-mysql](https://github.com/ruslo/hunter/wiki/pkg.odb-mysql)
  * [openddlparser](https://github.com/ruslo/hunter/wiki/pkg.openddlparser)
