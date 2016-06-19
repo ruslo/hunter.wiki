@@ -65,6 +65,7 @@
  * [log4cplus](https://github.com/ruslo/hunter/wiki/pkg.log4cplus)
  * [odb-pgsql](https://github.com/ruslo/hunter/wiki/pkg.odb-pgsql)
  * [odb-mysql](https://github.com/ruslo/hunter/wiki/pkg.odb-mysql)
+ * [openddlparser](https://github.com/ruslo/hunter/wiki/pkg.openddlparser)
  * [poly2tri](https://github.com/ruslo/hunter/wiki/pkg.poly2tri)
  * [polyclipping](https://github.com/ruslo/hunter/wiki/pkg.polyclipping)
  * [spdlog](https://github.com/ruslo/hunter/wiki/pkg.spdlog)
