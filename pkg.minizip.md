@@ -1,5 +1,6 @@
 * [Official](http://www.winimage.com/zLibDll/minizip.html)
 * [Hunterized](https://github.com/hunter-packages/minizip)
+* [Example](https://github.com/ruslo/hunter/blob/master/examples/minizip/foo.cpp)
 
 ```cmake
 hunter_add_package(minizip)
