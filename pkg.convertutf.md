@@ -1,4 +1,5 @@
 * [Hunterized](https://github.com/hunter-packages/convertutf)
+* [Example](https://github.com/ruslo/hunter/blob/master/examples/convertutf/foo.cpp)
 
 ```cmake
 hunter_add_package(convertutf)
