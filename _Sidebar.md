@@ -4,6 +4,7 @@
  * [Android-Modules](https://github.com/ruslo/hunter/wiki/pkg.android.modules)
  * [Android-SDK](https://github.com/ruslo/hunter/wiki/pkg.android.sdk)
  * [ArrayFire](https://github.com/ruslo/hunter/wiki/pkg.arrayfire)
+ * [Assimp](https://github.com/ruslo/hunter/wiki/pkg.assimp)
  * [Async++](https://github.com/ruslo/hunter/wiki/pkg.async)
  * [Avahi](https://github.com/ruslo/hunter/wiki/pkg.avahi)
  * [BZip2](https://github.com/ruslo/hunter/wiki/pkg.bzip2)
