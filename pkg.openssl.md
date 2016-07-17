@@ -9,6 +9,15 @@
 hunter_add_package(OpenSSL)
 find_package(OpenSSL REQUIRED)
 
+target_link_libraries(foo OpenSSL::SSL OpenSSL::Crypto)
+```
+
+For backward compatibility:
+
+```cmake
+hunter_add_package(OpenSSL)
+find_package(OpenSSL REQUIRED)
+
 include_directories("${OPENSSL_INCLUDE_DIR}")
 target_link_libraries(... ${OPENSSL_LIBRARIES})
 ```
