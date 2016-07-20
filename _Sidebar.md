@@ -54,6 +54,7 @@
  * [cereal](https://github.com/ruslo/hunter/wiki/pkg.cereal)
  * [convertutf](https://github.com/ruslo/hunter/wiki/pkg.convertutf)
  * [cvmatio](https://github.com/ruslo/hunter/wiki/pkg.cvmatio)
+ * [dest](https://github.com/ruslo/hunter/wiki/pkg.dest)
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
  * [flatbuffers](https://github.com/ruslo/hunter/wiki/pkg.flatbuffers)
  * [fmt](https://github.com/ruslo/hunter/wiki/pkg.fmt)
