@@ -69,6 +69,7 @@
  * [minizip](https://github.com/ruslo/hunter/wiki/pkg.minizip)
  * [odb-pgsql](https://github.com/ruslo/hunter/wiki/pkg.odb-pgsql)
  * [odb-mysql](https://github.com/ruslo/hunter/wiki/pkg.odb-mysql)
+ * [ogles_gpgpu](https://github.com/ruslo/hunter/wiki/pkg.ogles_gpgpu)
  * [openddlparser](https://github.com/ruslo/hunter/wiki/pkg.openddlparser)
  * [poly2tri](https://github.com/ruslo/hunter/wiki/pkg.poly2tri)
  * [polyclipping](https://github.com/ruslo/hunter/wiki/pkg.polyclipping)
