@@ -75,6 +75,7 @@
  * [spdlog](https://github.com/ruslo/hunter/wiki/pkg.spdlog)
  * [szip](https://github.com/ruslo/hunter/wiki/pkg.szip)
  * [thread-pool-cpp](https://github.com/ruslo/hunter/wiki/pkg.thread-pool-cpp)
+ * [tinydir](https://github.com/ruslo/hunter/wiki/pkg.tinydir)
  * [websocketpp](https://github.com/ruslo/hunter/wiki/pkg.websocketpp)
  * [msgpack](https://github.com/ruslo/hunter/wiki/pkg.msgpack)
  * [**wxWidgets**](https://github.com/ruslo/hunter/wiki/pkg.wxwidgets)
