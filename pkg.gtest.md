@@ -3,7 +3,7 @@
 * [Official](https://code.google.com/p/googletest/)
 * [Hunterized](https://github.com/hunter-packages/googletest) ([old repo](https://github.com/hunter-packages/gtest))
 * [Dev branch](https://github.com/ruslo/hunter/tree/gtest)
-* [Versions](https://github.com/ruslo/hunter/blob/gtest/cmake/projects/GTest/hunter.cmake)
+* [Versions](https://github.com/ruslo/hunter/blob/master/cmake/projects/GTest/hunter.cmake)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/GTest/CMakeLists.txt)
 * Added by [Knitschi](https://github.com/Knitschi) ([pr-306](https://github.com/ruslo/hunter/pull/306))
 
