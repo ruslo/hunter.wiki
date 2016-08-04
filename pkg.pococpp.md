@@ -17,3 +17,5 @@ Components are as follows:
 - Util (Poco::Util)
 - XML (Poco::XML)
 - Zip (Poco::Zip)
+
+**Note**: Components can be enabled or disabled by using [cmake_args](https://github.com/ruslo/hunter/blob/master/cmake/projects/PocoCpp/hunter.cmake). The map between cmake args and Poco components can be found [here](https://github.com/pocoproject/poco/blob/develop/CMakeLists.txt).
