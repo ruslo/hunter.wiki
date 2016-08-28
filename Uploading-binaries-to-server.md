@@ -114,33 +114,3 @@ environment:
 ```
 
 * [appveyor.yml example](https://github.com/ingenue/hunter/blob/4f3b76832d2404c90af98c2557ec06ec7da9eb06/appveyor.yml)
-
-Environment notes
------------------
-
-* Xcode 6.1 used by default on Travis CI:
- * [The OS X Build Environment](https://docs.travis-ci.com/user/osx-ci-environment/#Xcode)
- * [iOS 8.1 SDK is default for Xcode 6.1](https://github.com/ruslo/polly/wiki/Toolchain-list#ios)
- * [Xcode 6.1 direct download link](http://adcdownload.apple.com/Developer_Tools/xcode_6.1/56841_xcode_6.1.dmg)
-
-* Xcode 7.3.1 used for `osx_image: xcode7.3` on Travis CI:
- * [Xcode 7.3.1 image](https://docs.travis-ci.com/user/osx-ci-environment/#Xcode-7.3)
- * [iOS 9.3 SDK is default for Xcode 7.3](https://github.com/ruslo/polly/wiki/Toolchain-list#ios)
- * [Xcode 7.3.1 direct download link](http://adcdownload.apple.com/Developer_Tools/Xcode_7.3.1/Xcode_7.3.1.dmg)
-
-* Docker can be used for reproducing Travis CI Linux environment:
- * Install Docker on Ubuntu: https://docs.docker.com/engine/installation/linux/ubuntulinux/
- * Pull image and run container by (see [details](https://github.com/hunter-packages/travis-linux-docker)):
-```shell
-> docker pull quay.io/ruslo/hunter-travis # pull/update image
-> docker run -it quay.io/ruslo/hunter-travis bash
-travis@...:~$ (cd polly && git pull) # fetch last changes, note that branch "develop" is used!
-travis@...:~$ (cd hunter && git pull) # - // -
-travis@...:~$  cd hunter && TOOLCHAIN=gcc-4-8 PROJECT_DIR=examples/GTest ./jenkins.py --verbose --clear-except
-```
-Starting GUI:
-```shell
-> xhost +
-> docker run -it -e DISPLAY -v /tmp/.X11-unix:/tmp/.X11-unix quay.io/ruslo/hunter-travis bash
-travis@...:~$ firefox
-```
