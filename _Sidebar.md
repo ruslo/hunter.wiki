@@ -60,6 +60,7 @@
  * [flatbuffers](https://github.com/ruslo/hunter/wiki/pkg.flatbuffers)
  * [fmt](https://github.com/ruslo/hunter/wiki/pkg.fmt)
  * [freetype](https://github.com/ruslo/hunter/wiki/pkg.freetype)
+ * [glm](https://github.com/ruslo/hunter/wiki/pkg.glm)
  * [glog](https://github.com/ruslo/hunter/wiki/pkg.glog)
  * [half](https://github.com/ruslo/hunter/wiki/pkg.half)
  * [hdf5](https://github.com/ruslo/hunter/wiki/pkg.hdf5)
