@@ -57,6 +57,7 @@
  * [cvmatio](https://github.com/ruslo/hunter/wiki/pkg.cvmatio)
  * [dest](https://github.com/ruslo/hunter/wiki/pkg.dest)
  * [dlib](https://github.com/ruslo/hunter/wiki/pkg.dlib)
+ * [eos](https://github.com/ruslo/hunter/wiki/pkg.eos)
  * [flatbuffers](https://github.com/ruslo/hunter/wiki/pkg.flatbuffers)
  * [fmt](https://github.com/ruslo/hunter/wiki/pkg.fmt)
  * [freetype](https://github.com/ruslo/hunter/wiki/pkg.freetype)
