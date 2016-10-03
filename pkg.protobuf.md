@@ -7,7 +7,7 @@
 ```cmake
 hunter_add_package(Protobuf)
 find_package(Protobuf CONFIG REQUIRED)
-target_link_libraries(... Protobuf::libprotobuf)
+target_link_libraries(... protobuf::libprotobuf)
 ```
 
 ### Mixing toolchains
