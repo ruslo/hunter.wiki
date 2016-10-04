@@ -30,6 +30,7 @@
  * [Libssh2](https://github.com/ruslo/hunter/wiki/pkg.libssh2)
  * [Lua](https://github.com/ruslo/hunter/wiki/pkg.lua)
  * [MySQL-client](https://github.com/ruslo/hunter/wiki/pkg.mysql.client)
+ * [OpenBLAS](https://github.com/ruslo/hunter/wiki/pkg.openblas)
  * [nlohmann::json](https://github.com/ruslo/hunter/wiki/pkg.nlohmann-json)
  * [**OpenCV**](https://github.com/ruslo/hunter/wiki/pkg.opencv)
  * [**OpenSSL**](https://github.com/ruslo/hunter/wiki/pkg.openssl)
