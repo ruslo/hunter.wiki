@@ -51,6 +51,7 @@
  * [**ZLIB**](https://github.com/ruslo/hunter/wiki/pkg.zlib)
  * [rabbitmq-c](https://github.com/ruslo/hunter/wiki/pkg.rabbitmq.c)
  * [sparsehash](https://github.com/ruslo/hunter/wiki/pkg.sparsehash)
+ * [caffe](https://github.com/ruslo/hunter/wiki/pkg.caffe)
  * [ccv](https://github.com/ruslo/hunter/wiki/pkg.ccv)
  * [cereal](https://github.com/ruslo/hunter/wiki/pkg.cereal)
  * [convertutf](https://github.com/ruslo/hunter/wiki/pkg.convertutf)
