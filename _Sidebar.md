@@ -9,6 +9,7 @@
  * [Avahi](https://github.com/ruslo/hunter/wiki/pkg.avahi)
  * [BZip2](https://github.com/ruslo/hunter/wiki/pkg.bzip2)
  * [**Boost**](https://github.com/ruslo/hunter/wiki/pkg.boost)
+ * [**CURL**](https://github.com/ruslo/hunter/wiki/pkg.curl)
  * [Boost.compute](https://github.com/ruslo/hunter/wiki/pkg.boost.compute)
  * [Boost.process](https://github.com/ruslo/hunter/wiki/pkg.boost.process)
  * [CLAPACK](https://github.com/ruslo/hunter/wiki/pkg.clapack)
