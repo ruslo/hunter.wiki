@@ -6,6 +6,7 @@
  * [ArrayFire](https://github.com/ruslo/hunter/wiki/pkg.arrayfire)
  * [Assimp](https://github.com/ruslo/hunter/wiki/pkg.assimp)
  * [Async++](https://github.com/ruslo/hunter/wiki/pkg.async)
+ * [Autobahn-cpp](https://github.com/ruslo/hunter/wiki/pkg.autobahn-cpp)
  * [Avahi](https://github.com/ruslo/hunter/wiki/pkg.avahi)
  * [BZip2](https://github.com/ruslo/hunter/wiki/pkg.bzip2)
  * [**Boost**](https://github.com/ruslo/hunter/wiki/pkg.boost)
