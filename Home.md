@@ -20,4 +20,3 @@ Cross-platform package manager for C++ (based on CMake ExternalProject).
 * [Scheme variables](https://github.com/ruslo/hunter/wiki/dev.scheme_variables)
 * [Hunter modules](https://github.com/ruslo/hunter/wiki/dev.modules)
 * [Layout installed](https://github.com/ruslo/hunter/wiki/dev.layout.installed)
-* [Layout sources](https://github.com/ruslo/hunter/wiki/dev.layout.sources)
