@@ -44,6 +44,7 @@
  * [Qt-Android-CMake](https://github.com/ruslo/hunter/wiki/pkg.qt.android.cmake)
  * [QtQmlManager](https://github.com/ruslo/hunter/wiki/pkg.qt.qml.manager)
  * [RapidJSON](https://github.com/ruslo/hunter/wiki/pkg.rapidjson)
+ * [RapidXML](https://github.com/ruslo/hunter/wiki/pkg.rapidxml)
  * [Sugar](https://github.com/ruslo/hunter/wiki/pkg.sugar)
  * [TIFF](https://github.com/ruslo/hunter/wiki/pkg.tiff)
  * [Washer](https://github.com/ruslo/hunter/wiki/pkg.washer)
