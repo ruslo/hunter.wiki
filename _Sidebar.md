@@ -90,5 +90,6 @@
  * [msgpack](https://github.com/ruslo/hunter/wiki/pkg.msgpack)
  * [**wxWidgets**](https://github.com/ruslo/hunter/wiki/pkg.wxwidgets)
  * [xgboost](https://github.com/ruslo/hunter/wiki/pkg.xgboost)
+ * [yaml-cpp](https://github.com/ruslo/hunter/wiki/pkg.yaml-cpp)
 
 Don't see packages you need? Feel free to leave a package [request](https://github.com/ruslo/hunter/issues?q=is%3Aopen+is%3Aissue+label%3A%22new+package%22).
