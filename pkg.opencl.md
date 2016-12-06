@@ -1,7 +1,7 @@
 * [Official](https://github.com/KhronosGroup/OpenCL-ICD-Loader)
 * [Hunterized](https://github.com/hunter-packages/OpenCL-ICD-Loader)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/OpenCL/CMakeLists.txt)
-* Available since [v0.8.10](https://github.com/ruslo/hunter/releases/tag/v0.17.3)
+* Available since [v0.17.3](https://github.com/ruslo/hunter/releases/tag/v0.17.3)
 
 ##### Usage:
 ```cmake
