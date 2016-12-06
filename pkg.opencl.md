@@ -1,0 +1,22 @@
+* [Official](https://github.com/KhronosGroup/OpenCL-ICD-Loader)
+* [Hunterized](https://github.com/hunter-packages/OpenCL-ICD-Loader)
+* [Example](https://github.com/ruslo/hunter/blob/master/examples/OpenCL/CMakeLists.txt)
+* Available since [v0.8.10](https://github.com/ruslo/hunter/releases/tag/v0.17.3)
+
+##### Usage:
+```cmake
+hunter_add_package(OpenCL)
+find_package(OpenCL CONFIG REQUIRED)
+
+target_link_libraries(... PRIVATE OpenCL::OpenCL)
+```
+
+or backwards compatible
+
+```cmake
+hunter_add_package(OpenCL)
+find_package(OpenCL REQUIRED)
+
+include_directories(${OpenCL_INCLUDE_DIRS})
+target_link_libraries(... PRIVATE ${OpenCL_LIBRARIES})
+```
