@@ -1,5 +1,5 @@
 * [Official](https://github.com/KhronosGroup/OpenCL-ICD-Loader)
-* [Hunterized](https://github.com/hunter-packages/OpenCL-ICD-Loader)
+* [Hunterized](https://github.com/hunter-packages/OpenCL-ICD-Loader/tree/hunter)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/OpenCL/CMakeLists.txt)
 * Available since [v0.17.3](https://github.com/ruslo/hunter/releases/tag/v0.17.3)
 
