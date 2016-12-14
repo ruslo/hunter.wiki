@@ -77,7 +77,7 @@ hunter_test_string_not_empty("@HUNTER_PACKAGE_SOURCE_DIR@")
 hunter_test_string_not_empty("@HUNTER_INSTALL_PREFIX@")
 
 ExternalProject_Add(
-    @HUNTER_EP_BASE@ # Name of the external project. Actually not used set for beautify logging messages
+    @HUNTER_EP_NAME@ # Name of the external project. Actually not used set for beautify logging messages
     URL
     @HUNTER_PACKAGE_URL@ # URL of the package to download
     URL_HASH
