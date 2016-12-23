@@ -2,6 +2,7 @@
 
 * [Official](https://github.com/philsquared/Catch)
 * [Hunterized](https://github.com/hunter-packages/Catch)
+* Available since [v0.9.9](https://github.com/ruslo/hunter/releases/tag/v0.17.6)
 
 ```cmake
 hunter_add_package(Catch)
