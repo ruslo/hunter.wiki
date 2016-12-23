@@ -13,6 +13,7 @@
  * [Boost.compute](https://github.com/ruslo/hunter/wiki/pkg.boost.compute)
  * [Boost.process](https://github.com/ruslo/hunter/wiki/pkg.boost.process)
  * [caffe](https://github.com/ruslo/hunter/wiki/pkg.caffe)
+ * [Catch](https://github.com/ruslo/hunter/wiki/pkg.catch)
  * [ccv](https://github.com/ruslo/hunter/wiki/pkg.ccv)
  * [cereal](https://github.com/ruslo/hunter/wiki/pkg.cereal)
  * [CLAPACK](https://github.com/ruslo/hunter/wiki/pkg.clapack)
