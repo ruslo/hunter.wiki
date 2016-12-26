@@ -10,7 +10,7 @@ Cross-platform package manager for C++ (based on CMake ExternalProject).
 * [Using license file of package](https://github.com/ruslo/hunter/wiki/Using-license-file-of-package)
 
 ### Tutorials
-* [Adding new package](https://github.com/ruslo/hunter/wiki/usr.adding.new.package)
+* [Adding new package](https://docs.hunter.sh/en/latest/creating-new/cmake.html)
 * [Adding new package (custom download scheme)]
 (https://github.com/ruslo/hunter/wiki/usr.adding.new.package.custom.scheme)
 
