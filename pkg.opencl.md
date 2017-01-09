@@ -1,3 +1,8 @@
+Platforms: Windows VS12+/MSYS, Linux  
+Version: currently OpenCL 2.1+
+
+Adds OpenCL headers and ICD (Installable Client Driver) https://github.com/KhronosGroup/OpenCL-ICD-Loader
+
 * [Official](https://github.com/KhronosGroup/OpenCL-ICD-Loader)
 * [Hunterized](https://github.com/hunter-packages/OpenCL-ICD-Loader/tree/hunter)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/OpenCL/CMakeLists.txt)
