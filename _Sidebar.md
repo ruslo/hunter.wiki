@@ -1,5 +1,5 @@
 * [HOME](https://github.com/ruslo/hunter/wiki)
-* [Packages](https://github.com/ruslo/hunter/wiki/packages)
+* Packages
  * [Android-Apk](https://github.com/ruslo/hunter/wiki/pkg.android.apk)
  * [Android-Modules](https://github.com/ruslo/hunter/wiki/pkg.android.modules)
  * [Android-SDK](https://github.com/ruslo/hunter/wiki/pkg.android.sdk)
