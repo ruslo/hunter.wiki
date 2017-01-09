@@ -1,5 +1,3 @@
-Packages
-
 # Concurrency/MutliThreading/HPC/GPGPU
  * [ArrayFire](https://github.com/ruslo/hunter/wiki/pkg.arrayfire) - general-purpose library that simplifies the process of developing software that targets parallel and massively-parallel architectures including CPUs, GPUs, and other hardware acceleration devices.
  * [Async++](https://github.com/ruslo/hunter/wiki/pkg.async) - concurrency framework for C++11
