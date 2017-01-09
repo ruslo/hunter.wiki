@@ -62,6 +62,7 @@
  * [ogles_gpgpu](https://github.com/ruslo/hunter/wiki/pkg.ogles_gpgpu)
  * [OpenBLAS](https://github.com/ruslo/hunter/wiki/pkg.openblas) 
  * [OpenCL](https://github.com/ruslo/hunter/wiki/pkg.opencl)
+ * [OpenCL-cpp](https://github.com/ruslo/hunter/wiki/pkg.opencl-cpp)
  * [**OpenCV**](https://github.com/ruslo/hunter/wiki/pkg.opencv)
  * [openddlparser](https://github.com/ruslo/hunter/wiki/pkg.openddlparser)
  * [**OpenSSL**](https://github.com/ruslo/hunter/wiki/pkg.openssl)
