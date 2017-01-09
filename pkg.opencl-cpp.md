@@ -5,7 +5,7 @@ Adds c++ wrappers for Opencl, http://github.khronos.org/OpenCL-CLHPP/
 * [Official](https://github.com/KhronosGroup/OpenCL-CLHPP)
 * [Hunterized](https://github.com/hunter-packages/OpenCL-CLHPP)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/OpenCL-cpp/CMakeLists.txt)
-* Available since [v0.17.13](https://github.com/ruslo/hunter/releases/tag/v0.17.13)
+* Available since: in acceptance process
 
 ##### Usage:
 ```cmake
