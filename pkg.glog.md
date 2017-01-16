@@ -1,5 +1,11 @@
 * [Official](https://github.com/google/glog)
+```cmake
+hunter_add_package(glog)
+find_package(glog CONFIG REQUIRED)
+target_link_libraries(... glog::glog)
+```
 
+### Until Hunter 0.17.15
 ```cmake
 hunter_add_package(glog)
 find_package(glog CONFIG REQUIRED)
