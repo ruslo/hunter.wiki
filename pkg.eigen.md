@@ -7,7 +7,7 @@ find_package(Eigen REQUIRED)
 target_link_libraries(... Eigen::eigen)
 ```
 
-### For Hunter v0.17.15
+### For Hunter >= v0.17.15
 
 ```cmake
 hunter_add_package(Eigen)
