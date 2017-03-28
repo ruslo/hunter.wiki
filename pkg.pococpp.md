@@ -1,6 +1,7 @@
 # POCO C++ Libraries
 
 * [Official Repository](https://github.com/pocoproject/poco)
+* [Hunterized Repository](https://github.com/hunter-packages/poco)
 
 ```cmake
 hunter_add_package(PocoCpp)
