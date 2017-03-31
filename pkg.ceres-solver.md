@@ -6,7 +6,7 @@ Ceres Solver is an open source C++ library for modeling and solving large, compl
 * [Official](http://ceres-solver.org/)
 * [Hunterized](https://github.com/hunter-packages/ceres-solver/tree/hunter)
 * [Example](https://github.com/ruslo/hunter/blob/master/examples/ceres-solver/CMakeLists.txt)
-* Available since [v0.17.3](https://github.com/ruslo/hunter/releases/tag/v0.17.3)
+* Available since [v0.18.30](https://github.com/ruslo/hunter/releases/tag/v0.18.30)
 
 ##### Usage:
 ```cmake
