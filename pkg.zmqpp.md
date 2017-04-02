@@ -1,5 +1,7 @@
 * [Official](http://zeromq.github.io/zmqpp/)
-* [Example](https://github.com/ruslo/hunter/blob/develop/examples/ZMQPP/CMakeLists.txt)
+* [Official GitHub](https://github.com/zeromq/zeromq4-1)
+* [Hunterized](https://github.com/hunter-packages/zeromq4-1)
+* [Example](https://github.com/ruslo/hunter/blob/master/examples/ZMQPP/CMakeLists.txt)
 * Available since [v0.14.7](https://github.com/ruslo/hunter/releases/tag/v0.14.7)
 * Added by [Antal Tátrai](https://github.com/tatraian) ([pr-343](https://github.com/ruslo/hunter/pull/343))
 
