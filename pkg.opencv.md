@@ -20,4 +20,4 @@ hunter_config(OpenCV VERSION ${HUNTER_OpenCV_VERSION} CMAKE_ARGS WITH_QT=YES)
 ```
 
 ##### Known issues:
-- since hunter [v0.18.44](https://github.com/ruslo/hunter/releases/tag/v0.18.44) OpenCV can't find system libraries to link against on Linux. If you need those dependencies (FFMPEG, GTK, Gstreamer, V4L2, etc.) you need to fork hunter and revert commit [f6f0965](https://github.com/ruslo/hunter/commit/f6f096561f0e09b4c85e4049a4eb7948ad24d7eb) in your fork.
+- since hunter [v0.18.44](https://github.com/ruslo/hunter/releases/tag/v0.18.44) OpenCV can't find system libraries to link against on Linux. If you need those dependencies (FFMPEG, GTK, Gstreamer, V4L2, etc.) you need to fork hunter and revert commit [f6f0965](https://github.com/ruslo/hunter/commit/f6f096561f0e09b4c85e4049a4eb7948ad24d7eb) in your fork. Try [this fork](https://github.com/szatan/hunter/releases) for some already patched releases.
