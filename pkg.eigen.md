@@ -1,5 +1,6 @@
 * [Official](https://bitbucket.org/eigen/eigen/)
 * [Hunterized](https://github.com/hunter-packages/eigen)
+* Maintainer: https://github.com/NeroBurner
 
 ```cmake
 hunter_add_package(Eigen)
