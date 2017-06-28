@@ -25,3 +25,10 @@ find_package(OpenCL REQUIRED)
 include_directories(${OpenCL_INCLUDE_DIRS})
 target_link_libraries(... PRIVATE ${OpenCL_LIBRARIES})
 ```
+
+#### Pitfalls
+
+* Requirements for Ubuntu (see [issue 853](https://github.com/ruslo/hunter/issues/853)):
+```
+> sudo apt-get install mesa-common-dev
+```
