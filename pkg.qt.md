@@ -1,4 +1,5 @@
 * [Official](http://qt.io)
+* [Source archives](http://download.qt.io/archive/qt/)
 * [Example](https://github.com/ruslo/hunter/tree/master/examples/qt-widgets/CMakeLists.txt)
 * [iOS examples](https://github.com/forexample/qt-ios-examples)
 * [Android example](https://github.com/forexample/android-cmake/tree/master/05-qt-hellogl2)
