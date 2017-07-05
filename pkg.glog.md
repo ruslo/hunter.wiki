@@ -1,4 +1,6 @@
 * [Official](https://github.com/google/glog)
+* Maintainer: https://github.com/NeroBurner
+
 ```cmake
 hunter_add_package(glog)
 find_package(glog CONFIG REQUIRED)
