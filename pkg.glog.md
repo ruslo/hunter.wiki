@@ -1,4 +1,5 @@
 * [Official](https://github.com/google/glog)
+* [Hunterized](https://github.com/hunter-packages/glog)
 * Maintainer: https://github.com/NeroBurner
 
 ```cmake
