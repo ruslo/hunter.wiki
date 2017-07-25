@@ -7,3 +7,11 @@ Ubuntu:
 ```
 > sudo apt-get install -y libosmesa6-dev
 ```
+
+Travis:
+```yml
+addons:
+  apt:
+    packages:
+      - libosmesa6-dev
+```
