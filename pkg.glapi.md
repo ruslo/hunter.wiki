@@ -6,3 +6,10 @@ Ubuntu:
 ```
 > sudo apt-get install -y libgl1-mesa-dev
 ```
+Travis:
+```yaml
+addons:
+  apt:
+    packages:
+      - libgl1-mesa-dev
+```
