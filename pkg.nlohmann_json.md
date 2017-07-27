@@ -23,3 +23,4 @@ target_link_libraries(... nlohmann-json::nlohmann-json)
  * replace all ``` nlohmann-json ``` with ``` nlohmann_json```
  * add ``` CONFIG ``` to ``` find_package(nlohmann_json CONFIG REQUIRED) ```
  * shorten ```target_link_libraries()```, to ``` target_link_libraries(... nlohmann_json) ``` __no__ ```nlohmann_json::nlohmann_json```
+ * change ``` #include ```  to ``` #include <json.hpp> ```
