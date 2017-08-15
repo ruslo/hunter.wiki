@@ -6,5 +6,13 @@
 ```cmake
 hunter_add_package(MySQL-client)
 find_package(MySQL-client REQUIRED)
+target_link_libraries(... "MySQL::libmysql")
+```
+
+
+pre Hunter v0.19.58 use the below
+```cmake
+hunter_add_package(MySQL-client)
+find_package(MySQL-client REQUIRED)
 target_link_libraries(... "MySQL::client")
 ```
