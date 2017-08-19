@@ -116,7 +116,7 @@ hunter_add_package(Qt COMPONENTS qtquickcontrols)
 #### Pitfalls
 * Conflicts with system Qt: [bug with workaround](https://github.com/ruslo/hunter/issues/224#issuecomment-137101944)
 
-* iOS: you must use `qtmn` instead of `main` (see [SO](http://stackoverflow.com/a/25061034/2288008)):
+* iOS (Qt < 5.9): you must use `qtmn` instead of `main` (see [SO](http://stackoverflow.com/a/25061034/2288008)):
 ```cpp
 #include <QtGlobal> // Q_OS_IOS
 
