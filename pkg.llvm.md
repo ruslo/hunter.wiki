@@ -1,4 +1,4 @@
-##### LLVM (Clang)
+##### LLVM
 
 * [Official](http://llvm.org/releases/download.html)
 
