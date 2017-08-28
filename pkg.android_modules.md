@@ -1,5 +1,3 @@
-##### Android-Modules
-
 * [Official](https://github.com/taka-no-me/android-cmake)
 * [Hunterized](https://github.com/hunter-packages/android-cmake)
 
