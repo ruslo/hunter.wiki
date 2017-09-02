@@ -4,21 +4,5 @@
 
 ### *What to do*
 
-* File a [bug](https://github.com/ruslo/hunter/issues/new) report please
-
-### *Known issues*
-
-#### OpenSSL disabled in CURL
-
-```
-error: downloading
-'https://...' failed
-
-  status_code: 1
-  status_string: "Unsupported protocol"
-  log: Protocol "https" not supported or disabled in libcurl
-
-Closing connection -1
-```
-Follow this instruction to build CURL with OpenSSL support:
-* https://github.com/ruslo/hunter/issues/328#issuecomment-198672048
+Follow this guide to check for known issues and what information needed while filing bug report:
+ * https://docs.hunter.sh/en/latest/contributing.html#reporting-bugs
