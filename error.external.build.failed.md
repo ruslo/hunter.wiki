@@ -41,15 +41,15 @@ Read the output of cmake near the error:
 
 ````
 [hunter ** FATAL ERROR **] Build step failed (dir: ~/.hunter/_Base/21f5129/d74d0a3/11f31d2/Build/PocoCpp
-[hunter ** FATAL ERROR **] [Directory:~/.hunter/_Base/Download/Hunter/unknown/21f5129/Unpacked/cmake/projects/PocoCpp]
+[hunter ** FATAL ERROR **] [Directory:~/.hunter/_Base/Download/Hunter/0.19.90/21f5129/Unpacked/cmake/projects/PocoCpp]
 
 ------------------------------ WIKI -------------------------------
     https://github.com/ruslo/hunter/wiki/error.external.build.failed
 -------------------------------------------------------------------
 
-CMake Error at ~/.hunter/_Base/Download/Hunter/unknown/21f5129/Unpacked/cmake/modules/hunter_wiki.cmake:12 (message):
+CMake Error at ~/.hunter/_Base/Download/Hunter/0.19.90/21f5129/Unpacked/cmake/modules/hunter_wiki.cmake:12 (message):
 Call Stack (most recent call first):
-  ~/.hunter/_Base/Download/Hunter/unknown/21f5129/Unpacked/cmake/modules/hunter_fatal_error.cmake:20 (hunter_wiki)
+  ~/.hunter/_Base/Download/Hunter/0.19.90/21f5129/Unpacked/cmake/modules/hunter_fatal_error.cmake:20 (hunter_wiki)
   ...
 ````
 
