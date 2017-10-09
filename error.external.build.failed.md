@@ -36,6 +36,8 @@ target_link_libraries(... "-all_load" "-ObjC")
 
 ##### *Reproduce and diagnose package building errors manually*
 
+**WARNING** This may not work always since Hunter can load extra environment variables in internal scripts.
+
 * Once you enabled HUNTER_STATUS_DEBUG, read the error output in order to find how to build the package manually and to reproduce the error. 
 Read the output of cmake near the error:
 
