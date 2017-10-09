@@ -34,6 +34,38 @@ target_link_libraries(... "-all_load" "-ObjC")
 ```
 * [Stackoverflow question](http://stackoverflow.com/questions/1725881)
 
+##### *Reproduce and diagnose package building errors manually*
+
+* Once you enabled HUNTER_STATUS_DEBUG, read the error output in order to find how to build the package manually and to reproduce the error. 
+Read the output of cmake near the error:
+
+````
+[hunter ** FATAL ERROR **] Build step failed (dir: ~/.hunter/_Base/21f5129/d74d0a3/11f31d2/Build/PocoCpp
+[hunter ** FATAL ERROR **] [Directory:~/.hunter/_Base/Download/Hunter/unknown/21f5129/Unpacked/cmake/projects/PocoCpp]
+
+------------------------------ WIKI -------------------------------
+    https://github.com/ruslo/hunter/wiki/error.external.build.failed
+-------------------------------------------------------------------
+
+CMake Error at ~/.hunter/_Base/Download/Hunter/unknown/21f5129/Unpacked/cmake/modules/hunter_wiki.cmake:12 (message):
+Call Stack (most recent call first):
+  ~/.hunter/_Base/Download/Hunter/unknown/21f5129/Unpacked/cmake/modules/hunter_fatal_error.cmake:20 (hunter_wiki)
+  ...
+````
+
+Carefuly note the directory that is given near the message "build step failed", and build it, like shown below
+
+````
+# this is the directory given by the error message
+cd ~/.hunter/_Base/21f5129/d74d0a3/11f31d2/Build/PocoCpp
+# the build dir is inside Build/
+cd Build
+# use make or whatever tool you used as a generator (msvc, xcode, etc)
+make 
+````
+Then, you can diagnose more easily the cause of the error, using you standard build tools.
+
 ##### *Unfixable errors*
 
 * File a [bug](https://github.com/ruslo/hunter/issues/new) report please
+
