@@ -12,6 +12,18 @@
 
 * Find a reason of failure. Set [HUNTER_STATUS_DEBUG=ON](https://docs.hunter.sh/en/latest/reference/user-variables.html#hunter-status-debug) to see a lot of info about build
 
+* Take a look at [pkg.NAME](https://github.com/ingenue/hunter/branches/all?utf8=%E2%9C%93&query=pkg.) CI testing table. If similar toolchain is excluded then the problem is known, hence **there is no need to report bug if you're not planning to fix it yourself**. For example if you take a look at OpenSSL testing:
+
+  - https://github.com/ingenue/hunter/tree/pkg.openssl
+
+  You can see that toolchain `nmake-vs-12-2013-win64` is excluded already:
+
+  - https://github.com/ingenue/hunter/blob/2bdb775aa312e1634c545aa772f09730f61e2e7b/appveyor.yml#L17-L20
+
+  So there is no need to report "OpenSSL is not working with NMake" issue.
+
+* If you want to try to fix the error and want to ask for advice then prefer reporting it to [hunterized repository](https://github.com/hunter-packages) (if it exist for package). For example report Boost problems to https://github.com/hunter-packages/boost Stale bugs with label "Broken package" will be closed if there will be no activity there **even if problem may not be fixed**.
+
 ##### *Fixable errors*
 
 ###### *Windows*
@@ -60,14 +72,7 @@ Carefuly note the directory that is given near the message "build step failed", 
 ````
 # this is the directory given by the error message
 cd ~/.hunter/_Base/21f5129/d74d0a3/11f31d2/Build/PocoCpp
-# the build dir is inside Build/
-cd Build
-# use make or whatever tool you used as a generator (msvc, xcode, etc)
-make 
+cmake --build Build/
 ````
 Then, you can diagnose more easily the cause of the error, using you standard build tools.
-
-##### *Unfixable errors*
-
-* File a [bug](https://github.com/ruslo/hunter/issues/new) report please
 
