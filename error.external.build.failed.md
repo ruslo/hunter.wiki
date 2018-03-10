@@ -12,7 +12,7 @@
 
 * Find a reason of failure. Set [HUNTER_STATUS_DEBUG=ON](https://docs.hunter.sh/en/latest/reference/user-variables.html#hunter-status-debug) to see a lot of info about build
 
-* Take a look at [pkg.NAME](https://github.com/ingenue/hunter/branches/all?utf8=%E2%9C%93&query=pkg.) CI testing table. If similar toolchain is excluded then the problem is known, hence **there is no need to report bug if you're not planning to fix it yourself**. For example if you take a look at OpenSSL testing:
+* Take a look at [pkg.NAME](https://github.com/ingenue/hunter/branches/all?utf8=%E2%9C%93&query=pkg.) CI testing table. If similar toolchain is excluded (or not present at all) then the problem is known, hence **there is no need to report bug if you're not planning to fix it yourself**. For example if you take a look at OpenSSL testing:
 
   - https://github.com/ingenue/hunter/tree/pkg.openssl
 
