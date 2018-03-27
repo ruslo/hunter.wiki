@@ -9,5 +9,5 @@
 ##### *What to do*
 
 * Error may occurs for old version of compilers without `#pragma message` support. E.g. minimal version of gcc is [4.4.7](https://gcc.gnu.org/onlinedocs/gcc-4.4.7/gcc/Diagnostic-Pragmas.html#Diagnostic-Pragmas). In this case you need to update your compiler.
-* Update LLVM compiler in Homebrew infrastructure, see: [comment #1](https://github.com/ethereum/homebrew-ethereum/issues/121#issuecomment-322513918) or [comment #2](https://github.com/ethereum/homebrew-ethereum/issues/116#issuecomment-308650103)
+* This approach is not working with compiler used in [Homebrew](https://brew.sh/), reason is unclear (see [this question](https://discourse.brew.sh/t/c-homebrew-compiler-suppress-pragma-messages/1893)). As a workaround you can force standard `clang++` compiler (see [toolchain](https://github.com/forexample/brew-pragma/blob/68b278d34f4893ca7ea392a6f82d5ba0a111135f/toolchain.cmake) and [CMakeLists.txt](https://github.com/forexample/brew-pragma/blob/68b278d34f4893ca7ea392a6f82d5ba0a111135f/CMakeLists.txt#L3-L9)) or disable Hunter by [HUNTER_ENABLED=OFF](https://docs.hunter.sh/en/latest/reference/user-variables.html#hunter-enabled).
 * This may happens because of wrongly created/unsupported toolchain. Please open [new issue](https://github.com/ruslo/hunter/issues/new) with information about toolchain you're using.
