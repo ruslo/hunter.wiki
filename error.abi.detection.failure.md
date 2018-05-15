@@ -14,4 +14,5 @@ This indicates some compiler problems and may lead to incorrect builds, see [iss
 
 ##### *What to do*
 
-* You need to fix your toolchain
+* If you enabled a language for your project, like declaring a C++ project with [`project(proj CXX)`](https://cmake.org/cmake/help/latest/command/project.html), try removing the *CXX*. See [issue #579](https://github.com/ruslo/hunter/issues/579#issuecomment-372839469).
+* Else there may be other problems with your toolchain
