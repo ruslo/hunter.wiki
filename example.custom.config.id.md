@@ -164,21 +164,6 @@ hunter_config(Foo VERSION 1.2.3)
 hunter_config(Foo VERSION ${HUNTER_Foo_VERSION} CMAKE_ARGS FOO_WITH_BOO=ON)
 ```
 
-Note that CMAKE_ARGS inherited by default (from `hunter.cmake` with `hunter_cmake_args`) and configuration types can't be inherited from `hunter.cmake` with `hunter_configuration_types` since user's local config parsed first. Though it is possible if configuration types set by global config:
-
-```cmake
-# default config from ${HUNTER_SELF}/cmake/config/default.cmake
-hunter_config(Foo VERSION 1.2.3 CONFIGURATION_TYPES Release)
-
-# user's local ${CMAKE_CURRENT_LIST_DIR}/cmake/Hunter/config.cmake
-hunter_config(
-    Foo
-    VERSION ${HUNTER_Foo_VERSION}
-    CMAKE_ARGS FOO_WITH_BOO=ON
-    CONFIGURATION_TYPES ${Hunter_Foo_CONFIGURATION_TYPES} Debug MinSizeRel
-)
-```
-
 ### No effects on CMakeLists.txt
 
 Note that this file configured internally in Hunter. E.g. variable from `config.cmake` will not be visible in CMakeLists.txt:
