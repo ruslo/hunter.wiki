@@ -1,3 +1,10 @@
+---
+
+This page is not longer relevant since CMake 3.2 is a requirement now:
+* https://docs.hunter.sh/en/latest/quick-start/cmake.html
+
+---
+
 ##### *What happens*
 
 * CMake fatal error with message:
