@@ -1,6 +1,6 @@
 ### MODULE vs. CONFIG
 
-Usually package can be added to project using one of the `Find<Package>.cmake` standard CMake modules, e.g. [Boost](http://www.cmake.org/cmake/help/v3.2/module/FindBoost.html):
+Usually a package can be added to project using one of the `Find<Package>.cmake` standard CMake modules, e.g. [Boost](http://www.cmake.org/cmake/help/v3.2/module/FindBoost.html):
 
 ```cmake
 set(Boost_USE_STATIC_LIBS ON)
@@ -14,21 +14,21 @@ include_directories(${Boost_INCLUDE_DIRS})
 add_executable(foo foo.cpp)
 ```
 
-Using CONFIG-mode of `find_package` command all this code can be substituded with literally two lines (see [Boost](https://github.com/ruslo/hunter/wiki/pkg.boost)):
+Using CONFIG-mode of the `find_package` command will allow all this code to be substituted with literally two lines (see [Boost](https://github.com/ruslo/hunter/wiki/pkg.boost)):
 ```cmake
 find_package(Boost CONFIG REQUIRED)
 target_link_libraries(... Boost::boost)
     # include dirs (Boost_INCLUDE_DIRS) added automatically
     # definition BOOST_ALL_NO_LIB=1 added automatically too
 ```
-effectively this will add new [interface imported](http://www.cmake.org/cmake/help/v3.2/command/add_library.html#interface-libraries) target `Boost::boost` to your project.
+effectively this will add a new [interface imported](http://www.cmake.org/cmake/help/v3.2/command/add_library.html#interface-libraries) target `Boost::boost` to your project.
 
 * [Documentation](http://www.cmake.org/cmake/help/v3.0/manual/cmake-packages.7.html#config-file-packages)
 * [Stackoverflow question](http://stackoverflow.com/a/20857070/2288008)
 
 ### Relocation challenge
 
-Note that when your dependency is found by `Find<Package>.cmake` and then installed with CMake config, public libraries linked with hardcoded paths. For instance:
+Note that when your dependency is found by `Find<Package>.cmake` and then installed with CMake config, the public libraries will be linked with hardcoded paths. For instance:
 
 ```cmake
 # CMakeLists.txt
@@ -49,7 +49,7 @@ Install the project...
   INTERFACE_INCLUDE_DIRECTORIES "/<install-prefix>/include"
 ```
 
-The bad thing about this is that when you pack your code and try to use it on another machine there will be no such directory like `/<install-prefix>/include/`. Solution to this problem is to use config-mode imported targets:
+The bad thing about this is that when you pack your code and try to use it on another machine there will be no such directory like `/<install-prefix>/include/`. The solution to this problem is to use config-mode imported targets:
 ```cmake
 # CMakeLists.txt
 find_package(Boost CONFIG REQUIRED)
@@ -70,7 +70,7 @@ find_dependency(Boost CONFIG)
   INTERFACE_LINK_LIBRARIES "Boost::boost"
 ```
 
-As you can see now hardcoded path go away and [find_dependency](http://www.cmake.org/cmake/help/v3.2/module/CMakeFindDependencyMacro.html) command will find new location with new paths when package will be moved to machine with different `<install-prefix>`. Target `Boost::boost` will be linked automatically on `find_package`:
+As you can see now the hardcoded paths go away and the [find_dependency](http://www.cmake.org/cmake/help/v3.2/module/CMakeFindDependencyMacro.html) command will locate new paths when the package is moved to machine with a different `<install-prefix>`. Target `Boost::boost` will be linked automatically on `find_package`:
 
 ```cmake
 # User's CMakeLists.txt
@@ -83,7 +83,7 @@ target_link_libraries(... <package>::<imported-target>)
 # add Boost::boost automatically with new <prefix-path>
 ```
 
-Note that Hunter do downloads transitively too:
+Note that Hunter will download transitively as well:
 ```cmake
 hunter_add_package(<package>)
 # hunter_add_package(Boost) # not needed!
@@ -94,7 +94,7 @@ target_link_libraries(... <package>::<imported-target>)
 
 ### CMake
 
-There are quite a lot of boilerplate code you need to add, but the core of feature is this two lines (`Foo` is the project, `boo` is the target):
+There is quite a lot of boilerplate code that you need to add, but the core of feature is these two lines (`Foo` is the project, `boo` is the target):
 ```cmake
 install(TARGETS boo EXPORT FooTargets ...) # FooTarget.cmake now know about boo
 install(EXPORT FooTargets ...) # install FooTarget.cmake
