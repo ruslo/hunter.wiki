@@ -13,7 +13,7 @@ These paths can be used to determine tools which needed to build non-CMake proje
 ##### *What to do*
 
 * For some reason the CMake version that came with Visual Studio doesn't define this variable (see https://github.com/ruslo/hunter/issues/751). As a workaround use standard CMake version from https://cmake.org/download/
-* If you are using Microsoft Build Tools, or a similar non-full Visual Studio installation, and Hunter version <= v0.23.95 then `CMAKE_VS_DEVENV_COMMAND` may not be available. Please updating Hunter which will also check `CMAKE_VS_MSBUILD_COMMAND`.
+* If you are using Microsoft Build Tools, or a similar non-full Visual Studio installation, and Hunter version <= v0.23.95 then `CMAKE_VS_DEVENV_COMMAND` may not be available. Please try updating Hunter which will also check `CMAKE_VS_MSBUILD_COMMAND`.
 * `CMAKE_VS_DEVENV_COMMAND` will be used only if there is no `VS*COMNTOOLS` environment added after Visual Studio installation (this "feature" introduced since Visual Studio 15 2017). You can add such variable manually, e.g. for Visual Studio 15 2017 set environment variable `VS150COMNTOOLS` to value `C:\...\ide\msvc\2017\Common7\Tools`
 
 [1]: https://github.com/ruslo/hunter/wiki/CMake-Variables-%28Developer%29#hunter_ignore_broken_package_error
